@@ -1,0 +1,21 @@
+{
+  "repository": "BLVCK-MAMBA-6/issr-foa-pipeline",
+  "description": "Turn Grants.gov and NSF funding notices into clean JSON/CSV with evidence-backed topic tags, deterministic scoring, and a reproducible offline benchmark.",
+  "topics": [
+    "python",
+    "cli",
+    "grants-gov",
+    "nsf",
+    "research-funding",
+    "information-extraction",
+    "natural-language-processing",
+    "pydantic",
+    "taxonomy",
+    "provenance",
+    "reproducible-research",
+    "data-pipeline",
+    "explainability",
+    "humanai",
+    "gsoc"
+  ]
+}

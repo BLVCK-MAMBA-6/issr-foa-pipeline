@@ -1,168 +1,326 @@
-# ISSR FOA Pipeline
+<div align="center">
 
-A deterministic Python CLI that turns a single federal Funding Opportunity
-Announcement (FOA) into validated metadata and evidence-backed taxonomy tags.
-It supports Grants.gov API records and NSF HTML, then exports JSON and CSV.
+<img src="docs/assets/foa-pipeline-banner.svg" alt="ISSR FOA Pipeline — funding pages become structured data with traceable topic tags" width="1100" />
 
-An independent educational implementation of the HumanAI ISSR funding-
-intelligence screening task. It uses **no LLM, embedding model, API key or
-browser automation**. This repository is not an official HumanAI submission.
+<br />
 
-## Quick start
+**One funding notice. Clean data. Evidence you can inspect.**
 
-Python 3.11+ is recommended; validation uses Python 3.12. Clone this repository,
-open a terminal in its directory, and run the Windows PowerShell commands:
+<a href="https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline/actions/workflows/tests.yml"><img src="https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline/actions/workflows/tests.yml/badge.svg?branch=main" alt="Tests and offline benchmark" /></a>
+<img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Tested on Python 3.12" />
+<img src="https://img.shields.io/badge/Pydantic-v2-E92063" alt="Pydantic v2" />
+<a href="eval/ANNOTATION_POLICY.md"><img src="https://img.shields.io/badge/Benchmark-provisional-F4B942" alt="Benchmark labels pending independent human review" /></a>
+
+[Try it](#try-it) · [See the output](#what-you-get) · [How it works](#how-it-works) · [Benchmark](#benchmark) · [Project map](#project-map)
+
+</div>
+
+## Funding notices, without the formatting headache
+
+Grants.gov and NSF publish opportunities in different formats. This CLI turns
+one URL into a consistent record: **who funds it, when it's due, who can apply,
+how much an award can be, and which topics the notice actually mentions.**
+
+Each topic tag comes with its source section, an exact evidence span and a
+repeatable score. The pipeline can also abstain when the evidence is weak.
+
+<table>
+<tr>
+<td width="33%"><strong>🧭 20 concepts</strong><br />Domains, methods, populations and sponsor themes.</td>
+<td width="33%"><strong>🔎 Evidence attached</strong><br />Inspect the words and context behind every emitted tag.</td>
+<td width="33%"><strong>📦 Ready to use</strong><br />Typed JSON, spreadsheet-friendly CSV and an optional audit.</td>
+</tr>
+</table>
+
+Built as an independent implementation of the **HumanAI / ISSR funding-intelligence
+screening exercise**. Tagging runs locally with rules: no LLM, embeddings, API key
+or browser automation. This is an educational project, not an official HumanAI submission.
+
+## Try it
+
+**Start with the offline demo.** It uses clearly labelled synthetic input and
+produces **9 tags**, so you can inspect the output without a network request.
+
+```bash
+git clone https://github.com/BLVCK-MAMBA-6/issr-foa-pipeline.git
+cd issr-foa-pipeline
+python -m venv .venv
+```
+
+Python **3.11+** is recommended. The tested runtime and CI use **3.12**.
+
+<details open>
+<summary><strong>🪟 Windows PowerShell</strong></summary>
 
 ```powershell
-python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe main.py --url "https://www.grants.gov/search-results-detail/355678" --input_file tests/fixtures/grants_api.json --out_dir ./out-demo --audit
 ```
 
-The explicitly synthetic fixture produces `TAGGED (9 tags)` without network
-access. On Linux/macOS use `.venv/bin/python` instead of the Windows interpreter
-path. The six direct dependencies are httpx, beautifulsoup4, lxml, Pydantic v2,
-python-dateutil and pytest.
+</details>
 
-For a live notice:
+<details>
+<summary><strong>🐧 Linux / macOS</strong></summary>
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python main.py --url "https://www.grants.gov/search-results-detail/355678" --input_file tests/fixtures/grants_api.json --out_dir ./out-demo --audit
+```
+
+</details>
+
+No activation script is needed when you use the environment's interpreter directly.
+
+<details>
+<summary><strong>🌐 Process a real funding notice</strong></summary>
+
+This real mental-health notice is an archived/closed example, suitable for
+checking extraction and tagging rather than finding a currently open award:
 
 ```powershell
 .\.venv\Scripts\python.exe main.py --url "https://www.grants.gov/search-results-detail/363602" --out_dir ./out-live --audit --tls_trust httpx
 ```
 
-That notice is an archived/closed test example. Its mental-health topic should
-qualify; it is not presented as a currently open opportunity. For the archived
-NASA opportunity `355678`, the expected result is `ABSTAINED (0 tags)` with this
-compact vocabulary. Successful abstention still produces a complete export.
+For direct NSF HTML:
 
-The required entry point also works when dependencies are in the active Python:
+```powershell
+.\.venv\Scripts\python.exe main.py --url "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery/nsf26-512/solicitation" --out_dir ./out-nsf --audit --tls_trust httpx
+```
 
-```text
+Both input routes have successful reported live checks. Web layouts and access
+controls can change. See [troubleshooting](docs/troubleshooting.md) for certificate
+trust, blocked pages and date interpretation.
+
+</details>
+
+The basic entry point, with dependencies available in your active Python, is:
+
+```bash
 python main.py --url "<Grants.gov-or-NSF-URL>" --out_dir ./out
 ```
 
-## Outputs and options
+## What you get
 
-| Output | Contents |
+| File | Open it when you want to… |
 | --- | --- |
-| `foa.json` | Strict Pydantic v2 record with metadata, tags, scores and exact evidence spans. |
-| `foa.csv` | One row with aligned semicolon-separated tag columns. |
-| `audit.json` | Optional canonical sections, scores for accepted/rejected candidates, warnings and fingerprints. |
+| **`foa.json`** | Work with a strict Pydantic v2 record, nested tags and evidence. |
+| **`foa.csv`** | Inspect the notice in a spreadsheet or feed another data tool. |
+| **`audit.json`** | Examine text zones, accepted/rejected candidates, scores and fingerprints. Enabled with `--audit`. |
 
-`--audit` enables the audit file. `--input_file` replays saved Grants.gov JSON
-or NSF/Grants HTML offline. `--taxonomy` selects another validated vocabulary.
-`--timeout` controls HTTP timeout. TLS verification stays enabled: choose Python
-system roots (default), `--tls_trust httpx`, or an approved PEM `--ca_bundle`.
-See [troubleshooting](docs/troubleshooting.md).
+Here is a **real tag from the frozen BJA mental-health example**:
 
-## Processing and architecture
+```json
+{
+  "tag_id": "domain.mental_health",
+  "category": "research_domains",
+  "label": "Mental health",
+  "confidence": 0.71266,
+  "matched_section": "synopsis",
+  "evidence_span": "Mental Health"
+}
+```
 
-The pipeline fetches source data, extracts fields, normalizes dates/currency,
-validates the record, scores concept matches by section, and writes exports.
+The banner illustrates that same record; it is not a screenshot of a web application.
+A score such as `0.71266` is a **rule score, not a probability**.
 
-| Module | Responsibility |
+<details>
+<summary><strong>CLI options at a glance</strong></summary>
+
+| Flag | Purpose |
 | --- | --- |
-| `main.py` | Argument parsing, CLI status and export orchestration. |
-| `src/ingestor.py` | Grants.gov ID resolution/API calls and explicit HTML extraction. |
-| `src/normalizer.py` | ISO dates, award bounds and structural section separation. |
-| `src/schema.py` | Strict fields and cross-field/evidence validation. |
-| `src/tagger.py` | Phrase/synonym matching, saturation and abstention. |
-| `src/pipeline.py` | Connect processing steps and build the audit. |
-| `src/exporter.py` | Stable UTF-8 JSON/CSV and atomic per-file writes. |
-| `src/tls.py`, `src/diagnostics.py` | Verified certificate configuration and useful error causes. |
-| `ontology/taxonomy.json` | Twenty concepts across domains, methods, populations and sponsor themes. |
-| `eval/` | Frozen real notices, provisional labels, evaluator and reports. |
+| `--url` | One Grants.gov or NSF source URL. Required. |
+| `--out_dir` | Directory for exported files. Required. |
+| `--audit` | Include the detailed audit JSON. |
+| `--input_file` | Replay a saved Grants.gov JSON or NSF/Grants HTML source offline. |
+| `--taxonomy` | Use another validated taxonomy file. |
+| `--timeout` | HTTP timeout in seconds. |
+| `--tls_trust httpx` | Use HTTPX's verified certificate configuration instead of the default system roots. |
+| `--ca_bundle` | Use an approved PEM CA bundle; mutually exclusive with `--tls_trust`. |
 
-Grants.gov numeric opportunity IDs use the unauthenticated `fetchOpportunity`
-POST endpoint. Opportunity numbers use `search2` for exact resolution first.
-API errors trigger an HTML fallback; unusable application shells are rejected.
-NSF parsing uses headings, CSS selectors and regex fallbacks, and may follow
-one explicitly linked HTML solicitation. PDF parsing is outside this dependency
-budget. Missing optional values remain `null`.
+In offline mode, the URL identifies the source and selects the parser; it is not
+fetched. TLS certificate and hostname verification stay enabled in live mode.
 
-## Scoring and abstention
+</details>
 
-For each concept, count nonoverlapping phrase/synonym matches in each zone:
+## How it works
+
+```mermaid
+flowchart TD
+    A["Grants.gov API or NSF HTML"] --> B["Extract fields and normalize metadata"]
+    B --> C{"Match concept phrases by section"}
+    C --> T["Title · cap 1.00"]
+    C --> S["Synopsis · cap 0.75"]
+    C --> P["Boilerplate · cap 0.25"]
+    T --> M["Take the highest section score"]
+    S --> M
+    P --> M
+    M --> G{"Score at least 0.45?"}
+    G -->|Yes| E["Emit tag with exact evidence"]
+    G -->|No| R["Reject candidate; abstain if none qualify"]
+    E --> O["JSON + CSV + optional audit"]
+    R --> O
+```
+
+**Context matters.** A topic mentioned in research objectives carries more weight
+than the same words in a standard submission requirement. Repetition has diminishing
+returns, and administrative text alone cannot reach the tagging threshold.
+
+<details>
+<summary><strong>The exact scoring rule</strong></summary>
 
 ```text
-section_score = section_weight * (1 - exp(-hit_count))
+section_score = section_weight × (1 − exp(−nonoverlapping_hit_count))
 confidence = max(title_score, synopsis_score, boilerplate_score)
 ```
 
-| Section | Weight/cap | Score for one hit |
-| --- | ---: | ---: |
-| Title | 1.00 | 0.632121 |
-| Synopsis | 0.75 | 0.474090 |
-| Administrative boilerplate | 0.25 | 0.158030 |
+| Section | Weight / cap | One phrase hit | Clears 0.45 alone? |
+| --- | ---: | ---: | :---: |
+| Title | 1.00 | 0.632121 | Yes |
+| Synopsis | 0.75 | 0.474090 | Yes |
+| Administrative boilerplate | 0.25 | 0.158030 | No |
 
-Only scores at least `0.45` produce tags. Repeated administrative mentions
-cannot clear that threshold. With no qualifying tags, the status is `ABSTAINED`.
-Scores are heuristics, not calibrated probabilities. Evidence is an exact span
-of the cleaned canonical section, rather than a raw HTML byte offset.
+Weights are caps, not fixed single-hit scores. Multiple synopsis hits can outscore
+one title hit. Section scores are never summed. Evidence is an exact substring of
+the cleaned canonical section, not a raw HTML byte offset.
 
-## Tests and frozen-notice benchmark
+With no qualifying concept, the record receives `ABSTAINED` and `tags: []`.
+That is a valid export, not a download error.
+
+</details>
+
+<details>
+<summary><strong>What's in the vocabulary?</strong></summary>
+
+| Category | Five concepts |
+| --- | --- |
+| Research domains | Artificial intelligence · Public health · Mental health · Climate/environment · Cybersecurity |
+| Methods | NLP · Clinical trials · Geospatial analysis · Causal inference · Mixed methods |
+| Populations | Children/adolescents · Older adults · Rural communities · Underserved populations · Veterans |
+| Sponsor themes | Health equity · STEM workforce · Open science/data sharing · Translation/commercialization · Community engagement |
+
+Primary phrases and synonyms are editable in [`ontology/taxonomy.json`](ontology/taxonomy.json).
+The small vocabulary is intentionally incomplete; outside topics can legitimately
+produce abstention.
+
+</details>
+
+## Benchmark
+
+**121 tests pass** in the validated baseline. CI runs the tests and frozen-notice
+replay on **Ubuntu and Windows**, using Python 3.12.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe eval/evaluate.py --out_dir eval/results
 ```
 
-The validated baseline has **121 passing tests**. Tests cover normalization,
-API contracts, HTML fixtures, strict records, evidence, abstention, TLS options,
-metric arithmetic, frozen-input integrity and byte-repeatable offline reports.
-GitHub Actions is configured for Python 3.12 on Ubuntu and Windows.
+> **Provisional labels, visible limitations.** The benchmark uses assistant-drafted
+> annotations awaiting independent human review. Scores describe this small sample;
+> they do not establish performance on all funding notices or superiority over
+> another project's dataset.
 
-**Provisional assistant-labelled benchmark; independent human review pending.**
-Fifteen real Grants.gov JSON records include NSF-issued opportunities. Four
-were previously seen during development; eleven were selected before their
-predictions were inspected. No tagger or vocabulary tuning followed labeling.
-
-| Metric | Initial result |
+| Measure | Initial result |
 | --- | ---: |
-| Micro precision | 0.8824 (15/17) |
-| Micro recall | 0.5769 (15/26) |
-| Micro-F1 | 0.6977 |
-| Macro-F1 across all 20 concepts; unsupported concepts score zero | 0.2762 |
-| Macro-F1 across the 14 positively supported concepts | 0.3946 |
-| Exact tag-set accuracy | 0.3333 (5/15) |
-| Correct abstention on gold-empty notices | 1.0000 (3/3) |
-| Real-data boilerplate-only false-positive rate | N/A: no annotated negative pairs |
-| Ingestion failures | 0/15 |
+| Frozen real notices | **15** |
+| Micro precision | **0.8824** — 15/17 emitted labels |
+| Micro recall | **0.5769** — 15/26 expected labels |
+| Micro-F1 | **0.6977** |
+| Exact tag-set accuracy | **5/15** |
+| Correct abstentions on gold-empty notices | **3/3** |
+| Ingestion failures | **0/15** |
 
-Separate synthetic administrative-phrase controls yield 0/20 false tags with
-section weighting and 20/20 with flattened context. Those invented probes are
-excluded from real-notice metrics. The different macro conventions are shown
-explicitly; label coverage and the small sample limit interpretation.
+<details>
+<summary><strong>Macro-F1, boilerplate controls and sampling details</strong></summary>
 
-Source-backed labels and scope judgments are in [eval/REVIEW.md](eval/REVIEW.md).
-Definitions and limitations are in [the annotation policy](eval/ANNOTATION_POLICY.md).
-See [the report](eval/results/REPORT.md), [counts/errors](eval/results/metrics.json)
-and [validation history](VALIDATION.md). The optional `--require_human_review`
-gate rejects unreviewed annotation metadata.
+| Measure | Result / interpretation |
+| --- | --- |
+| Macro-F1 over all 20 concepts | **0.2762**; unsupported concepts score zero. |
+| Macro-F1 over 14 positively supported concepts | **0.3946**; a different averaging convention. |
+| Real-data boilerplate-only FPR | **N/A**: zero annotated negative pairs. |
+| Separate synthetic boilerplate control | **0/20** false tags with section weighting; **20/20** with flattened context. |
 
-## Known limits
+The synthetic probes never enter real-notice F1 or abstention figures. All frozen
+inputs are real **Grants.gov JSON**, including NSF-issued opportunities. Direct NSF
+HTML is covered by separate fixtures and a successful reported smoke test, not this
+frozen corpus. Four notices were previously seen; eleven were selected before their
+predictions were inspected. No tagger or taxonomy tuning followed labeling.
 
-Literal rules can miss paraphrases and confuse negation or incidental examples.
-The draft benchmark exposes an NLP motivating example and a "Clinical Trial
-Not Allowed" title as false positives, plus missed equity, rural/underserved
-and workforce concepts. These remain documented baseline weaknesses.
+</details>
 
-The frozen benchmark covers Grants.gov JSON, not direct NSF HTML. NSF HTML
-has separate synthetic fixtures and a successful reported live smoke test;
-capture here encountered a verification page. Layout changes, blocked pages,
-multiple deadlines and recurring schedules remain ingestion limits. The current
-single `close_date` uses an explicit date rather than expanding annual rules.
-Program budgets are kept distinct from per-award amounts.
+📄 **Explore the evidence:** [Report](eval/results/REPORT.md) ·
+[Complete counts](eval/results/metrics.json) · [Errors CSV](eval/results/errors.csv) ·
+[Review draft labels](eval/REVIEW.md) · [Annotation policy](eval/ANNOTATION_POLICY.md) ·
+[Validation history](VALIDATION.md)
 
-These draft scores do not establish performance on a representative corpus or
-superiority over another system's different data and taxonomy.
+## Project map
 
-## References
+| Area | What's inside |
+| --- | --- |
+| [`src/`](src/) | Ingestion, normalization, schema validation, tagging and exports. |
+| [`ontology/`](ontology/) | The twenty-concept vocabulary. |
+| [`tests/`](tests/) | Offline contracts, fixtures and regression checks. |
+| [`eval/`](eval/) | Frozen notices, reviewable labels, metrics and error reports. |
+| [`examples/`](examples/) | Clearly labelled synthetic demos and a captured public NASA record. |
+| [`docs/`](docs/) | Troubleshooting, repository presentation and artwork. |
+| [`tools/`](tools/) | Publish-copy preparation and hash-preserving snapshot repair. |
 
-- [HumanAI ISSR task](https://humanai.foundation/gsoc/2026/proposal_ISSR4.html)
-- [Grants.gov fetch API](https://www.grants.gov/api/common/fetchopportunity)
-- [Grants.gov search API](https://www.grants.gov/api/common/search2)
-- [Related GSoC funding-intelligence project by Pratik Pawar](https://github.com/PratikPawar1401/funding-intelligence)
+<details>
+<summary><strong>Module responsibilities</strong></summary>
 
-To prepare a new repository from an existing working folder, see
-[PUBLISHING.md](PUBLISHING.md).
+| Module | Job |
+| --- | --- |
+| `main.py` | CLI arguments, status and export orchestration. |
+| `src/ingestor.py` | Grants.gov ID resolution, API calls and HTML extraction. |
+| `src/normalizer.py` | ISO dates, money bounds and structural text zones. |
+| `src/schema.py` | Strict fields and cross-field/evidence validation. |
+| `src/tagger.py` | Phrase matching, section scores and abstention. |
+| `src/pipeline.py` | Connect the stages and assemble the audit. |
+| `src/exporter.py` | Stable JSON/CSV and atomic per-file writes. |
+| `src/tls.py`, `src/diagnostics.py` | Verified trust options and useful error causes. |
+
+Only six direct packages are required: `httpx`, `beautifulsoup4`, `lxml`,
+`pydantic>=2.0`, `python-dateutil` and `pytest`.
+
+</details>
+
+## Limits worth knowing
+
+- **Literal matching has blind spots.** The draft benchmark includes a false-positive
+  NLP motivating example and a misread “Clinical Trial Not Allowed” title. It also
+  misses paraphrases for equity, rural/underserved groups and workforce training.
+- **The schema keeps uncertainty visible.** Unclear optional values remain `null`.
+  A program budget is distinct from an individual award, and an archive date is
+  distinct from an application deadline.
+- **HTML and schedules evolve.** Blocked pages, layout changes and multiple due
+  dates remain limits. The current single `close_date` uses an explicit date;
+  annual recurrence rules are not expanded. PDF extraction is outside scope.
+
+<details>
+<summary><strong>Quick questions</strong></summary>
+
+**Which LLM provider does it use?** None. Retrieval uses government endpoints;
+classification uses local rules. A Grants.gov API request is not a model call.
+
+**Why did the NASA notice abstain?** Opportunity `355678` is a real archived 2024
+crew-health notice with no qualifying phrase in this compact vocabulary. The offline
+synthetic fixture reuses the numeric ID for request-contract testing and is explicitly
+marked synthetic.
+
+**What is `v1.0-screening-complete`?** A named Git bookmark for the completed baseline
+commit. It is separate from GitHub's searchable Topics and from a published Release.
+See [repository presentation notes](docs/repository-presentation.md).
+
+**Where do I start contributing?** Review a proposed label against its frozen source,
+reproduce an error in `eval/results/errors.csv`, or improve an extraction edge case.
+Keep a separate evaluation set for claims about changes tuned on this benchmark.
+
+</details>
+
+## Built on public sources
+
+[HumanAI ISSR exercise](https://humanai.foundation/gsoc/2026/proposal_ISSR4.html) ·
+[Grants.gov fetch API](https://www.grants.gov/api/common/fetchopportunity) ·
+[Grants.gov search API](https://www.grants.gov/api/common/search2) ·
+[Related GSoC project by Pratik Pawar](https://github.com/PratikPawar1401/funding-intelligence)
+
+Publishing an existing working folder? Follow [`PUBLISHING.md`](PUBLISHING.md).

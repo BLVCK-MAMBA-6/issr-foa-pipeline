@@ -20,7 +20,7 @@ ROOT_FILES = ("main.py", "README.md", "VALIDATION.md", "PUBLISHING.md",
               "requirements.txt", "requirements-tested.txt", "pytest.ini", ".gitignore", ".gitattributes")
 ROOT_DIRS = ("src", "ontology", "tests", "eval", "examples", "tools", "docs", ".github")
 SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", ".pytest_cache", "ci-results", "results-reviewed"}
-EXTENSIONS = {".py", ".json", ".csv", ".html", ".md", ".txt", ".ini", ".yml", ".yaml"}
+EXTENSIONS = {".py", ".json", ".csv", ".html", ".md", ".txt", ".ini", ".yml", ".yaml", ".svg"}
 
 
 def fingerprint(path: Path) -> str:

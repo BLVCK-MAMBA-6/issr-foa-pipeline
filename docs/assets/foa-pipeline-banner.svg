@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">ISSR FOA Pipeline</title>
+  <desc id="desc">Funding pages become structured data with traceable topic tags. Supports Grants.gov, NSF, JSON, CSV and evidence audits.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#123749"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54e6c3"/>
+      <stop offset="1" stop-color="#64a5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="350" rx="24" fill="url(#background)"/>
+  <circle cx="1170" cy="0" r="220" fill="#54e6c3" opacity="0.035"/>
+  <circle cx="1030" cy="350" r="230" fill="#64a5ff" opacity="0.055"/>
+  <path d="M705 0V350M750 0V350M0 305H1200" stroke="#91b4c7" stroke-opacity="0.06"/>
+  <rect x="54" y="50" width="42" height="5" rx="2.5" fill="url(#accent)"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="111" y="58" fill="#8eacbc" font-size="13" font-weight="700" letter-spacing="2.7">RESEARCH FUNDING, MADE READABLE</text>
+    <text x="51" y="143" fill="#f0f7fb" font-size="64" font-weight="750" letter-spacing="-2">ISSR FOA Pipeline</text>
+    <text x="55" y="192" fill="#b8ceda" font-size="27">Funding pages → structured data.</text>
+    <text x="56" y="231" fill="#7f9cac" font-size="17">Extract. Validate. Tag. Show the evidence.</text>
+    <rect x="55" y="266" width="172" height="35" rx="17.5" fill="#54e6c3" fill-opacity="0.10" stroke="#54e6c3" stroke-opacity="0.23"/>
+    <text x="141" y="289" fill="#85eed3" font-size="13" text-anchor="middle" font-weight="600">Grants.gov + NSF</text>
+    <rect x="240" y="266" width="172" height="35" rx="17.5" fill="#64a5ff" fill-opacity="0.09" stroke="#64a5ff" stroke-opacity="0.23"/>
+    <text x="326" y="289" fill="#a6caff" font-size="13" text-anchor="middle" font-weight="600">Rule-based tagging</text>
+    <rect x="425" y="266" width="176" height="35" rx="17.5" fill="#f8ca72" fill-opacity="0.08" stroke="#f8ca72" stroke-opacity="0.23"/>
+    <text x="513" y="289" fill="#f8d79a" font-size="13" text-anchor="middle" font-weight="600">JSON · CSV · Audit</text>
+    <rect x="766" y="56" width="375" height="239" rx="18" fill="#091525" stroke="#345568" stroke-width="1.2"/>
+    <circle cx="790" cy="81" r="4" fill="#54e6c3"/>
+    <text x="804" y="86" fill="#7ba29e" font-size="11" font-weight="700" letter-spacing="1.5">A TAG YOU CAN TRACE</text>
+    <path d="M789 102H1118" stroke="#1c3347"/>
+    <text x="790" y="135" fill="#c8e1ee" font-size="17" font-family="Consolas, DejaVu Sans Mono, monospace">domain.mental_health</text>
+    <text x="790" y="171" fill="#6f94a9" font-size="13">heuristic score</text>
+    <text x="1118" y="172" fill="#f8ca72" font-size="25" text-anchor="end" font-weight="700">0.712660</text>
+    <rect x="789" y="187" width="329" height="56" rx="8" fill="#14293b"/>
+    <rect x="789" y="187" width="3" height="56" rx="1.5" fill="#54e6c3"/>
+    <text x="805" y="209" fill="#7196ab" font-size="11" font-weight="700" letter-spacing="1.1">SYNOPSIS EVIDENCE</text>
+    <text x="805" y="232" fill="#ddedf5" font-size="17">“Mental Health”</text>
+    <text x="790" y="274" fill="#66899c" font-size="11">Same snapshot + taxonomy → repeatable output</text>
+  </g>
+</svg>
