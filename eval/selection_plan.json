@@ -1,0 +1,99 @@
+{
+  "selection": "Purposive: four already seen examples plus AI, health, workforce, environment and out-of-ontology mathematics; chosen before new predictions.",
+  "cases": [
+    {
+      "case_id": "grants_355678",
+      "source_url": "https://www.grants.gov/search-results-detail/355678",
+      "api_id": 355678
+    },
+    {
+      "case_id": "grants_363602",
+      "source_url": "https://www.grants.gov/search-results-detail/363602",
+      "api_id": 363602
+    },
+    {
+      "case_id": "grants_364068",
+      "source_url": "https://www.grants.gov/search-results-detail/364068",
+      "api_id": 364068
+    },
+    {
+      "case_id": "grants_353936",
+      "source_url": "https://www.grants.gov/search-results-detail/353936",
+      "api_id": 353936
+    },
+    {
+      "case_id": "grants_359201",
+      "source_url": "https://www.grants.gov/search-results-detail/359201",
+      "api_id": 359201
+    },
+    {
+      "case_id": "grants_363659",
+      "source_url": "https://www.grants.gov/search-results-detail/363659",
+      "api_id": 363659
+    },
+    {
+      "case_id": "grants_363179",
+      "source_url": "https://www.grants.gov/search-results-detail/363179",
+      "api_id": 363179
+    },
+    {
+      "case_id": "grants_361318",
+      "source_url": "https://www.grants.gov/search-results-detail/361318",
+      "api_id": 361318
+    },
+    {
+      "case_id": "grants_357524",
+      "source_url": "https://www.grants.gov/search-results-detail/357524",
+      "api_id": 357524
+    },
+    {
+      "case_id": "grants_357434",
+      "source_url": "https://www.grants.gov/search-results-detail/357434",
+      "api_id": 357434
+    },
+    {
+      "case_id": "grants_364202",
+      "source_url": "https://www.grants.gov/search-results-detail/364202",
+      "api_id": 364202
+    },
+    {
+      "case_id": "nsf_ai_datasets",
+      "source_url": "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery/nsf26-512/solicitation"
+    },
+    {
+      "case_id": "nsf_algebra",
+      "source_url": "https://www.nsf.gov/funding/opportunities/algebra-number-theory"
+    },
+    {
+      "case_id": "nsf_topology",
+      "source_url": "https://www.nsf.gov/funding/opportunities/topology"
+    },
+    {
+      "case_id": "nsf_reu",
+      "source_url": "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf23-601/solicitation"
+    }
+  ],
+  "access_adaptation": "Four direct NSF captures were unusable here; selected their Grants.gov counterparts before scoring. No case was removed based on a prediction. No direct NSF HTML source is represented in the final frozen corpus.",
+  "replacement_cases": [
+    {
+      "case_id": "grants_363268",
+      "source_url": "https://www.grants.gov/search-results-detail/363268",
+      "api_id": 363268
+    },
+    {
+      "case_id": "grants_329325",
+      "source_url": "https://www.grants.gov/search-results-detail/329325",
+      "api_id": 329325
+    },
+    {
+      "case_id": "grants_340544",
+      "source_url": "https://www.grants.gov/search-results-detail/340544",
+      "api_id": 340544
+    },
+    {
+      "case_id": "grants_348985",
+      "source_url": "https://www.grants.gov/search-results-detail/348985",
+      "api_id": 348985
+    }
+  ]
+}

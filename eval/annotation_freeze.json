@@ -1,0 +1,7 @@
+{
+  "gold_sha256": "489313ea81830558f39d9857a3ea686a588ac37117ea23825fa7e6a313d95592",
+  "state": "assistant annotations frozen before first benchmark scoring",
+  "cases": 15,
+  "real_boilerplate_negative_pairs": 0,
+  "note": "No unambiguous eligible-only taxonomy distractors were annotated in these compact API synopses. Empirical boilerplate FPR will be N/A, with separate synthetic controls."
+}

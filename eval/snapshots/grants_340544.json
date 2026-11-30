@@ -1,0 +1,1235 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 340544,
+    "revision": 11,
+    "opportunityNumber": "PD-22-1267",
+    "opportunityTitle": "Topology",
+    "owningAgencyCode": "NSF",
+    "listed": "L",
+    "publisherUid": "NSFServices",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 340544,
+      "version": 12,
+      "agencyCode": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyPhone": "703-292-4203",
+      "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "agencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "topAgencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "agencyContactPhone": "703-292-4203",
+      "agencyContactName": "U.S. National Science Foundation",
+      "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+      "agencyContactEmail": "grantsgovsupport@nsf.gov",
+      "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "synopsisDesc": "The Topology program supports research on algebraic topology, including chromatic, equivariant, motivic, and (un)stable homotopy, homology and cohomology theories; bordism and K-theory; topological manifolds; knots and links; geometric topology; differential topology; transformation groups; topological quantum field theories; contact and symplectic structures; infinity and model categories; and topological data analysis.\n\n\nConferences\n\n\nTopology proposals for conferences, workshops, summer/winter schools, and similar activities must be submitted to PD 22-1267 using the \"Conference\" or &ldquo;Travel&rdquo; proposal type in research.gov.\n\n\nThe program&rsquo;ssubmission windows for conference/travel proposalsare September 1-30 and April 1-30. Proposals with budgets not exceeding $50,000 should be submitted during a submission window that occursat least six months prior to the event. Proposals with budget requests that exceed $50,000 should be submitted during a submission window that occursat least eight months prior to the event.\n\n\nPrincipal Investigators should carefully read the relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.",
+      "responseDate": "Nov 03, 2026 12:00:00 AM EST",
+      "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+      "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+      "postingDate": "May 20, 2022 12:00:00 AM EDT",
+      "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+      "costSharing": false,
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "sendEmail": "N",
+      "createTimeStamp": "Dec 12, 2025 11:00:23 PM EST",
+      "modComments": ".",
+      "createdDate": "May 20, 2022 01:00:18 AM EDT",
+      "lastUpdatedDate": "Dec 12, 2025 11:00:23 PM EST",
+      "applicantTypes": [
+        {
+          "id": "99",
+          "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "responseDateStr": "2026-11-03-00-00-00",
+      "postingDateStr": "2022-05-20-00-00-00",
+      "archiveDateStr": "2036-12-04-00-00-00",
+      "createTimeStampStr": "2025-12-12-23-00-23"
+    },
+    "agencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "topAgencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 401292,
+        "opportunityId": 340544,
+        "cfdaNumber": "47.049",
+        "programTitle": "Mathematical and Physical Sciences"
+      },
+      {
+        "id": 401295,
+        "opportunityId": 340544
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 0
+        },
+        "opportunityId": 340544,
+        "revision": 0,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 0
+          },
+          "opportunityId": 340544,
+          "revision": 0,
+          "version": 1,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 01, 2022 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "May 20, 2022 01:00:18 AM EDT",
+          "actionType": "U",
+          "actionDate": "Aug 02, 2022 01:00:10 AM EDT",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "May 20, 2022 01:00:18 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2022-11-01-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2022-05-20-01-00-18"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 1
+        },
+        "opportunityId": 340544,
+        "revision": 1,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 1
+          },
+          "opportunityId": 340544,
+          "revision": 1,
+          "version": 2,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 01, 2022 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Aug 02, 2022 01:00:10 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Nov 17, 2022 01:00:27 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Aug 02, 2022 01:00:10 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2022-11-01-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2022-08-02-01-00-10"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 2
+        },
+        "opportunityId": 340544,
+        "revision": 2,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 2
+          },
+          "opportunityId": 340544,
+          "revision": 2,
+          "version": 3,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 07, 2023 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Nov 17, 2022 01:00:27 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Jan 28, 2023 01:39:42 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Nov 17, 2022 01:00:27 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-11-07-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2022-11-17-01-00-27"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 3
+        },
+        "opportunityId": 340544,
+        "revision": 3,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 3
+          },
+          "opportunityId": 340544,
+          "revision": 3,
+          "version": 4,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 07, 2023 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Jan 28, 2023 01:39:42 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "May 20, 2023 12:24:17 AM EDT",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Jan 28, 2023 01:39:42 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-11-07-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2023-01-28-01-39-42"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 4
+        },
+        "opportunityId": 340544,
+        "revision": 4,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 4
+          },
+          "opportunityId": 340544,
+          "revision": 4,
+          "version": 5,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 07, 2023 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "May 20, 2023 12:24:17 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Nov 23, 2023 01:00:09 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "May 20, 2023 12:24:17 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-11-07-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2023-05-20-00-24-17"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 5
+        },
+        "opportunityId": 340544,
+        "revision": 5,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 5
+          },
+          "opportunityId": 340544,
+          "revision": 5,
+          "version": 6,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 05, 2024 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Nov 23, 2023 01:00:09 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Feb 24, 2024 12:18:58 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Nov 23, 2023 01:00:09 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-11-05-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2023-11-23-01-00-09"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 6
+        },
+        "opportunityId": 340544,
+        "revision": 6,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 6
+          },
+          "opportunityId": 340544,
+          "revision": 6,
+          "version": 7,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\r\n\nConferences\n\r\n\nProposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) and list Topology as the program of interest. Principal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.\n\r\n\nFor these types of proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and August in a given year, proposals should be submitted in September of the previous year. For events that will occur between September in a given year and the last day of February in the following year, the proposal should be submitted in April prior.\n\r\n\nProposals with budget requests that exceed $50,000 are likely to require external review, and hence are subject to longer processing time. These should be submitted roughly seven months before the event is scheduled to take place.",
+          "responseDate": "Nov 05, 2024 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Feb 24, 2024 12:18:58 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 23, 2024 01:00:05 AM EDT",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Feb 24, 2024 12:18:58 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-11-05-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2024-02-24-00-18-58"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 7
+        },
+        "opportunityId": 340544,
+        "revision": 7,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 7
+          },
+          "opportunityId": 340544,
+          "revision": 7,
+          "version": 8,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\n\nConferences\n\n\nTopology proposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"<a href=\"https://new.nsf.gov/funding/opportunities/conferences-workshops-mathematical-sciences/nsf21-541/solicitation\">Conferences and Workshops in the Mathematical Sciences</a>\" and list Topology as a program of interest.\n\n\n\n\n\nThe program&rsquo;s submission windows for conference/travel proposals are September 1-30 and April 1-30. Proposals with budgets not exceeding $50,000 should be submitted during a submission window that occursat least six months prior to the event. Proposals with budget requests that exceed $50,000 should be submitted during a submission window that occursat least eight months prior to the event.\n\n\n\n\n\nPrincipal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.",
+          "responseDate": "Nov 05, 2024 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 23, 2024 01:00:05 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Nov 21, 2024 01:00:06 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Oct 23, 2024 01:00:05 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-11-05-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2024-10-23-01-00-05"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 8
+        },
+        "opportunityId": 340544,
+        "revision": 8,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 8
+          },
+          "opportunityId": 340544,
+          "revision": 8,
+          "version": 9,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "Supports research on algebraic topology, including homotopy theory, ordinary and extraordinary homology and cohomology, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; geometric group theory; and general topology and continua theory.\n\n\nConferences\n\n\nTopology proposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"<a href=\"https://new.nsf.gov/funding/opportunities/conferences-workshops-mathematical-sciences/nsf21-541/solicitation\">Conferences and Workshops in the Mathematical Sciences</a>\" and list Topology as a program of interest.\n\n\n\n\n\nThe program&rsquo;s submission windows for conference/travel proposals are September 1-30 and April 1-30. Proposals with budgets not exceeding $50,000 should be submitted during a submission window that occursat least six months prior to the event. Proposals with budget requests that exceed $50,000 should be submitted during a submission window that occursat least eight months prior to the event.\n\n\n\n\n\nPrincipal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.",
+          "responseDate": "Nov 04, 2025 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Nov 21, 2024 01:00:06 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Nov 28, 2024 01:00:06 AM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Nov 21, 2024 01:00:06 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-11-04-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2024-11-21-01-00-06"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 9
+        },
+        "opportunityId": 340544,
+        "revision": 9,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 9
+          },
+          "opportunityId": 340544,
+          "revision": 9,
+          "version": 10,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Topology program supports research on algebraic topology, including homotopy theory, homology and cohomology theories, cobordism theory, and K-theory; topological manifolds and cell complexes, fiberings, knots, and links; differential topology and actions of groups of transformations; and geometric group theory.\n\n\nConferences\n\n\nTopology proposals for conferences, workshops, summer/winter schools, and similar activities must be submitted through the program solicitation \"<a href=\"https://new.nsf.gov/funding/opportunities/conferences-workshops-mathematical-sciences/nsf21-541/solicitation\">Conferences and Workshops in the Mathematical Sciences</a>\" and list Topology as a program of interest.\n\n\n\n\n\nThe program&rsquo;s submission windows for conference/travel proposals are September 1-30 and April 1-30. Proposals with budgets not exceeding $50,000 should be submitted during a submission window that occursat least six months prior to the event. Proposals with budget requests that exceed $50,000 should be submitted during a submission window that occursat least eight months prior to the event.\n\n\n\n\n\nPrincipal Investigators should carefully read the solicitation and relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.",
+          "responseDate": "Nov 04, 2025 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Nov 28, 2024 01:00:06 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Jul 18, 2025 11:00:12 PM EDT",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Nov 28, 2024 01:00:06 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-11-04-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2024-11-28-01-00-06"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 340544,
+          "revision": 10
+        },
+        "opportunityId": 340544,
+        "revision": 10,
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 340544,
+            "revision": 10
+          },
+          "opportunityId": 340544,
+          "revision": 10,
+          "version": 11,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Topology program supports research on algebraic topology, including chromatic, equivariant, motivic, and (un)stable homotopy, homology and cohomology theories; bordism and K-theory; topological manifolds; knots and links; geometric topology; differential topology; transformation groups; topological quantum field theories; contact and symplectic structures; infinity and model categories; and topological data analysis.\n\n\nConferences\n\n\nTopology proposals for conferences, workshops, summer/winter schools, and similar activities must be submitted to PD 22-1267 using the \"Conference\" or &ldquo;Travel&rdquo; proposal type in research.gov.\n\n\nThe program&rsquo;ssubmission windows for conference/travel proposalsare September 1-30 and April 1-30. Proposals with budgets not exceeding $50,000 should be submitted during a submission window that occursat least six months prior to the event. Proposals with budget requests that exceed $50,000 should be submitted during a submission window that occursat least eight months prior to the event.\n\n\nPrincipal Investigators should carefully read the relevant sections of the PAPPG to obtain important information regarding the substance of such proposals and note the additional requirements for travel support requests for international events.",
+          "responseDate": "Nov 04, 2025 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5551",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-22-1267",
+          "postingDate": "May 20, 2022 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2036 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Jul 18, 2025 11:00:12 PM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Dec 12, 2025 11:00:23 PM EST",
+          "createdDate": "May 20, 2022 01:00:18 AM EDT",
+          "lastUpdatedDate": "Jul 18, 2025 11:00:12 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-11-04-00-00-00",
+          "postingDateStr": "2022-05-20-00-00-00",
+          "archiveDateStr": "2036-12-04-00-00-00",
+          "createTimeStampStr": "2025-07-18-23-00-12"
+        },
+        "cfdas": [
+          {
+            "id": 401292,
+            "opportunityId": 340544,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 401295,
+            "opportunityId": 340544,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      }
+    ],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [
+      {
+        "id": 274440,
+        "topportunityId": 340544,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "PD-22-1267",
+        "opportunityTitle": "Topology",
+        "openingDate": "May 20, 2022 12:00:00 AM EDT",
+        "closingDate": "Nov 03, 2026 12:00:00 AM EST",
+        "owningAgencyCode": "NSF",
+        "contactInfo": "Tomek Bartoszynski\nE-mail: tbartosz@nsf.gov",
+        "gracePeriod": 15,
+        "electronicRequired": "N",
+        "expectedApplicationCount": 120,
+        "openToApplicantType": 3,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Dec 12, 2025 11:18:48 PM EST",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00274440",
+        "openingDateStr": "2022-05-20-00-00-00",
+        "closingDateStr": "2026-11-03-00-00-00"
+      }
+    ],
+    "originalDueDate": "Nov 01, 2022 12:00:00 AM EDT",
+    "synopsisModifiedFields": [
+      "revision",
+      "version",
+      "responseDate",
+      "createTimeStamp"
+    ],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 11,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "CLOSED"
+  }
+}

@@ -1,0 +1,1546 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 329325,
+    "revision": 14,
+    "opportunityNumber": "PD-20-1264",
+    "opportunityTitle": "Algebra and Number Theory",
+    "owningAgencyCode": "NSF",
+    "listed": "L",
+    "publisherUid": "NSFServices",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 329325,
+      "version": 15,
+      "agencyCode": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyPhone": "703-292-4203",
+      "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "agencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "topAgencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "agencyContactPhone": "703-292-4203",
+      "agencyContactName": "U.S. National Science Foundation",
+      "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+      "agencyContactEmail": "grantsgovsupport@nsf.gov",
+      "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\n\nConference proposals<br />\n\n\nThe Algebra and Number Theory program also provides support for conferences, workshops, summer/winter schools, and similar activities. Proposals should be submitted to PD 20-1264 using the \"Conference\" proposal type in research.gov.\n\n\nProposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally, should be submitted:\n\n<ul>\n<li>in May for events that will take place in January through April of the following year</li>\n<li>in October for events that will take place in May through December of the following year.</li>\n</ul>\n\nIn order to allow time for external review, proposals with budget requests exceeding $50,000 should be submitted nine to twelve months before the event is scheduled to take place.",
+      "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+      "responseDateDesc": "Second Friday of October",
+      "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+      "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+      "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+      "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+      "costSharing": false,
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "sendEmail": "N",
+      "createTimeStamp": "Oct 26, 2025 11:00:07 PM EDT",
+      "modComments": ".",
+      "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+      "lastUpdatedDate": "Oct 26, 2025 11:00:07 PM EDT",
+      "applicantTypes": [
+        {
+          "id": "99",
+          "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "responseDateStr": "2026-10-09-00-00-00",
+      "postingDateStr": "2020-10-06-00-00-00",
+      "archiveDateStr": "2026-11-08-00-00-00",
+      "createTimeStampStr": "2025-10-26-23-00-07"
+    },
+    "agencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "topAgencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 385308,
+        "opportunityId": 329325,
+        "cfdaNumber": "47.049",
+        "programTitle": "Mathematical and Physical Sciences"
+      },
+      {
+        "id": 385320,
+        "opportunityId": 329325
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 0
+        },
+        "opportunityId": 329325,
+        "revision": 0,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 0
+          },
+          "opportunityId": 329325,
+          "revision": 0,
+          "version": 1,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nFor conference proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and December in a given year, proposals should be submitted in October of the previous year. For events that will occur in January or February of a given year, proposals should be submitted in May of the preceding year. In order to allow time for external review, conference proposals with budget requests exceeding $50,000 should be submitted roughly seven months before the event is scheduled to take place.\n\r\n\nFor fiscal year 2021, the October target dates for conference proposals are waived in view of the current pandemic. Conference proposals for meetings with budget requests not exceeding $50,000 should be submitted at least four months in advance of the event.",
+          "responseDate": "Oct 09, 2020 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 06, 2020 01:00:23 AM EDT",
+          "actionType": "U",
+          "actionDate": "Oct 25, 2020 01:00:20 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2020-10-09-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2020-10-06-01-00-23"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 1
+        },
+        "opportunityId": 329325,
+        "revision": 1,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 1
+          },
+          "opportunityId": 329325,
+          "revision": 1,
+          "version": 2,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nFor conference proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and December in a given year, proposals should be submitted in October of the previous year. For events that will occur in January or February of a given year, proposals should be submitted in May of the preceding year. In order to allow time for external review, conference proposals with budget requests exceeding $50,000 should be submitted roughly seven months before the event is scheduled to take place.\n\r\n\nFor fiscal year 2021, the October target dates for conference proposals are waived in view of the current pandemic. Conference proposals for meetings with budget requests not exceeding $50,000 should be submitted at least four months in advance of the event.",
+          "responseDate": "Oct 08, 2021 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 25, 2020 01:00:20 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 27, 2020 01:00:19 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 25, 2020 01:00:20 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2021-10-08-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2020-10-25-01-00-20"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 2
+        },
+        "opportunityId": 329325,
+        "revision": 2,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 2
+          },
+          "opportunityId": 329325,
+          "revision": 2,
+          "version": 3,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nFor conference proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and December in a given year, proposals should be submitted in October of the previous year. For events that will occur in January or February of a given year, proposals should be submitted in May of the preceding year. In order to allow time for external review, conference proposals with budget requests exceeding $50,000 should be submitted roughly seven months before the event is scheduled to take place.\n\r\n\nFor fiscal year 2021, the October target dates for conference proposals are waived in view of the current pandemic. Conference proposals for meetings with budget requests not exceeding $50,000 should be submitted at least four months in advance of the event.",
+          "responseDate": "Oct 08, 2021 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 27, 2020 01:00:19 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 24, 2021 01:00:16 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 27, 2020 01:00:19 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2021-10-08-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2020-10-27-01-00-19"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 3
+        },
+        "opportunityId": 329325,
+        "revision": 3,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 3
+          },
+          "opportunityId": 329325,
+          "revision": 3,
+          "version": 4,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nFor conference proposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally at NSF, the following target dates are in effect: For events that will take place between March and December in a given year, proposals should be submitted in October of the previous year. For events that will occur in January or February of a given year, proposals should be submitted in May of the preceding year. In order to allow time for external review, conference proposals with budget requests exceeding $50,000 should be submitted roughly seven months before the event is scheduled to take place.\n\r\n\nFor fiscal year 2021, the October target dates for conference proposals are waived in view of the current pandemic. Conference proposals for meetings with budget requests not exceeding $50,000 should be submitted at least four months in advance of the event.",
+          "responseDate": "Oct 14, 2022 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 24, 2021 01:00:17 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Sep 02, 2022 01:00:16 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 24, 2021 01:00:17 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2022-10-14-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2021-10-24-01-00-17"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 4
+        },
+        "opportunityId": 329325,
+        "revision": 4,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 4
+          },
+          "opportunityId": 329325,
+          "revision": 4,
+          "version": 5,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 14, 2022 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Sep 02, 2022 01:00:16 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 30, 2022 01:00:08 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Sep 02, 2022 01:00:16 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2022-10-14-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2022-09-02-01-00-16"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 5
+        },
+        "opportunityId": 329325,
+        "revision": 5,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 5
+          },
+          "opportunityId": 329325,
+          "revision": 5,
+          "version": 6,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 13, 2023 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 30, 2022 01:00:08 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Nov 02, 2022 01:00:09 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 30, 2022 01:00:08 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-10-13-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2022-10-30-01-00-08"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 6
+        },
+        "opportunityId": 329325,
+        "revision": 6,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 6
+          },
+          "opportunityId": 329325,
+          "revision": 6,
+          "version": 7,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 13, 2023 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Nov 02, 2022 01:00:09 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Jan 28, 2023 01:42:01 AM EST",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Nov 02, 2022 01:00:09 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-10-13-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2022-11-02-01-00-09"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 7
+        },
+        "opportunityId": 329325,
+        "revision": 7,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 7
+          },
+          "opportunityId": 329325,
+          "revision": 7,
+          "version": 8,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 13, 2023 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Jan 28, 2023 01:42:01 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Jan 28, 2023 01:42:39 AM EST",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Jan 28, 2023 01:42:01 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-10-13-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2023-01-28-01-42-01"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 8
+        },
+        "opportunityId": 329325,
+        "revision": 8,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 8
+          },
+          "opportunityId": 329325,
+          "revision": 8,
+          "version": 9,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 13, 2023 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Jan 28, 2023 01:42:39 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "May 20, 2023 12:11:21 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Jan 28, 2023 01:42:39 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-10-13-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2023-01-28-01-42-39"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 9
+        },
+        "opportunityId": 329325,
+        "revision": 9,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 9
+          },
+          "opportunityId": 329325,
+          "revision": 9,
+          "version": 10,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 13, 2023 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "May 20, 2023 12:11:21 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 29, 2023 01:00:17 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "May 20, 2023 12:11:21 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2023-10-13-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2023-05-20-00-11-21"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 10
+        },
+        "opportunityId": 329325,
+        "revision": 10,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 10
+          },
+          "opportunityId": 329325,
+          "revision": 10,
+          "version": 11,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 11, 2024 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 29, 2023 01:00:17 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Feb 24, 2024 12:05:36 AM EST",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 29, 2023 01:00:17 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-10-11-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2023-10-29-01-00-17"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 11
+        },
+        "opportunityId": 329325,
+        "revision": 11,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 11
+          },
+          "opportunityId": 329325,
+          "revision": 11,
+          "version": 12,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\r\n\nConferences\n\r\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\r\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 11, 2024 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Feb 24, 2024 12:05:36 AM EST",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 27, 2024 01:00:06 AM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Feb 24, 2024 12:05:36 AM EST",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-10-11-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2024-02-24-00-05-36"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 12
+        },
+        "opportunityId": 329325,
+        "revision": 12,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 12
+          },
+          "opportunityId": 329325,
+          "revision": 12,
+          "version": 13,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\n\nConferences\n\n\nPrincipal Investigators should carefully read the program solicitation \"Conferences and Workshops in the Mathematical Sciences\" (link below) to obtain important information regarding the substance of proposals for conferences, workshops, summer/winter schools, and similar activities.\n\n\nConference proposals for meetings with budget requests not exceeding $50,000 should be submitted six to twelve months in advance of the event. Conference proposals for meetings with budget requests exceeding $50,000 should be submitted nine to twelve months in advance of the event.",
+          "responseDate": "Oct 10, 2025 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Oct 27, 2024 01:00:06 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Jun 27, 2025 11:00:08 PM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Oct 27, 2024 01:00:06 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-10-10-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2024-10-27-01-00-06"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 329325,
+          "revision": 13
+        },
+        "opportunityId": 329325,
+        "revision": 13,
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 329325,
+            "revision": 13
+          },
+          "opportunityId": 329325,
+          "revision": 13,
+          "version": 14,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "The Algebra and Number Theory program supports research in algebra, algebraic and arithmetic geometry, number theory, and representation theory.\n\n\nConference proposals<br />\n\n\nThe Algebra and Number Theory program also provides support for conferences, workshops, summer/winter schools, and similar activities. Proposals should be submitted to PD 20-1264 using the \"Conference\" proposal type in research.gov.\n\n\nProposals with budgets not exceeding $50,000, which in accordance with NSF policy can be reviewed internally, should be submitted:\n\n<ul>\n<li>in May for events that will take place in January through April of the following year</li>\n<li>in October for events that will take place in May through December of the following year.</li>\n</ul>\n\nIn order to allow time for external review, proposals with budget requests exceeding $50,000 should be submitted nine to twelve months before the event is scheduled to take place.",
+          "responseDate": "Oct 10, 2025 12:00:00 AM EDT",
+          "responseDateDesc": "Second Friday of October",
+          "fundingDescLinkUrl": "http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=5431",
+          "fundingDescLinkDesc": "NSF Program Desccription PD-20-1264",
+          "postingDate": "Oct 06, 2020 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "createTimeStamp": "Jun 27, 2025 11:00:08 PM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 26, 2025 11:00:07 PM EDT",
+          "createdDate": "Oct 06, 2020 01:00:23 AM EDT",
+          "lastUpdatedDate": "Jun 27, 2025 11:00:08 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "99",
+              "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-10-10-00-00-00",
+          "postingDateStr": "2020-10-06-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2025-06-27-23-00-08"
+        },
+        "cfdas": [
+          {
+            "id": 385308,
+            "opportunityId": 329325,
+            "revision": 13,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 385320,
+            "opportunityId": 329325,
+            "revision": 13
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      }
+    ],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [
+      {
+        "id": 263696,
+        "topportunityId": 329325,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "PD-20-1264",
+        "opportunityTitle": "Algebra and Number Theory",
+        "openingDate": "Oct 06, 2020 12:00:00 AM EDT",
+        "closingDate": "Oct 09, 2026 12:00:00 AM EDT",
+        "owningAgencyCode": "NSF",
+        "contactInfo": "J. Matthew Douglass\nE-mail: mdouglas@nsf.gov\nPhone: (703) 292-2467",
+        "gracePeriod": 15,
+        "electronicRequired": "N",
+        "expectedApplicationCount": 330,
+        "openToApplicantType": 3,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Oct 26, 2025 11:13:46 PM EDT",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00263696",
+        "openingDateStr": "2020-10-06-00-00-00",
+        "closingDateStr": "2026-10-09-00-00-00"
+      }
+    ],
+    "originalDueDate": "Oct 09, 2020 12:00:00 AM EDT",
+    "originalDueDateDesc": "Second Friday of October",
+    "synopsisModifiedFields": [
+      "revision",
+      "version",
+      "responseDate",
+      "createTimeStamp"
+    ],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 14,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "ARCHIVED"
+  }
+}

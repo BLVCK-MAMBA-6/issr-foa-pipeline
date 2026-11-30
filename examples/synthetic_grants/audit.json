@@ -1,0 +1,324 @@
+{
+  "pipeline_version": "1.0.0",
+  "source_kind": "grants_api",
+  "source_url": "https://www.grants.gov/search-results-detail/355678",
+  "resolved_url": "https://api.grants.gov/v1/api/fetchOpportunity",
+  "source_content_sha256": "995b27ea83565c01056af3d0c9e6fd680b3719091a98a266c7333ed4ca769712",
+  "taxonomy_sha256": "6651b0fcf2f5df18e3399155f20f839f120859679439468f02324fe601e21c3a",
+  "threshold": 0.45,
+  "section_weights": {
+    "title": 1.0,
+    "synopsis": 0.75,
+    "boilerplate": 0.25
+  },
+  "score_type": "uncalibrated deterministic lexical score",
+  "score_formula": "max_s(weight_s * (1 - exp(-nonoverlapping_hits_s)))",
+  "sections": {
+    "title": "Artificial Intelligence for Rural Mental Health",
+    "synopsis": "Support natural language processing and geospatial analysis to improve mental health in rural communities.\nProjects should use mixed methods and community engagement to study adolescents and health equity.",
+    "boilerplate": "Others (see eligibility text)\nUniversities may apply. Data sharing requirements apply. Cybersecurity compliance is required."
+  },
+  "decisions": [
+    {
+      "tag_id": "domain.ai",
+      "counts": {
+        "title": 1,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": 0.632121,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.632121,
+      "emitted": true
+    },
+    {
+      "tag_id": "domain.climate",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "domain.cybersecurity",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 1
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": 0.15803
+      },
+      "confidence": 0.15803,
+      "emitted": false
+    },
+    {
+      "tag_id": "domain.mental_health",
+      "counts": {
+        "title": 1,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": 0.632121,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.632121,
+      "emitted": true
+    },
+    {
+      "tag_id": "domain.public_health",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "method.causal",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "method.clinical_trial",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "method.geospatial",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "method.mixed_methods",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "method.nlp",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "population.children",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "population.older_adults",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "population.rural",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "population.underserved",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "population.veterans",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "theme.community",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "theme.equity",
+      "counts": {
+        "title": 0,
+        "synopsis": 1,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": 0.47409,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.47409,
+      "emitted": true
+    },
+    {
+      "tag_id": "theme.open_science",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 1
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": 0.15803
+      },
+      "confidence": 0.15803,
+      "emitted": false
+    },
+    {
+      "tag_id": "theme.translation",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    },
+    {
+      "tag_id": "theme.workforce",
+      "counts": {
+        "title": 0,
+        "synopsis": 0,
+        "boilerplate": 0
+      },
+      "section_scores": {
+        "title": -0.0,
+        "synopsis": -0.0,
+        "boilerplate": -0.0
+      },
+      "confidence": 0.0,
+      "emitted": false
+    }
+  ],
+  "warnings": []
+}

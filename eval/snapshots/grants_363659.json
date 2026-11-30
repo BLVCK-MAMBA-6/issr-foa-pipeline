@@ -1,0 +1,176 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 363659,
+    "revision": 0,
+    "opportunityNumber": "25-538",
+    "opportunityTitle": "Incorporating Human Behavior in Epidemiological Models (IHBEM)",
+    "owningAgencyCode": "NSF",
+    "listed": "L",
+    "publisherUid": "5990951853740090865314141184033594214",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 363659,
+      "version": 1,
+      "agencyCode": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyPhone": "703-292-4203",
+      "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "agencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "topAgencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "agencyContactPhone": "703-292-4203",
+      "agencyContactName": "U.S. National Science Foundation",
+      "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+      "agencyContactEmail": "grantsgovsupport@nsf.gov",
+      "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "synopsisDesc": "<p>The Incorporating Human Behavior in Epidemiological Models (IHBEM) program supports research that incorporates social and behavioral processes in mathematical epidemiological models.&nbsp;The program provides support for projects that involve integrated participation from the mathematical and social, behavioral, and economic sciences.</p>",
+      "responseDateDesc": "Funding Opportunity is Archived, Proposals are not accepted",
+      "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf25538",
+      "fundingDescLinkDesc": "NSF Publication 25-538",
+      "postingDate": "Aug 19, 2026 12:00:00 AM EDT",
+      "archiveDate": "Aug 20, 2026 12:00:00 AM EDT",
+      "costSharing": false,
+      "numberOfAwards": "15",
+      "estimatedFunding": "6000000",
+      "estimatedFundingFormatted": "6,000,000",
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n\n*Who May Serve as PI:\nThere are no restrictions or limits.",
+      "createTimeStamp": "Aug 19, 2026 11:00:14 AM EDT",
+      "createdDate": "Aug 19, 2026 11:00:14 AM EDT",
+      "lastUpdatedDate": "Aug 19, 2026 11:00:14 AM EDT",
+      "applicantTypes": [
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "postingDateStr": "2026-08-19-00-00-00",
+      "archiveDateStr": "2026-08-20-00-00-00",
+      "createTimeStampStr": "2026-08-19-11-00-14"
+    },
+    "agencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "topAgencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 435143,
+        "opportunityId": 363659,
+        "cfdaNumber": "47.049",
+        "programTitle": "Mathematical and Physical Sciences"
+      },
+      {
+        "id": 435144,
+        "opportunityId": 363659,
+        "cfdaNumber": "47.074",
+        "programTitle": "Biological Sciences"
+      },
+      {
+        "id": 435145,
+        "opportunityId": 363659,
+        "cfdaNumber": "47.075",
+        "programTitle": "Social, Behavioral, and Economic Sciences"
+      },
+      {
+        "id": 435147,
+        "opportunityId": 363659,
+        "cfdaNumber": "93.279",
+        "programTitle": "Drug Use and Addiction Research Programs"
+      },
+      {
+        "id": 435146,
+        "opportunityId": 363659,
+        "cfdaNumber": "93.322",
+        "programTitle": "CDC Partnership: Strengthening Public Health Laboratories"
+      },
+      {
+        "id": 435148,
+        "opportunityId": 363659
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [
+      {
+        "id": 294019,
+        "topportunityId": 363659,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "25-538",
+        "opportunityTitle": "Incorporating Human Behavior in Epidemiological Models (IHBEM)",
+        "openingDate": "Aug 19, 2026 12:00:00 AM EDT",
+        "closingDate": "Aug 20, 2026 12:00:00 AM EDT",
+        "owningAgencyCode": "NSF",
+        "contactInfo": "Zhilan J. Feng\nE-mail: zfeng@nsf.gov\nPhone: (703) 292-7523",
+        "electronicRequired": "N",
+        "expectedApplicationCount": 60,
+        "expectedApplicationSize": 50,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Aug 19, 2026 11:00:19 AM EDT",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00294019",
+        "openingDateStr": "2026-08-19-00-00-00",
+        "closingDateStr": "2026-08-20-00-00-00"
+      }
+    ],
+    "originalDueDateDesc": "Funding Opportunity is Archived, Proposals are not accepted",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "ARCHIVED"
+  }
+}

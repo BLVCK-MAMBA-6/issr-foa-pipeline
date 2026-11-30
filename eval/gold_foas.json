@@ -1,0 +1,345 @@
+{
+  "format_version": 1,
+  "annotation_policy": "eval/ANNOTATION_POLICY.md; labels manually drafted by the assistant from source text before the first new benchmark prediction; not independent human gold.",
+  "taxonomy_sha256": "6651b0fcf2f5df18e3399155f20f839f120859679439468f02324fe601e21c3a",
+  "case_count": 15,
+  "cases": [
+    {
+      "case_id": "grants_355678",
+      "source_url": "https://www.grants.gov/search-results-detail/355678",
+      "snapshot": "snapshots/grants_355678.json",
+      "snapshot_sha256": "a8c2bc8365e55a10156b95557ac3c1af16575c47670683e623026a05ffe696e6",
+      "expected_foa_id": "80JSC024NA001-FLAGSHIP2",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [],
+      "boilerplate_negatives": [],
+      "scope_notes": "Crew physiology: EVA prebreathe, exploration atmosphere and venous thrombosis in spaceflight. These are outside the compact ontology; generic human health is not population/public health."
+    },
+    {
+      "case_id": "grants_363602",
+      "source_url": "https://www.grants.gov/search-results-detail/363602",
+      "snapshot": "snapshots/grants_363602.json",
+      "snapshot_sha256": "0c4119684ed0716fe20e46d9eed8350787bf9ecd2f657d382cc90f77dee70a94",
+      "expected_foa_id": "O-BJA-2026-172676",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "evidence_span": "mental health and substance use treatment",
+          "rationale": "Mental-health treatment is the central funded service, even though this is a justice/service grant rather than basic research."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Do not infer clinical trials from the word intervention or community engagement from service networks alone."
+    },
+    {
+      "case_id": "grants_364068",
+      "source_url": "https://www.grants.gov/search-results-detail/364068",
+      "snapshot": "snapshots/grants_364068.json",
+      "snapshot_sha256": "e85fd667db3c9e3c8dda4b9e4ff94e35c93d1b7faa4b2b825e6b2ac2c8a0e1cb",
+      "expected_foa_id": "24-554",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.ai",
+          "evidence_span": "artificial intelligence (AI) technologies",
+          "rationale": "Mathematical reasoning is explicitly investigated through AI technologies."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Formal methods and mathematics have no separate concept in this ontology."
+    },
+    {
+      "case_id": "grants_353936",
+      "source_url": "https://www.grants.gov/search-results-detail/353936",
+      "snapshot": "snapshots/grants_353936.json",
+      "snapshot_sha256": "d0c87d6f839b5f3073a04031bbd753fe872b22d75a27e239dc54f6e6f6b97f11",
+      "expected_foa_id": "24-569",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.ai",
+          "evidence_span": "mathematical and theoretical foundations of AI",
+          "rationale": "AI foundations are the substantive research objective."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Natural language processing is a motivating example of earlier AI successes, not an explicitly proposed method or program focus. Generic interdisciplinary collaboration is not community engagement."
+    },
+    {
+      "case_id": "grants_359201",
+      "source_url": "https://www.grants.gov/search-results-detail/359201",
+      "snapshot": "snapshots/grants_359201.json",
+      "snapshot_sha256": "bc361c0782edef095bd23cfe54ea14e9eb4b61bf52a5f7c543f77af9399c7aca",
+      "expected_foa_id": "RFA-MH-27-180",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "evidence_span": "mental health needs of older adults with serious mental illness",
+          "rationale": "Mental illness is the central problem."
+        },
+        {
+          "tag_id": "population.older_adults",
+          "evidence_span": "older adults with serious mental illness",
+          "rationale": "Older adults are the target population."
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "evidence_span": "R01 Clinical Trial Optional",
+          "rationale": "The notice explicitly permits clinical trials; optional funded methods qualify, prohibited methods do not."
+        },
+        {
+          "tag_id": "theme.equity",
+          "evidence_span": "fair and impartial mental health care access, utilization, quality, and outcomes",
+          "rationale": "Investigating unequal access and outcomes is a substantive health-equity objective, despite different wording."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Do not label generic biomedical treatment as population/public health without a population-health objective."
+    },
+    {
+      "case_id": "grants_363659",
+      "source_url": "https://www.grants.gov/search-results-detail/363659",
+      "snapshot": "snapshots/grants_363659.json",
+      "snapshot_sha256": "60a76f91cf4c0cbefada8cbf5b75f9eddb4cb571986de79e978caa060d10423b",
+      "expected_foa_id": "25-538",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.public_health",
+          "evidence_span": "mathematical epidemiological models",
+          "rationale": "Epidemiological modeling is a population/public-health research topic; adjective variation should not change the semantic label."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Mathematical models alone do not imply causal inference or geospatial analysis."
+    },
+    {
+      "case_id": "grants_363179",
+      "source_url": "https://www.grants.gov/search-results-detail/363179",
+      "snapshot": "snapshots/grants_363179.json",
+      "snapshot_sha256": "05bedccf7b8c9fc00c0b8594838648db799e3ca5e5aa9bc820e34262bdcfb884",
+      "expected_foa_id": "NTIA-PWSCIF-26-01",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.ai",
+          "evidence_span": "native artificial intelligence",
+          "rationale": "Develops AI-native radio-access-network capabilities."
+        },
+        {
+          "tag_id": "domain.cybersecurity",
+          "evidence_span": "development of a secure compute environment",
+          "rationale": "Building a secure digital-compute environment is a central deliverable here, rather than generic submission security."
+        },
+        {
+          "tag_id": "theme.translation",
+          "evidence_span": "accelerating commercial deployments",
+          "rationale": "Commercial deployment and a demonstrated business case are explicit program objectives."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Cybersecurity and translation are semantic judgments that particularly warrant independent review; no social population is inferred."
+    },
+    {
+      "case_id": "grants_361318",
+      "source_url": "https://www.grants.gov/search-results-detail/361318",
+      "snapshot": "snapshots/grants_361318.json",
+      "snapshot_sha256": "c631abd2f3f496ced810cd9e85632124cae481295969a23d6b2bfbada2af4743",
+      "expected_foa_id": "RFA-LM-28-001",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.ai",
+          "evidence_span": "artificial intelligence/machine learning",
+          "rationale": "Trains researchers specifically in AI/ML."
+        },
+        {
+          "tag_id": "theme.workforce",
+          "evidence_span": "predoctoral and postdoctoral training programs",
+          "rationale": "Training the STEM research workforce is the main objective."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Independent Clinical Trial Not Allowed is a prohibition, not evidence that the FOA funds clinical trials. Biomedical informatics is not automatically NLP or public health."
+    },
+    {
+      "case_id": "grants_357524",
+      "source_url": "https://www.grants.gov/search-results-detail/357524",
+      "snapshot": "snapshots/grants_357524.json",
+      "snapshot_sha256": "4685fd928c813f3fe0c7c715b41b2e8df54bc0b0d4b123d3a586ae500beb7243",
+      "expected_foa_id": "PAR-25-310",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "evidence_span": "services for youth mental health",
+          "rationale": "Youth mental-health services are the primary problem."
+        },
+        {
+          "tag_id": "population.children",
+          "evidence_span": "youth mental health",
+          "rationale": "Youth are the target population."
+        },
+        {
+          "tag_id": "population.rural",
+          "evidence_span": "those living in rural areas",
+          "rationale": "Explicitly targets rural beneficiaries, even though the matcher lacks this exact synonym."
+        },
+        {
+          "tag_id": "population.underserved",
+          "evidence_span": "other under-resourced areas",
+          "rationale": "Under-resourced and insecure-housing populations are substantive targets."
+        },
+        {
+          "tag_id": "theme.equity",
+          "evidence_span": "systemic barriers to access and quality of mental health care",
+          "rationale": "Removing systemic access barriers for underserved youth is a health-equity objective."
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "evidence_span": "R01 Clinical Trial Optional",
+          "rationale": "Clinical trials are an explicitly permitted funded method."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "A provider workforce shortage does not itself make the FOA a STEM workforce-training grant."
+    },
+    {
+      "case_id": "grants_357434",
+      "source_url": "https://www.grants.gov/search-results-detail/357434",
+      "snapshot": "snapshots/grants_357434.json",
+      "snapshot_sha256": "4e9b5d62e2bddffa8b61683719e4195a5899ca8e3d7022247230b26817d4431e",
+      "expected_foa_id": "PAR-25-285",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "evidence_span": "outcomes of mental health services",
+          "rationale": "Mental-health service systems are the central topic."
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "evidence_span": "well-powered clinical trials",
+          "rationale": "Clinical trials are explicitly funded and required."
+        },
+        {
+          "tag_id": "theme.equity",
+          "evidence_span": "access, equity, engagement/utilization",
+          "rationale": "Equity of access is an explicit system-intervention objective."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Schools and child-welfare systems appear as examples among settings; children are not a primary target population of this broadly scoped notice."
+    },
+    {
+      "case_id": "grants_364202",
+      "source_url": "https://www.grants.gov/search-results-detail/364202",
+      "snapshot": "snapshots/grants_364202.json",
+      "snapshot_sha256": "429fadbccf12d66857e5856ea49502dda41e01f6d9752e44a078f4d400544855",
+      "expected_foa_id": "EPA-OLEM-OBLR-26-06",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.climate",
+          "evidence_span": "cleanup activities at brownfield sites",
+          "rationale": "This falls under the environment half of the broad Climate and environment concept: remediation of hazardous/petroleum contamination."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "The label is environmental remediation, not a claim that the notice explicitly funds climate-change research. A service/cleanup grant can still have a substantive domain, just as the BJA service grant has mental health."
+    },
+    {
+      "case_id": "grants_363268",
+      "source_url": "https://www.grants.gov/search-results-detail/363268",
+      "snapshot": "snapshots/grants_363268.json",
+      "snapshot_sha256": "8a8190f39450614e3dbc163545a84d1584245894f72bceb21b95b6b54c2c617a",
+      "expected_foa_id": "26-512",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "domain.ai",
+          "evidence_span": "scientific discovery and innovation using artificial intelligence",
+          "rationale": "AI-based scientific dataset reuse is the primary objective."
+        },
+        {
+          "tag_id": "theme.community",
+          "evidence_span": "the process for scientific communities to contribute to the datasets",
+          "rationale": "Community contribution and governance are substantive project-design requirements, rather than a generic invitation to collaborate."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Do not infer open science solely from dataset use: this API synopsis does not explicitly require open access, FAIR data or data sharing. Dataset-security safeguards alone are not a cybersecurity research objective."
+    },
+    {
+      "case_id": "grants_329325",
+      "source_url": "https://www.grants.gov/search-results-detail/329325",
+      "snapshot": "snapshots/grants_329325.json",
+      "snapshot_sha256": "19a36451e14aacc9b15bc37d3a029e43d5c70624a29267a5b0f297cd6ce662d7",
+      "expected_foa_id": "PD-20-1264",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [],
+      "boilerplate_negatives": [],
+      "scope_notes": "Algebra, arithmetic geometry, number theory and representation theory are outside the ontology. Generic mathematical research and conferences are not STEM workforce development."
+    },
+    {
+      "case_id": "grants_340544",
+      "source_url": "https://www.grants.gov/search-results-detail/340544",
+      "snapshot": "snapshots/grants_340544.json",
+      "snapshot_sha256": "9f5394842db3c44bb0afd731618cfbc1987701b349dc559ff189529b8d0730bb",
+      "expected_foa_id": "PD-22-1267",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [],
+      "boilerplate_negatives": [],
+      "scope_notes": "Pure topology and its mathematical subfields are outside the ontology. Topological data analysis alone is not an explicit AI, NLP, causal or geospatial method."
+    },
+    {
+      "case_id": "grants_348985",
+      "source_url": "https://www.grants.gov/search-results-detail/348985",
+      "snapshot": "snapshots/grants_348985.json",
+      "snapshot_sha256": "ad3795d3f822fa17701d19d140da294eab0796f7ae3b468f45f37f69f1bab4ab",
+      "expected_foa_id": "23-601",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "reviewer": "ChatGPT source review; independent human review pending",
+      "expected_tags": [
+        {
+          "tag_id": "theme.workforce",
+          "evidence_span": "active research participation by undergraduate students",
+          "rationale": "Providing undergraduates with research training is the primary STEM workforce-development objective."
+        }
+      ],
+      "boilerplate_negatives": [],
+      "scope_notes": "Undergraduates are not equivalent to children. The API synopsis does not identify a target underserved population or research domain."
+    }
+  ]
+}

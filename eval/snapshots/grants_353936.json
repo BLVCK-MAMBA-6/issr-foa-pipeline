@@ -1,0 +1,1055 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 353936,
+    "revision": 7,
+    "opportunityNumber": "24-569",
+    "opportunityTitle": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+    "owningAgencyCode": "NSF",
+    "listed": "L",
+    "publisherUid": "5990951853740090865314141184033594214",
+    "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 353936,
+      "version": 8,
+      "agencyCode": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyPhone": "703-292-4203",
+      "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "agencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "topAgencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "agencyContactPhone": "703-292-4203",
+      "agencyContactName": "U.S. National Science Foundation",
+      "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+      "agencyContactEmail": "grantsgovsupport@nsf.gov",
+      "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "synopsisDesc": "<p><span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.&nbsp;&nbsp;</p>\n<p>The National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.</p>\n<p><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the&nbsp;</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span></p>\n<p>The overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.&nbsp;&nbsp;</p>\n<div>&nbsp;</div>",
+      "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+      "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+      "fundingDescLinkDesc": "NSF Publication 24-569",
+      "postingDate": "May 02, 2024 12:00:00 AM EDT",
+      "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+      "costSharing": false,
+      "estimatedFunding": "8500000",
+      "estimatedFundingFormatted": "8,500,000",
+      "awardCeiling": "1500000",
+      "awardCeilingFormatted": "1,500,000",
+      "awardFloor": "500000",
+      "awardFloorFormatted": "500,000",
+      "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.\n\n*Who May Serve as PI:\nAs of the date the proposal is submitted, any PI, co-PI, or senior/key personnel must hold either:&amp;nbsp;\n\na tenured or tenure-track position, or&amp;nbsp;\na primary, full-time, paid appointment in a research or teaching position&amp;nbsp;\n\nat a US-based campus of an organization eligible to submit to this solicitation (see above), with exceptions granted for family or medical leave, as determined by the submitting organization. Individuals with primary appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&amp;nbsp;",
+      "sendEmail": "Y",
+      "createTimeStamp": "Oct 02, 2026 10:06:08 AM EDT",
+      "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+      "createdDate": "May 02, 2024 01:00:20 AM EDT",
+      "lastUpdatedDate": "Oct 02, 2026 10:06:08 AM EDT",
+      "applicantTypes": [
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "responseDateStr": "2026-10-09-00-00-00",
+      "postingDateStr": "2024-05-02-00-00-00",
+      "archiveDateStr": "2026-11-08-00-00-00",
+      "createTimeStampStr": "2026-10-02-10-06-08"
+    },
+    "agencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "topAgencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 420026,
+        "opportunityId": 353936,
+        "cfdaNumber": "47.041",
+        "programTitle": "Engineering"
+      },
+      {
+        "id": 420025,
+        "opportunityId": 353936,
+        "cfdaNumber": "47.049",
+        "programTitle": "Mathematical and Physical Sciences"
+      },
+      {
+        "id": 420027,
+        "opportunityId": 353936,
+        "cfdaNumber": "47.070",
+        "programTitle": "Computer and Information Science and Engineering"
+      },
+      {
+        "id": 420024,
+        "opportunityId": 353936,
+        "cfdaNumber": "47.075",
+        "programTitle": "Social, Behavioral, and Economic Sciences"
+      },
+      {
+        "id": 420028,
+        "opportunityId": 353936
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 0
+        },
+        "opportunityId": 353936,
+        "revision": 0,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 0
+          },
+          "opportunityId": 353936,
+          "revision": 0,
+          "version": 1,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.\n\r\n\nThe National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.\n\r\n\n<span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;across this interdisciplinary research community and from diverse institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span>\n\r\n\nThe overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.\n\r\n<div></div>",
+          "responseDate": "Oct 10, 2024 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -\n&lt;span&gt;Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.&lt;/span&gt;\n\n\n*Who May Serve as PI:\n&lt;div class=&quot;OutlineElement Ltr SCXW177155816 BCX0&quot;&gt;\r\n&lt;p class=&quot;Paragraph SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;As of the date the proposal is &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitted&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;, any PI, co-PI, or senior/key personnel must hold either:&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;\n\r\n&lt;ul&gt;\r\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a tenured or tenure-track position, &lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;or&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/li&gt;\r\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a primary, full-time, paid appointment in a research or teaching position&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\r\n&lt;/ul&gt;\r\n&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;at a US-based campus of an organization eligible to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submit&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; to this solicitation (see above), with exceptions granted for family or medical leave, as &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;determined&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; by the &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitting&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; organization. Individuals with &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;primary&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt; appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/div&gt;",
+          "createTimeStamp": "May 02, 2024 01:00:20 AM EDT",
+          "actionType": "U",
+          "actionDate": "Oct 18, 2024 01:00:14 AM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "May 02, 2024 01:00:20 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2024-10-10-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2024-05-02-01-00-20"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 1
+        },
+        "opportunityId": 353936,
+        "revision": 1,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 1
+          },
+          "opportunityId": 353936,
+          "revision": 1,
+          "version": 2,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4261",
+          "agencyContactName": "National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.\n\n\nThe National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.\n\n\n<span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;across this interdisciplinary research community and from diverse institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span>\n\n\nThe overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.\n\n<div></div>",
+          "responseDate": "Oct 10, 2025 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -\n&lt;span&gt;Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.&lt;/span&gt;\n\n\n*Who May Serve as PI:\n&lt;div class=&quot;OutlineElement Ltr SCXW177155816 BCX0&quot;&gt;\n&lt;p class=&quot;Paragraph SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;As of the date the proposal is &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitted&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;, any PI, co-PI, or senior/key personnel must hold either:&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;\n\n&lt;ul&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a tenured or tenure-track position, &lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;or&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a primary, full-time, paid appointment in a research or teaching position&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;at a US-based campus of an organization eligible to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submit&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; to this solicitation (see above), with exceptions granted for family or medical leave, as &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;determined&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; by the &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitting&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; organization. Individuals with &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;primary&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt; appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/div&gt;",
+          "createTimeStamp": "Oct 18, 2024 01:00:14 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "May 01, 2025 01:00:13 AM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "Oct 18, 2024 01:00:14 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-10-10-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2024-10-18-01-00-14"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "responseDate",
+          "applicantEligibilityDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 2
+        },
+        "opportunityId": 353936,
+        "revision": 2,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 2
+          },
+          "opportunityId": 353936,
+          "revision": 2,
+          "version": 3,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.\n\n\nThe National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.\n\n\n<span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span>\n\n\nThe overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.\n\n<div></div>",
+          "responseDate": "Oct 10, 2025 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -\n&lt;span&gt;Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.&lt;/span&gt;\n\n\n*Who May Serve as PI:\n&lt;div class=&quot;OutlineElement Ltr SCXW177155816 BCX0&quot;&gt;\n&lt;p class=&quot;Paragraph SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;As of the date the proposal is &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitted&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;, any PI, co-PI, or senior/key personnel must hold either:&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;\n\n&lt;ul&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a tenured or tenure-track position, &lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;or&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a primary, full-time, paid appointment in a research or teaching position&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;at a US-based campus of an organization eligible to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submit&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; to this solicitation (see above), with exceptions granted for family or medical leave, as &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;determined&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; by the &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitting&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; organization. Individuals with &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;primary&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt; appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/div&gt;",
+          "createTimeStamp": "May 01, 2025 01:00:13 AM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Oct 18, 2025 11:00:19 PM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "May 01, 2025 01:00:13 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2025-10-10-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2025-05-01-01-00-13"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 3
+        },
+        "opportunityId": 353936,
+        "revision": 3,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 3
+          },
+          "opportunityId": 353936,
+          "revision": 3,
+          "version": 4,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.\n\n\nThe National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.\n\n\n<span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span>\n\n\nThe overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.\n\n<div></div>",
+          "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -\n&lt;span&gt;Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.&lt;/span&gt;\n\n\n*Who May Serve as PI:\n&lt;div class=&quot;OutlineElement Ltr SCXW177155816 BCX0&quot;&gt;\n&lt;p class=&quot;Paragraph SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;As of the date the proposal is &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitted&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;, any PI, co-PI, or senior/key personnel must hold either:&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;\n\n&lt;ul&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a tenured or tenure-track position, &lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;or&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a primary, full-time, paid appointment in a research or teaching position&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;at a US-based campus of an organization eligible to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submit&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; to this solicitation (see above), with exceptions granted for family or medical leave, as &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;determined&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; by the &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitting&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; organization. Individuals with &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;primary&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt; appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/div&gt;",
+          "createTimeStamp": "Oct 18, 2025 11:00:19 PM EDT",
+          "sendEmail": "N",
+          "modComments": ".",
+          "actionType": "U",
+          "actionDate": "Sep 23, 2026 05:29:21 PM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "Oct 18, 2025 11:00:19 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-10-09-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2025-10-18-23-00-19"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "responseDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 4
+        },
+        "opportunityId": 353936,
+        "revision": 4,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 4
+          },
+          "opportunityId": 353936,
+          "revision": 4,
+          "version": 5,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.The National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.<span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span>The overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.<div></div>",
+          "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.  -&lt;span&gt;Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.&lt;/span&gt;*Who May Serve as PI:&lt;div class=&quot;OutlineElement Ltr SCXW177155816 BCX0&quot;&gt;&lt;p class=&quot;Paragraph SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;As of the date the proposal is &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitted&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;, any PI, co-PI, or senior/key personnel must hold either:&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;ul&gt;&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a tenured or tenure-track position, &lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;or&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;a primary, full-time, paid appointment in a research or teaching position&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;at a US-based campus of an organization eligible to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submit&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; to this solicitation (see above), with exceptions granted for family or medical leave, as &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;determined&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; by the &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt;submitting&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW177155816 BCX0&quot;&gt; organization. Individuals with &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt;primary&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;TrackChangeTextInsertion TrackedChange SCXW177155816 BCX0&quot;&gt;&lt;span class=&quot;TextRun SCXW177155816 BCX0&quot; lang=&quot;EN-US&quot; xml:lang=&quot;EN-US&quot; data-contrast=&quot;none&quot;&gt; appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP TrackedChange SCXW177155816 BCX0&quot; data-ccp-props=&quot;{&quot;&gt;&lt;/span&gt;&lt;/div&gt;",
+          "createTimeStamp": "Sep 23, 2026 05:29:21 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Sep 23, 2026 05:29:21 PM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "Sep 23, 2026 05:29:21 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-10-09-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2026-09-23-17-29-21"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "opportunityTitle",
+          "synopsisDesc",
+          "applicantEligibilityDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 5
+        },
+        "opportunityId": 353936,
+        "revision": 5,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 5
+          },
+          "opportunityId": 353936,
+          "revision": 5,
+          "version": 6,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p><span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.&nbsp;&nbsp;</p>\n<p>The National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.</p>\n<p><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the&nbsp;</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span></p>\n<p>The overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.&nbsp;&nbsp;</p>\n<div>&nbsp;</div>",
+          "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.\n\n*Who May Serve as PI:\nAs of the date the proposal is submitted, any PI, co-PI, or senior/key personnel must hold either:&amp;nbsp;\n\na tenured or tenure-track position, or&amp;nbsp;\na primary, full-time, paid appointment in a research or teaching position&amp;nbsp;\n\nat a US-based campus of an organization eligible to submit to this solicitation (see above), with exceptions granted for family or medical leave, as determined by the submitting organization. Individuals with primary appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&amp;nbsp;",
+          "createTimeStamp": "Sep 23, 2026 05:29:21 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Sep 24, 2026 09:12:48 AM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "Sep 23, 2026 05:29:21 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-10-09-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2026-09-23-17-29-21"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "applicantEligibilityDesc"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 353936,
+          "revision": 6
+        },
+        "opportunityId": 353936,
+        "revision": 6,
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 353936,
+            "revision": 6
+          },
+          "opportunityId": 353936,
+          "revision": 6,
+          "version": 7,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p><span class=\"TextRun SCXW5499492 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW5499492 BCX9\">Machine Learning and Artificial Intelligence (AI) are enabling extraordinary scientific breakthroughs in fields ranging from protein folding, natural language processing, drug synthesis, and recommender </span></span>systems to the discovery of novel engineering materials and products. These achievements lie at the confluence of mathematics, statistics, engineering and computer science, yet a clear explanation of the remarkable power and also the limitations of such AI systems has eluded scientists from all disciplines. Critical foundational gaps remain that, if not properly addressed, will soon limit advances in machine learning, curbing progress in artificial intelligence. It appears increasingly unlikely that these critical gaps can be surmounted with increased computational power and experimentation alone. Deeper mathematical understanding is essential to ensuring that AI can be harnessed to meet the future needs of society and enable broad scientific discovery, while forestalling the unintended consequences of a disruptive technology.&nbsp;&nbsp;</p>\n<p>The National Science Foundation Directorates for Mathematical and Physical Sciences (MPS), Computer and Information Science and Engineering (CISE), Engineering (ENG), and Social, Behavioral and Economic Sciences (SBE) will jointly sponsor research collaborations consisting of mathematicians, statisticians, computer scientists, engineers, and social and behavioral scientists focused on the mathematical and theoretical foundations of AI. Research activities should focus on the most challenging mathematical and theoretical questions aimed at understanding the capabilities, limitations, and emerging properties of AI methods as well as the development of novel, and mathematically grounded, design and analysis principles for the current and next generation of AI approaches.</p>\n<p><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">Specific research goals include: establishing a fundamental mathematical understanding of the&nbsp;</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">factors determining the </span></span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">capabilities and limitations of</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"> current </span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">and emerging </span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">generation</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW112196119 BCX9\"><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s</span></span><span class=\"TextRun SCXW112196119 BCX9\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW112196119 BCX9\"> of</span><span class=\"NormalTextRun CommentStart CommentHighlightPipeRest CommentHighlightRest SCXW112196119 BCX9\"> AI systems,</span></span> including, but not limited to, foundation models, generative models, deep learning, statistical learning, federated learning, and other evolving paradigms; the development of mathematically grounded design and analysis principles for the current and next generations of AI systems; rigorous approaches for characterizing and validating machine learning algorithms and their predictions; research enabling provably reliable, translational, general-purpose AI systems and algorithms; e<span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">ncouragement of new collaborations</span><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">&#8239;in this interdisciplinary research community and between institution</span><span class=\"TrackChangeTextInsertion TrackedChange SCXW130074789 BCX0\"><span class=\"TextRun SCXW130074789 BCX0\" lang=\"EN-US\" xml:lang=\"EN-US\" data-contrast=\"none\">s.</span></span></p>\n<p>The overall goal is to establish innovative and principled design and analysis approaches for AI technology using creative yet theoretically grounded mathematical and statistical frameworks, yielding explainable and interpretable models that can enable sustainable, socially responsible, and trustworthy AI.&nbsp;&nbsp;</p>\n<div>&nbsp;</div>",
+          "responseDate": "Oct 09, 2026 12:00:00 AM EDT",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf24569",
+          "fundingDescLinkDesc": "NSF Publication 24-569",
+          "postingDate": "May 02, 2024 12:00:00 AM EDT",
+          "archiveDate": "Nov 08, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "estimatedFunding": "8500000",
+          "estimatedFundingFormatted": "8,500,000",
+          "awardCeiling": "1500000",
+          "awardCeilingFormatted": "1,500,000",
+          "awardFloor": "500000",
+          "awardFloorFormatted": "500,000",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Institutions of Higher Education (IHEs) - Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members.\n\n*Who May Serve as PI:\nAs of the date the proposal is submitted, any PI, co-PI, or senior/key personnel must hold either:&amp;nbsp;\n\na tenured or tenure-track position, or&amp;nbsp;\na primary, full-time, paid appointment in a research or teaching position&amp;nbsp;\n\nat a US-based campus of an organization eligible to submit to this solicitation (see above), with exceptions granted for family or medical leave, as determined by the submitting organization. Individuals with primary appointments at for-profit non-academic organizations or at overseas branch campuses of U.S. institutions of higher education are not eligible.&amp;nbsp;",
+          "createTimeStamp": "Sep 24, 2026 09:12:48 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 02, 2026 10:06:08 AM EDT",
+          "createdDate": "May 02, 2024 01:00:20 AM EDT",
+          "lastUpdatedDate": "Sep 24, 2026 09:12:48 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-10-09-00-00-00",
+          "postingDateStr": "2024-05-02-00-00-00",
+          "archiveDateStr": "2026-11-08-00-00-00",
+          "createTimeStampStr": "2026-09-24-09-12-48"
+        },
+        "cfdas": [
+          {
+            "id": 420026,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 420025,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 420027,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 420024,
+            "opportunityId": 353936,
+            "revision": 6,
+            "cfdaNumber": "47.075",
+            "programTitle": "Social, Behavioral, and Economic Sciences"
+          },
+          {
+            "id": 420028,
+            "opportunityId": 353936,
+            "revision": 6
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      }
+    ],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [
+      {
+        "id": 286193,
+        "topportunityId": 353936,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "24-569",
+        "opportunityTitle": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+        "openingDate": "May 02, 2024 12:00:00 AM EDT",
+        "closingDate": "Oct 09, 2026 12:00:00 AM EDT",
+        "owningAgencyCode": "NSF",
+        "contactInfo": "Stacey Levine\nE-mail: mfai@nsf.gov\nPhone: (703) 292-2948",
+        "gracePeriod": 7,
+        "electronicRequired": "N",
+        "expectedApplicationCount": 100,
+        "expectedApplicationSize": 50,
+        "openToApplicantType": 3,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Oct 02, 2026 10:06:09 AM EDT",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00286193",
+        "openingDateStr": "2024-05-02-00-00-00",
+        "closingDateStr": "2026-10-09-00-00-00"
+      }
+    ],
+    "originalDueDate": "Oct 10, 2024 12:00:00 AM EDT",
+    "synopsisModifiedFields": [
+      "revision",
+      "version",
+      "createTimeStamp"
+    ],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 7,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "ARCHIVED"
+  }
+}

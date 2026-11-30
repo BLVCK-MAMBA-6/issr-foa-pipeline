@@ -1,0 +1,206 @@
+[
+  {
+    "case_id": "grants_355678",
+    "source_url": "https://www.grants.gov/search-results-detail/355678",
+    "api_id": 355678,
+    "status": "captured",
+    "snapshot": "snapshots/grants_355678.json",
+    "sha256": "a8c2bc8365e55a10156b95557ac3c1af16575c47670683e623026a05ffe696e6",
+    "bytes": 7331,
+    "foa_id": "80JSC024NA001-FLAGSHIP2",
+    "title": "2024 HERO Appendix E: NASA Human Research Program Flagship2 Opportunity",
+    "captured_utc": "2026-11-30T01:50:45.691790+00:00"
+  },
+  {
+    "case_id": "grants_363602",
+    "source_url": "https://www.grants.gov/search-results-detail/363602",
+    "api_id": 363602,
+    "status": "captured",
+    "snapshot": "snapshots/grants_363602.json",
+    "sha256": "0c4119684ed0716fe20e46d9eed8350787bf9ecd2f657d382cc90f77dee70a94",
+    "bytes": 7415,
+    "foa_id": "O-BJA-2026-172676",
+    "title": "BJA FY 2026 Public Safety and Mental Health Initiative",
+    "captured_utc": "2026-11-30T01:50:45.690893+00:00"
+  },
+  {
+    "case_id": "grants_364068",
+    "source_url": "https://www.grants.gov/search-results-detail/364068",
+    "api_id": 364068,
+    "status": "captured",
+    "snapshot": "snapshots/grants_364068.json",
+    "sha256": "e85fd667db3c9e3c8dda4b9e4ff94e35c93d1b7faa4b2b825e6b2ac2c8a0e1cb",
+    "bytes": 7564,
+    "foa_id": "24-554",
+    "title": "Artificial Intelligence, Formal Methods, and Mathematical Reasoning (AIMing)",
+    "captured_utc": "2026-11-30T01:50:45.691922+00:00"
+  },
+  {
+    "case_id": "grants_353936",
+    "source_url": "https://www.grants.gov/search-results-detail/353936",
+    "api_id": 353936,
+    "status": "captured",
+    "snapshot": "snapshots/grants_353936.json",
+    "sha256": "d0c87d6f839b5f3073a04031bbd753fe872b22d75a27e239dc54f6e6f6b97f11",
+    "bytes": 101148,
+    "foa_id": "24-569",
+    "title": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+    "captured_utc": "2026-11-30T01:50:45.898554+00:00"
+  },
+  {
+    "case_id": "grants_359201",
+    "source_url": "https://www.grants.gov/search-results-detail/359201",
+    "api_id": 359201,
+    "status": "captured",
+    "snapshot": "snapshots/grants_359201.json",
+    "sha256": "bc361c0782edef095bd23cfe54ea14e9eb4b61bf52a5f7c543f77af9399c7aca",
+    "bytes": 33564,
+    "foa_id": "RFA-MH-27-180",
+    "title": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI) (R01 Clinical Trial Optional)",
+    "captured_utc": "2026-11-30T01:50:51.635287+00:00"
+  },
+  {
+    "case_id": "grants_363659",
+    "source_url": "https://www.grants.gov/search-results-detail/363659",
+    "api_id": 363659,
+    "status": "captured",
+    "snapshot": "snapshots/grants_363659.json",
+    "sha256": "60a76f91cf4c0cbefada8cbf5b75f9eddb4cb571986de79e978caa060d10423b",
+    "bytes": 6972,
+    "foa_id": "25-538",
+    "title": "Incorporating Human Behavior in Epidemiological Models (IHBEM)",
+    "captured_utc": "2026-11-30T01:50:51.519966+00:00"
+  },
+  {
+    "case_id": "grants_363179",
+    "source_url": "https://www.grants.gov/search-results-detail/363179",
+    "api_id": 363179,
+    "status": "captured",
+    "snapshot": "snapshots/grants_363179.json",
+    "sha256": "05bedccf7b8c9fc00c0b8594838648db799e3ca5e5aa9bc820e34262bdcfb884",
+    "bytes": 8133,
+    "foa_id": "NTIA-PWSCIF-26-01",
+    "title": "Public Wireless Supply Chain Innovation Fund Grant Program – Solutions for AI-Native RAN",
+    "captured_utc": "2026-11-30T01:50:51.510232+00:00"
+  },
+  {
+    "case_id": "grants_361318",
+    "source_url": "https://www.grants.gov/search-results-detail/361318",
+    "api_id": 361318,
+    "status": "captured",
+    "snapshot": "snapshots/grants_361318.json",
+    "sha256": "c631abd2f3f496ced810cd9e85632124cae481295969a23d6b2bfbada2af4743",
+    "bytes": 38900,
+    "foa_id": "RFA-LM-28-001",
+    "title": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+    "captured_utc": "2026-11-30T01:50:51.575228+00:00"
+  },
+  {
+    "case_id": "grants_357524",
+    "source_url": "https://www.grants.gov/search-results-detail/357524",
+    "api_id": 357524,
+    "status": "captured",
+    "snapshot": "snapshots/grants_357524.json",
+    "sha256": "4685fd928c813f3fe0c7c715b41b2e8df54bc0b0d4b123d3a586ae500beb7243",
+    "bytes": 10056,
+    "foa_id": "PAR-25-310",
+    "title": "Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional)",
+    "captured_utc": "2026-11-30T01:50:55.531610+00:00"
+  },
+  {
+    "case_id": "grants_357434",
+    "source_url": "https://www.grants.gov/search-results-detail/357434",
+    "api_id": 357434,
+    "status": "captured",
+    "snapshot": "snapshots/grants_357434.json",
+    "sha256": "4e9b5d62e2bddffa8b61683719e4195a5899ca8e3d7022247230b26817d4431e",
+    "bytes": 9685,
+    "foa_id": "PAR-25-285",
+    "title": "Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)",
+    "captured_utc": "2026-11-30T01:50:55.494734+00:00"
+  },
+  {
+    "case_id": "grants_364202",
+    "source_url": "https://www.grants.gov/search-results-detail/364202",
+    "api_id": 364202,
+    "status": "captured",
+    "snapshot": "snapshots/grants_364202.json",
+    "sha256": "429fadbccf12d66857e5856ea49502dda41e01f6d9752e44a078f4d400544855",
+    "bytes": 8128,
+    "foa_id": "EPA-OLEM-OBLR-26-06",
+    "title": "FY27 Guidelines for Brownfield Cleanup Grants",
+    "captured_utc": "2026-11-30T01:50:55.508169+00:00"
+  },
+  {
+    "case_id": "nsf_ai_datasets",
+    "source_url": "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery/nsf26-512/solicitation",
+    "status": "capture_failed",
+    "error": "IngestionError: HTML lacks a usable title, agency or labelled description (possibly a JS shell or blocked page)."
+  },
+  {
+    "case_id": "nsf_algebra",
+    "source_url": "https://www.nsf.gov/funding/opportunities/algebra-number-theory",
+    "status": "capture_failed",
+    "error": "IngestionError: HTML lacks a usable title, agency or labelled description (possibly a JS shell or blocked page)."
+  },
+  {
+    "case_id": "nsf_topology",
+    "source_url": "https://www.nsf.gov/funding/opportunities/topology",
+    "status": "capture_failed",
+    "error": "IngestionError: HTML lacks a usable title, agency or labelled description (possibly a JS shell or blocked page)."
+  },
+  {
+    "case_id": "nsf_reu",
+    "source_url": "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf23-601/solicitation",
+    "status": "capture_failed",
+    "error": "IngestionError: HTML lacks a usable title, agency or labelled description (possibly a JS shell or blocked page)."
+  },
+  {
+    "case_id": "grants_363268",
+    "source_url": "https://www.grants.gov/search-results-detail/363268",
+    "api_id": 363268,
+    "status": "captured",
+    "snapshot": "snapshots/grants_363268.json",
+    "sha256": "8a8190f39450614e3dbc163545a84d1584245894f72bceb21b95b6b54c2c617a",
+    "bytes": 142524,
+    "foa_id": "26-512",
+    "title": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+    "captured_utc": "2026-11-30T01:55:53.889780+00:00"
+  },
+  {
+    "case_id": "grants_329325",
+    "source_url": "https://www.grants.gov/search-results-detail/329325",
+    "api_id": 329325,
+    "status": "captured",
+    "snapshot": "snapshots/grants_329325.json",
+    "sha256": "19a36451e14aacc9b15bc37d3a029e43d5c70624a29267a5b0f297cd6ce662d7",
+    "bytes": 70430,
+    "foa_id": "PD-20-1264",
+    "title": "Algebra and Number Theory",
+    "captured_utc": "2026-11-30T01:55:53.827285+00:00"
+  },
+  {
+    "case_id": "grants_340544",
+    "source_url": "https://www.grants.gov/search-results-detail/340544",
+    "api_id": 340544,
+    "status": "captured",
+    "snapshot": "snapshots/grants_340544.json",
+    "sha256": "9f5394842db3c44bb0afd731618cfbc1987701b349dc559ff189529b8d0730bb",
+    "bytes": 62593,
+    "foa_id": "PD-22-1267",
+    "title": "Topology",
+    "captured_utc": "2026-11-30T01:55:53.834631+00:00"
+  },
+  {
+    "case_id": "grants_348985",
+    "source_url": "https://www.grants.gov/search-results-detail/348985",
+    "api_id": 348985,
+    "status": "captured",
+    "snapshot": "snapshots/grants_348985.json",
+    "sha256": "ad3795d3f822fa17701d19d140da294eab0796f7ae3b468f45f37f69f1bab4ab",
+    "bytes": 92028,
+    "foa_id": "23-601",
+    "title": "Research Experiences for Undergraduates (REU)",
+    "captured_utc": "2026-11-30T01:55:53.827400+00:00"
+  }
+]

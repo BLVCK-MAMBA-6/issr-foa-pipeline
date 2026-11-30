@@ -1,0 +1,71 @@
+{
+  "foa_id": "NSF 26-999",
+  "title": "Community Health Research Methods",
+  "agency": "National Science Foundation; Directorate for Social, Behavioral and Economic Sciences",
+  "open_date": "2026-01-15",
+  "close_date": "2026-11-04",
+  "eligibility": "Universities are eligible. Artificial intelligence, cybersecurity, and data sharing compliance language is administrative only.",
+  "description": "This synthetic program supports public health research using causal inference and mixed methods in rural communities.\nCommunity engagement should guide research with older adults and adolescents.",
+  "award_floor": null,
+  "award_ceiling": 1500000.0,
+  "source_url": "https://www.nsf.gov/funding/opportunities/synthetic/nsf26-999/solicitation",
+  "tags": [
+    {
+      "tag_id": "domain.public_health",
+      "category": "research_domains",
+      "label": "Public health",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "public health"
+    },
+    {
+      "tag_id": "method.causal",
+      "category": "methods",
+      "label": "Causal inference",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "causal inference"
+    },
+    {
+      "tag_id": "method.mixed_methods",
+      "category": "methods",
+      "label": "Mixed methods",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "mixed methods"
+    },
+    {
+      "tag_id": "population.children",
+      "category": "populations",
+      "label": "Children and adolescents",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "adolescents"
+    },
+    {
+      "tag_id": "population.older_adults",
+      "category": "populations",
+      "label": "Older adults",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "older adults"
+    },
+    {
+      "tag_id": "population.rural",
+      "category": "populations",
+      "label": "Rural communities",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "rural communities"
+    },
+    {
+      "tag_id": "theme.community",
+      "category": "sponsor_themes",
+      "label": "Community engagement",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "Community engagement"
+    }
+  ],
+  "tagging_status": "TAGGED"
+}

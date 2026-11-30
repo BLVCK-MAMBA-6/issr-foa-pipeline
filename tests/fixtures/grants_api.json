@@ -1,0 +1,19 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 355678,
+    "opportunityNumber": "SYNTHETIC-ISSR-2026-001",
+    "opportunityTitle": "Artificial Intelligence for Rural Mental Health",
+    "agencyDetails": {"agencyName": "Department of Health and Human Services"},
+    "synopsis": {
+      "agencyName": "Department of Health and Human Services",
+      "postingDateStr": "2026-01-15-00-00-00",
+      "responseDate": "Mar 31, 2026 12:00:00 AM EDT",
+      "awardFloor": "100000",
+      "awardCeiling": "1500000",
+      "synopsisDesc": "<p>Support natural language processing and geospatial analysis to improve mental health in rural communities.</p><p>Projects should use mixed methods and community engagement to study adolescents and health equity.</p>",
+      "applicantTypes": [{"id": "25", "description": "Others (see eligibility text)"}],
+      "applicantEligibilityDesc": "<p>Universities may apply. Data sharing requirements apply. Cybersecurity compliance is required.</p>"
+    }
+  }
+}

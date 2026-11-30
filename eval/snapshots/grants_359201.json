@@ -1,0 +1,761 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 359201,
+    "revision": 4,
+    "opportunityNumber": "RFA-MH-27-180",
+    "opportunityTitle": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI) (R01 Clinical Trial Optional)",
+    "owningAgencyCode": "HHS-NIH11",
+    "listed": "L",
+    "publisherUid": "1643657692",
+    "modifiedComments": "FON updated to reflect final NOFO prior to publication.",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 359201,
+      "version": 1,
+      "agencyCode": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyPhone": "301-402-2541",
+      "agencyAddressDesc": "NIMH.DSIR.inquiries@mail.nih.gov",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "topAgencyDetails": {
+        "code": "HHS",
+        "seed": "HHS",
+        "agencyName": "Department of Health and Human Services",
+        "agencyCode": "HHS",
+        "topAgencyCode": "HHS"
+      },
+      "agencyContactPhone": "301-402-2541",
+      "agencyContactName": "National Institutes of Health",
+      "agencyContactDesc": "Division of Services and Intervention Research (DSIR) National Institute of Mental Health (NIMH)\nNIMH.DSIR.inquiries@mail.nih.gov",
+      "agencyContactEmail": "NIMH.DSIR.inquiries@mail.nih.gov",
+      "agencyContactEmailDesc": "NIMH.DSIR.inquiries@mail.nih.gov",
+      "synopsisDesc": "The purpose of this notice of funding opportunity (NOFO) is to foster research that will inform and support the optimization, delivery, sustainability, and effectiveness of empirically-supported practices for addressing the mental health needs of older adults with serious mental illness (SMI). To this end, NIMH seeks applications that propose work that is focused on practice-relevant questions and conducted within and/or across settings where older adults with SMI are likely to be identified as needing care (e.g., primary care and geriatric specialty clinics, assisted living and long-term care facilities, and community centers). Applications may propose research related to adapting, optimizing, and implementing efficacious treatment and services interventions and strategies to improve clinical and functional outcomes among aging populations; examining mutable factors that impact fair and impartial mental health care access, utilization, quality, and outcomes and may serve as targets for intervention development for older adults with SMI; and developing and testing innovative treatment and service interventions that address barriers to accessing quality mental health care. Projects may also focus on systems-level factors and approaches for addressing SMI and improving access to evidence-based interventions in later life, such as evaluation of health system policies and practices, interventions that facilitate care transitions and continuity across settings, and strategies to improve care linkages and coordination across systems.",
+      "responseDate": "Oct 15, 2026 12:00:00 AM EDT",
+      "postingDate": "May 28, 2026 12:00:00 AM EDT",
+      "archiveDate": "Dec 14, 2026 12:00:00 AM EST",
+      "costSharing": false,
+      "numberOfAwards": "6",
+      "estimatedFunding": "3000000",
+      "estimatedFundingFormatted": "3,000,000",
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "Refer to Section III. Eligibility Information in the NOFO for additional information on eligibility.Foreign Organizations/International Collaborations:Non-domestic (non-U.S.) Entities (Foreign Organizations) are eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are eligible to apply.Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
+      "createTimeStamp": "May 28, 2026 02:18:30 PM EDT",
+      "createdDate": "May 28, 2026 02:18:19 PM EDT",
+      "lastUpdatedDate": "May 28, 2026 02:18:19 PM EDT",
+      "applicantTypes": [
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "02",
+          "description": "City or township governments"
+        },
+        {
+          "id": "22",
+          "description": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "04",
+          "description": "Special district governments"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "23",
+          "description": "Small businesses"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "responseDateStr": "2026-10-15-00-00-00",
+      "postingDateStr": "2026-05-28-00-00-00",
+      "archiveDateStr": "2026-12-14-00-00-00",
+      "createTimeStampStr": "2026-05-28-14-18-30"
+    },
+    "agencyDetails": {
+      "code": "NIH",
+      "seed": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyCode": "HHS-NIH11",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "forecast": {
+      "opportunityId": 359201,
+      "version": 4,
+      "postingDate": "Jun 17, 2025 12:00:00 AM EDT",
+      "archiveDate": "May 27, 2026 12:00:00 AM EDT",
+      "forecastDesc": "<p><span style=\"color: rgb(51, 51, 51);\">The National Institute of Mental Health intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for research focused on the optimization, delivery, sustainability, and effectiveness of empirically-supported interventions for addressing the mental health needs of older adults with serious mental illness (SMI). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the R01 activity code. Investigators with expertise and insights into research related to adapting, optimizing, and implementing efficacious treatment of SMI and strategies to improve clinical and functional outcomes, to include the reduction of co-occurring chronic health conditions among aging populations are encouraged to consider applying for this new NOFO. In addition, collaborative research combining multidisciplinary expertise to address SMI and improve access to evidence-based interventions in later life, such as interventions that facilitate care transitions and continuity across settings, and research on strategies to improve care linkages and coordination across health systems are also encouraged to apply.</span></p>",
+      "costSharing": false,
+      "numberOfAwards": "5",
+      "estimatedFunding": "3000000",
+      "agencyContactName": "National Institute of Mental Health (NIMH)",
+      "agencyContactPhone": "TBA",
+      "agencyContactEmail": "NIMHinitiatives@mail.nih.gov",
+      "agencyContactEmailDesc": "NIMHinitiatives@mail.nih.gov",
+      "agencyCode": "HHS-NIH11",
+      "applicantEligibilityDesc": "",
+      "estSynopsisPostingDate": "Aug 15, 2025 12:00:00 AM EDT",
+      "estApplicationResponseDate": "Oct 15, 2025 12:00:00 AM EDT",
+      "estApplicationResponseDateDesc": "",
+      "estAwardDate": "Jul 01, 2026 12:00:00 AM EDT",
+      "estProjectStartDate": "Jul 01, 2026 12:00:00 AM EDT",
+      "fiscalYear": 2026,
+      "modComments": "Updated Archive Date",
+      "createTimeStamp": "May 28, 2026 02:18:30 PM EDT",
+      "createdDate": "May 29, 2025 03:43:26 PM EDT",
+      "lastUpdatedDate": "May 28, 2026 02:18:30 PM EDT",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "estimatedFundingFormatted": "3,000,000",
+      "applicantTypes": [
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "22",
+          "description": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "23",
+          "description": "Small businesses"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "postingDateStr": "2025-06-17-00-00-00",
+      "archiveDateStr": "2026-05-27-00-00-00",
+      "estSynopsisPostingDateStr": "2025-08-15-00-00-00",
+      "estApplicationResponseDateStr": "2025-10-15-00-00-00",
+      "estAwardDateStr": "2026-07-01-00-00-00",
+      "estProjectStartDateStr": "2026-07-01-00-00-00",
+      "createTimeStampStr": "2026-05-28-14-18-30"
+    },
+    "synopsisAttachmentFolders": [
+      {
+        "id": 79940,
+        "opportunityId": 359201,
+        "folderType": "Full Announcement",
+        "folderName": "Full Announcement",
+        "zipLobSize": 38520,
+        "createdDate": "May 28, 2026 02:18:29 PM EDT",
+        "lastUpdatedDate": "May 28, 2026 02:18:30 PM EDT",
+        "synopsisAttachments": [
+          {
+            "id": 352467,
+            "opportunityId": 359201,
+            "mimeType": "text/html;charset=UTF-8",
+            "fileName": "RFA-MH-27-180-Full-Announcement.html",
+            "fileDescription": "RFA-MH-27-180-Full-Announcement.html",
+            "fileLobSize": 161514,
+            "createdDate": "May 28, 2026 02:18:30 PM EDT",
+            "synopsisAttFolderId": 79940
+          }
+        ]
+      }
+    ],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 428711,
+        "opportunityId": 359201,
+        "cfdaNumber": "93.242",
+        "programTitle": "Mental Health Research Grants"
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 359201,
+          "revision": 0
+        },
+        "opportunityId": 359201,
+        "revision": 0,
+        "opportunityNumber": "FOR-MH-26-180",
+        "opportunityTitle": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "waltemi",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 359201,
+            "revision": 0
+          },
+          "opportunityId": 359201,
+          "revision": 0,
+          "version": 1,
+          "postingDate": "Jun 17, 2025 12:00:00 AM EDT",
+          "forecastDesc": "<p><span style=\"color: rgb(51, 51, 51);\">The National Institute of Mental Health intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for research focused on the optimization, delivery, sustainability, and effectiveness of empirically-supported interventions for addressing the mental health needs of older adults with serious mental illness (SMI). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the R01 activity code. Investigators with expertise and insights into research related to adapting, optimizing, and implementing efficacious treatment of SMI and strategies to improve clinical and functional outcomes, to include the reduction of co-occurring chronic health conditions among aging populations are encouraged to consider applying for this new NOFO. In addition, collaborative research combining multidisciplinary expertise to address SMI and improve access to evidence-based interventions in later life, such as interventions that facilitate care transitions and continuity across settings, and research on strategies to improve care linkages and coordination across health systems are also encouraged to apply.</span></p>",
+          "costSharing": false,
+          "numberOfAwards": "5",
+          "estimatedFunding": "3000000",
+          "agencyContactName": "National Institute of Mental Health (NIMH)",
+          "agencyContactPhone": "TBA",
+          "agencyContactEmail": "NIMHinitiatives@mail.nih.gov",
+          "agencyContactEmailDesc": "NIMHinitiatives@mail.nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "sendEmail": "Y",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Aug 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Oct 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDateDesc": "",
+          "estAwardDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "estProjectStartDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "fiscalYear": 2026,
+          "createTimeStamp": "Jun 17, 2025 05:12:51 PM EDT",
+          "actionType": "U",
+          "actionDate": "May 27, 2026 03:09:03 PM EDT",
+          "createdDate": "May 29, 2025 03:43:26 PM EDT",
+          "lastUpdatedDate": "Jun 17, 2025 05:12:51 PM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "3,000,000",
+          "applicantTypes": [
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "23",
+              "description": "Small businesses"
+            },
+            {
+              "id": "22",
+              "description": "For profit organizations other than small businesses"
+            },
+            {
+              "id": "00",
+              "description": "State governments"
+            },
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "08",
+              "description": "Public housing authorities/Indian housing authorities"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "05",
+              "description": "Independent school districts"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "01",
+              "description": "County governments"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2025-06-17-00-00-00",
+          "estSynopsisPostingDateStr": "2025-08-15-00-00-00",
+          "estApplicationResponseDateStr": "2025-10-15-00-00-00",
+          "estAwardDateStr": "2026-07-01-00-00-00",
+          "estProjectStartDateStr": "2026-07-01-00-00-00",
+          "createTimeStampStr": "2025-06-17-17-12-51"
+        },
+        "cfdas": [
+          {
+            "id": 428711,
+            "opportunityId": 359201,
+            "revision": 2,
+            "cfdaNumber": "93.242",
+            "programTitle": "Mental Health Research Grants"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 359201,
+          "revision": 1
+        },
+        "opportunityId": 359201,
+        "revision": 1,
+        "opportunityNumber": "RFA-MH-27-180",
+        "opportunityTitle": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "waltemi",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "FON updated to reflect final NOFO prior to publication.",
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 359201,
+            "revision": 1
+          },
+          "opportunityId": 359201,
+          "revision": 1,
+          "version": 2,
+          "postingDate": "Jun 17, 2025 12:00:00 AM EDT",
+          "forecastDesc": "<p><span style=\"color: rgb(51, 51, 51);\">The National Institute of Mental Health intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for research focused on the optimization, delivery, sustainability, and effectiveness of empirically-supported interventions for addressing the mental health needs of older adults with serious mental illness (SMI). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the R01 activity code. Investigators with expertise and insights into research related to adapting, optimizing, and implementing efficacious treatment of SMI and strategies to improve clinical and functional outcomes, to include the reduction of co-occurring chronic health conditions among aging populations are encouraged to consider applying for this new NOFO. In addition, collaborative research combining multidisciplinary expertise to address SMI and improve access to evidence-based interventions in later life, such as interventions that facilitate care transitions and continuity across settings, and research on strategies to improve care linkages and coordination across health systems are also encouraged to apply.</span></p>",
+          "costSharing": false,
+          "numberOfAwards": "5",
+          "estimatedFunding": "3000000",
+          "agencyContactName": "National Institute of Mental Health (NIMH)",
+          "agencyContactPhone": "TBA",
+          "agencyContactEmail": "NIMHinitiatives@mail.nih.gov",
+          "agencyContactEmailDesc": "NIMHinitiatives@mail.nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "sendEmail": "N",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Aug 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Oct 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDateDesc": "",
+          "estAwardDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "estProjectStartDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "fiscalYear": 2026,
+          "modComments": "FON updated to reflect final NOFO prior to publication.",
+          "createTimeStamp": "May 27, 2026 03:09:03 PM EDT",
+          "actionType": "U",
+          "actionDate": "May 28, 2026 02:18:19 PM EDT",
+          "createdDate": "May 29, 2025 03:43:26 PM EDT",
+          "lastUpdatedDate": "May 27, 2026 03:09:03 PM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "3,000,000",
+          "applicantTypes": [
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "23",
+              "description": "Small businesses"
+            },
+            {
+              "id": "22",
+              "description": "For profit organizations other than small businesses"
+            },
+            {
+              "id": "00",
+              "description": "State governments"
+            },
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "08",
+              "description": "Public housing authorities/Indian housing authorities"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "05",
+              "description": "Independent school districts"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "01",
+              "description": "County governments"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2025-06-17-00-00-00",
+          "estSynopsisPostingDateStr": "2025-08-15-00-00-00",
+          "estApplicationResponseDateStr": "2025-10-15-00-00-00",
+          "estAwardDateStr": "2026-07-01-00-00-00",
+          "estProjectStartDateStr": "2026-07-01-00-00-00",
+          "createTimeStampStr": "2026-05-27-15-09-03"
+        },
+        "cfdas": [
+          {
+            "id": 428711,
+            "opportunityId": 359201,
+            "revision": 2,
+            "cfdaNumber": "93.242",
+            "programTitle": "Mental Health Research Grants"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": [
+          "revision",
+          "version",
+          "opportunityNumber",
+          "sendEmail",
+          "modComments",
+          "createTimeStamp"
+        ]
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 359201,
+          "revision": 3
+        },
+        "opportunityId": 359201,
+        "revision": 3,
+        "opportunityNumber": "RFA-MH-27-180",
+        "opportunityTitle": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI) (R01 Clinical Trial Optional)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "1643657692",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "FON updated to reflect final NOFO prior to publication.",
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 359201,
+            "revision": 3
+          },
+          "opportunityId": 359201,
+          "revision": 3,
+          "version": 3,
+          "postingDate": "Jun 17, 2025 12:00:00 AM EDT",
+          "forecastDesc": "<p><span style=\"color: rgb(51, 51, 51);\">The National Institute of Mental Health intends to publish a Notice of Funding Opportunity (NOFO) to solicit applications for research focused on the optimization, delivery, sustainability, and effectiveness of empirically-supported interventions for addressing the mental health needs of older adults with serious mental illness (SMI). Applications are not being solicited at this time. Notice is being provided to allow potential applicants sufficient time to develop meaningful collaborations and responsive projects. This NOFO will utilize the R01 activity code. Investigators with expertise and insights into research related to adapting, optimizing, and implementing efficacious treatment of SMI and strategies to improve clinical and functional outcomes, to include the reduction of co-occurring chronic health conditions among aging populations are encouraged to consider applying for this new NOFO. In addition, collaborative research combining multidisciplinary expertise to address SMI and improve access to evidence-based interventions in later life, such as interventions that facilitate care transitions and continuity across settings, and research on strategies to improve care linkages and coordination across health systems are also encouraged to apply.</span></p>",
+          "costSharing": false,
+          "numberOfAwards": "5",
+          "estimatedFunding": "3000000",
+          "agencyContactName": "National Institute of Mental Health (NIMH)",
+          "agencyContactPhone": "TBA",
+          "agencyContactEmail": "NIMHinitiatives@mail.nih.gov",
+          "agencyContactEmailDesc": "NIMHinitiatives@mail.nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Aug 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Oct 15, 2025 12:00:00 AM EDT",
+          "estApplicationResponseDateDesc": "",
+          "estAwardDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "estProjectStartDate": "Jul 01, 2026 12:00:00 AM EDT",
+          "fiscalYear": 2026,
+          "modComments": "FON updated to reflect final NOFO prior to publication.",
+          "createTimeStamp": "May 28, 2026 02:18:19 PM EDT",
+          "actionType": "U",
+          "actionDate": "May 28, 2026 02:18:20 PM EDT",
+          "createdDate": "May 29, 2025 03:43:26 PM EDT",
+          "lastUpdatedDate": "May 28, 2026 02:18:19 PM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "3,000,000",
+          "applicantTypes": [
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "23",
+              "description": "Small businesses"
+            },
+            {
+              "id": "22",
+              "description": "For profit organizations other than small businesses"
+            },
+            {
+              "id": "00",
+              "description": "State governments"
+            },
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "08",
+              "description": "Public housing authorities/Indian housing authorities"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "05",
+              "description": "Independent school districts"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "01",
+              "description": "County governments"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2025-06-17-00-00-00",
+          "estSynopsisPostingDateStr": "2025-08-15-00-00-00",
+          "estApplicationResponseDateStr": "2025-10-15-00-00-00",
+          "estAwardDateStr": "2026-07-01-00-00-00",
+          "estProjectStartDateStr": "2026-07-01-00-00-00",
+          "createTimeStampStr": "2026-05-28-14-18-19"
+        },
+        "cfdas": [
+          {
+            "id": 428711,
+            "opportunityId": 359201,
+            "revision": 2,
+            "cfdaNumber": "93.242",
+            "programTitle": "Mental Health Research Grants"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": [
+          "revision",
+          "version",
+          "opportunityTitle",
+          "sendEmail",
+          "createTimeStamp"
+        ]
+      }
+    ],
+    "opportunityPkgs": [
+      {
+        "id": 292973,
+        "topportunityId": 359201,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "RFA-MH-27-180",
+        "opportunityTitle": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI) (R01 Clinical Trial Optional)",
+        "cfdaNumber": "93.242",
+        "openingDate": "2026-09-15",
+        "closingDate": "2026-10-15",
+        "owningAgencyCode": "HHS-NIH11",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "topAgencyDetails": {
+          "code": "HHS",
+          "seed": "HHS",
+          "agencyName": "Department of Health and Human Services",
+          "agencyCode": "HHS",
+          "topAgencyCode": "HHS"
+        },
+        "programTitle": "Mental Health Research Grants",
+        "contactInfo": "<p>eRA Service Desk</p><p><a href=\"https://www.era.nih.gov/need-help \">https://www.era.nih.gov/need-help&nbsp;</a></p>",
+        "gracePeriod": 60,
+        "competitionId": "FORMS-I",
+        "competitionTitle": "Use for due date on or after January 25, 2025.",
+        "electronicRequired": "Y",
+        "expectedApplicationCount": 100,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "May 28, 2026 02:18:57 PM EDT",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00292973",
+        "openingDateStr": "2026-09-15-00-00-00",
+        "closingDateStr": "2026-10-15-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Oct 15, 2026 12:00:00 AM EDT",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [
+      "revision",
+      "version",
+      "archiveDate",
+      "modComments"
+    ],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 3,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "CLOSED"
+  }
+}

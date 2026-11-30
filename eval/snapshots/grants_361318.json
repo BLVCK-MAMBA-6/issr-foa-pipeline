@@ -1,0 +1,932 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 361318,
+    "revision": 5,
+    "opportunityNumber": "RFA-LM-28-001",
+    "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+    "owningAgencyCode": "HHS-NIH11",
+    "listed": "L",
+    "publisherUid": "1643657692",
+    "modifiedComments": "Updated opportunity details to match NOFO.",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 361318,
+      "version": 1,
+      "agencyCode": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyPhone": "301-402-2541",
+      "agencyAddressDesc": "NLMProgram@nih.gov",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "topAgencyDetails": {
+        "code": "HHS",
+        "seed": "HHS",
+        "agencyName": "Department of Health and Human Services",
+        "agencyCode": "HHS",
+        "topAgencyCode": "HHS"
+      },
+      "agencyContactPhone": "301-402-2541",
+      "agencyContactName": "National Institutes of Health",
+      "agencyContactDesc": "NLM Extramural Programs\nNLMProgram@nih.gov",
+      "agencyContactEmail": "NLMProgram@nih.gov",
+      "agencyContactEmailDesc": "NLMProgram@nih.gov",
+      "synopsisDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+      "responseDate": "Feb 11, 2027 12:00:00 AM EST",
+      "postingDate": "Oct 16, 2026 12:00:00 AM EDT",
+      "archiveDate": "Apr 11, 2027 12:00:00 AM EDT",
+      "costSharing": false,
+      "numberOfAwards": "25",
+      "estimatedFunding": "17100000",
+      "estimatedFundingFormatted": "17,100,000",
+      "awardCeiling": "775000",
+      "awardCeilingFormatted": "775,000",
+      "awardFloor": "500000",
+      "awardFloorFormatted": "500,000",
+      "applicantEligibilityDesc": "Foreign Organizations/International CollaborationsNon-domestic (non-U.S.) Entities (Foreign Institutions) are not eligible to apply.Non-domestic (non-U.S.) components of U.S. Organizations are not eligible to apply.",
+      "createTimeStamp": "Oct 16, 2026 07:05:14 AM EDT",
+      "createdDate": "Oct 16, 2026 07:05:05 AM EDT",
+      "lastUpdatedDate": "Oct 16, 2026 07:05:05 AM EDT",
+      "applicantTypes": [
+        {
+          "id": "02",
+          "description": "City or township governments"
+        },
+        {
+          "id": "23",
+          "description": "Small businesses"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "04",
+          "description": "Special district governments"
+        },
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        },
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "22",
+          "description": "For profit organizations other than small businesses"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "responseDateStr": "2027-02-11-00-00-00",
+      "postingDateStr": "2026-10-16-00-00-00",
+      "archiveDateStr": "2027-04-11-00-00-00",
+      "createTimeStampStr": "2026-10-16-07-05-14"
+    },
+    "agencyDetails": {
+      "code": "NIH",
+      "seed": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyCode": "HHS-NIH11",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "forecast": {
+      "opportunityId": 361318,
+      "version": 5,
+      "postingDate": "Feb 18, 2026 12:00:00 AM EST",
+      "archiveDate": "Oct 15, 2026 12:00:00 AM EDT",
+      "forecastDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+      "costSharing": false,
+      "numberOfAwards": "25",
+      "estimatedFunding": "12000000",
+      "awardCeiling": "775000",
+      "awardFloor": "500000",
+      "agencyContactName": "NLM Extramural Programs",
+      "agencyContactPhone": "Please contact via e-mail.",
+      "agencyContactEmail": "NLMProgram@nih.gov",
+      "agencyContactEmailDesc": "NLMProgram@nih.gov",
+      "agencyCode": "HHS-NIH11",
+      "applicantEligibilityDesc": "",
+      "estSynopsisPostingDate": "Jun 02, 2026 12:00:00 AM EDT",
+      "estApplicationResponseDate": "Sep 25, 2026 12:00:00 AM EDT",
+      "estAwardDate": "Jan 30, 2027 12:00:00 AM EST",
+      "estProjectStartDate": "Jul 01, 2027 12:00:00 AM EDT",
+      "fiscalYear": 2027,
+      "modComments": "Updated Archive Date",
+      "createTimeStamp": "Oct 16, 2026 07:05:14 AM EDT",
+      "createdDate": "Feb 18, 2026 01:17:10 PM EST",
+      "lastUpdatedDate": "Oct 16, 2026 07:05:14 AM EDT",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "estimatedFundingFormatted": "12,000,000",
+      "awardCeilingFormatted": "775,000",
+      "awardFloorFormatted": "500,000",
+      "applicantTypes": [
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "postingDateStr": "2026-02-18-00-00-00",
+      "archiveDateStr": "2026-10-15-00-00-00",
+      "estSynopsisPostingDateStr": "2026-06-02-00-00-00",
+      "estApplicationResponseDateStr": "2026-09-25-00-00-00",
+      "estAwardDateStr": "2027-01-30-00-00-00",
+      "estProjectStartDateStr": "2027-07-01-00-00-00",
+      "createTimeStampStr": "2026-10-16-07-05-14"
+    },
+    "synopsisAttachmentFolders": [
+      {
+        "id": 81434,
+        "opportunityId": 361318,
+        "folderType": "Full Announcement",
+        "folderName": "Full Announcement",
+        "zipLobSize": 37044,
+        "createdDate": "Oct 16, 2026 07:05:14 AM EDT",
+        "lastUpdatedDate": "Oct 16, 2026 07:05:14 AM EDT",
+        "synopsisAttachments": [
+          {
+            "id": 355288,
+            "opportunityId": 361318,
+            "mimeType": "text/html;charset=UTF-8",
+            "fileName": "RFA-LM-28-001-Full-Announcement.html",
+            "fileDescription": "RFA-LM-28-001-Full-Announcement.html",
+            "fileLobSize": 165175,
+            "createdDate": "Oct 16, 2026 07:05:14 AM EDT",
+            "synopsisAttFolderId": 81434
+          }
+        ]
+      }
+    ],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 435848,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.121",
+        "programTitle": "Oral Diseases and Disorders Research"
+      },
+      {
+        "id": 435846,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.173",
+        "programTitle": "Research Related to Deafness and Communication Disorders"
+      },
+      {
+        "id": 435845,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.242",
+        "programTitle": "Mental Health Research Grants"
+      },
+      {
+        "id": 435849,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.279",
+        "programTitle": "Drug Use and Addiction Research Programs"
+      },
+      {
+        "id": 435850,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.310",
+        "programTitle": "Trans-NIH Research Support"
+      },
+      {
+        "id": 435844,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.398",
+        "programTitle": "Cancer Research Manpower"
+      },
+      {
+        "id": 435847,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.853",
+        "programTitle": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+      },
+      {
+        "id": 435851,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.855",
+        "programTitle": "Allergy and Infectious Diseases Research"
+      },
+      {
+        "id": 435843,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.867",
+        "programTitle": "Vision Research"
+      },
+      {
+        "id": 431989,
+        "opportunityId": 361318,
+        "cfdaNumber": "93.879",
+        "programTitle": "Medical Library Assistance"
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 361318,
+          "revision": 0
+        },
+        "opportunityId": 361318,
+        "revision": 0,
+        "opportunityNumber": "RFA-LM-26-004",
+        "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "85078824959489933389587371192040018034",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 361318,
+            "revision": 0
+          },
+          "opportunityId": 361318,
+          "revision": 0,
+          "version": 1,
+          "postingDate": "Feb 18, 2026 12:00:00 AM EST",
+          "forecastDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+          "costSharing": false,
+          "numberOfAwards": "25",
+          "estimatedFunding": "12000000",
+          "awardCeiling": "775000",
+          "awardFloor": "500000",
+          "agencyContactName": "NLM Extramural Programs",
+          "agencyContactPhone": "Please contact via e-mail.",
+          "agencyContactEmail": "NLMProgram@nih.gov",
+          "agencyContactEmailDesc": "NLMProgram@nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Jun 02, 2026 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Sep 25, 2026 12:00:00 AM EDT",
+          "estAwardDate": "Jan 30, 2027 12:00:00 AM EST",
+          "estProjectStartDate": "Jul 01, 2027 12:00:00 AM EDT",
+          "fiscalYear": 2027,
+          "createTimeStamp": "Feb 18, 2026 01:17:10 PM EST",
+          "actionType": "U",
+          "actionDate": "Oct 15, 2026 08:03:21 AM EDT",
+          "createdDate": "Feb 18, 2026 01:17:10 PM EST",
+          "lastUpdatedDate": "Feb 18, 2026 01:17:10 PM EST",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "12,000,000",
+          "awardCeilingFormatted": "775,000",
+          "awardFloorFormatted": "500,000",
+          "applicantTypes": [
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            },
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "13",
+              "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2026-02-18-00-00-00",
+          "estSynopsisPostingDateStr": "2026-06-02-00-00-00",
+          "estApplicationResponseDateStr": "2026-09-25-00-00-00",
+          "estAwardDateStr": "2027-01-30-00-00-00",
+          "estProjectStartDateStr": "2027-07-01-00-00-00",
+          "createTimeStampStr": "2026-02-18-13-17-10"
+        },
+        "cfdas": [
+          {
+            "id": 431989,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.879",
+            "programTitle": "Medical Library Assistance"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 361318,
+          "revision": 1
+        },
+        "opportunityId": 361318,
+        "revision": 1,
+        "opportunityNumber": "RFA-LM-27-004",
+        "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "marlowegj",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated opportunity details to match NOFO.",
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 361318,
+            "revision": 1
+          },
+          "opportunityId": 361318,
+          "revision": 1,
+          "version": 2,
+          "postingDate": "Feb 18, 2026 12:00:00 AM EST",
+          "forecastDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+          "costSharing": false,
+          "numberOfAwards": "25",
+          "estimatedFunding": "12000000",
+          "awardCeiling": "775000",
+          "awardFloor": "500000",
+          "agencyContactName": "NLM Extramural Programs",
+          "agencyContactPhone": "Please contact via e-mail.",
+          "agencyContactEmail": "NLMProgram@nih.gov",
+          "agencyContactEmailDesc": "NLMProgram@nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "sendEmail": "N",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Jun 02, 2026 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Sep 25, 2026 12:00:00 AM EDT",
+          "estAwardDate": "Jan 30, 2027 12:00:00 AM EST",
+          "estProjectStartDate": "Jul 01, 2027 12:00:00 AM EDT",
+          "fiscalYear": 2027,
+          "modComments": "Updated opportunity details to match NOFO.",
+          "createTimeStamp": "Oct 15, 2026 08:03:21 AM EDT",
+          "actionType": "U",
+          "actionDate": "Oct 15, 2026 02:20:03 PM EDT",
+          "createdDate": "Feb 18, 2026 01:17:10 PM EST",
+          "lastUpdatedDate": "Oct 15, 2026 08:03:21 AM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "12,000,000",
+          "awardCeilingFormatted": "775,000",
+          "awardFloorFormatted": "500,000",
+          "applicantTypes": [
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            },
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "13",
+              "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2026-02-18-00-00-00",
+          "estSynopsisPostingDateStr": "2026-06-02-00-00-00",
+          "estApplicationResponseDateStr": "2026-09-25-00-00-00",
+          "estAwardDateStr": "2027-01-30-00-00-00",
+          "estProjectStartDateStr": "2027-07-01-00-00-00",
+          "createTimeStampStr": "2026-10-15-08-03-21"
+        },
+        "cfdas": [
+          {
+            "id": 431989,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.879",
+            "programTitle": "Medical Library Assistance"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": [
+          "revision",
+          "version",
+          "opportunityNumber",
+          "opportunityTitle",
+          "sendEmail",
+          "modComments",
+          "createTimeStamp"
+        ]
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 361318,
+          "revision": 2
+        },
+        "opportunityId": 361318,
+        "revision": 2,
+        "opportunityNumber": "RFA-LM-28-001",
+        "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "marlowegj",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated opportunity details to match NOFO.",
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 361318,
+            "revision": 2
+          },
+          "opportunityId": 361318,
+          "revision": 2,
+          "version": 3,
+          "postingDate": "Feb 18, 2026 12:00:00 AM EST",
+          "forecastDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+          "costSharing": false,
+          "numberOfAwards": "25",
+          "estimatedFunding": "12000000",
+          "awardCeiling": "775000",
+          "awardFloor": "500000",
+          "agencyContactName": "NLM Extramural Programs",
+          "agencyContactPhone": "Please contact via e-mail.",
+          "agencyContactEmail": "NLMProgram@nih.gov",
+          "agencyContactEmailDesc": "NLMProgram@nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "sendEmail": "N",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Jun 02, 2026 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Sep 25, 2026 12:00:00 AM EDT",
+          "estAwardDate": "Jan 30, 2027 12:00:00 AM EST",
+          "estProjectStartDate": "Jul 01, 2027 12:00:00 AM EDT",
+          "fiscalYear": 2027,
+          "modComments": "Updated opportunity details to match NOFO.",
+          "createTimeStamp": "Oct 15, 2026 02:20:03 PM EDT",
+          "actionType": "U",
+          "actionDate": "Oct 16, 2026 07:05:05 AM EDT",
+          "createdDate": "Feb 18, 2026 01:17:10 PM EST",
+          "lastUpdatedDate": "Oct 15, 2026 02:20:03 PM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "12,000,000",
+          "awardCeilingFormatted": "775,000",
+          "awardFloorFormatted": "500,000",
+          "applicantTypes": [
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            },
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "13",
+              "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2026-02-18-00-00-00",
+          "estSynopsisPostingDateStr": "2026-06-02-00-00-00",
+          "estApplicationResponseDateStr": "2026-09-25-00-00-00",
+          "estAwardDateStr": "2027-01-30-00-00-00",
+          "estProjectStartDateStr": "2027-07-01-00-00-00",
+          "createTimeStampStr": "2026-10-15-14-20-03"
+        },
+        "cfdas": [
+          {
+            "id": 431989,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.879",
+            "programTitle": "Medical Library Assistance"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": [
+          "revision",
+          "version",
+          "opportunityNumber"
+        ]
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 361318,
+          "revision": 4
+        },
+        "opportunityId": 361318,
+        "revision": 4,
+        "opportunityNumber": "RFA-LM-28-001",
+        "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+        "owningAgencyCode": "HHS-NIH11",
+        "publisherUid": "1643657692",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated opportunity details to match NOFO.",
+        "forecast": {
+          "oppHistId": {
+            "opportunityId": 361318,
+            "revision": 4
+          },
+          "opportunityId": 361318,
+          "revision": 4,
+          "version": 4,
+          "postingDate": "Feb 18, 2026 12:00:00 AM EST",
+          "forecastDesc": "<p>The National Library of Medicine (NLM) invites applications for innovative predoctoral and postdoctoral training programs that prepare the next generation of&nbsp;researchers&nbsp;in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). NLM emphasizes&nbsp;cutting-edge, forward-looking training experiences that equip trainees to address complex health and biomedical challenges through advanced computational approaches. Applications may propose the creation of new training programs or the renewal of existing NLM-supported programs. These programs are designed to meet the growing demand for researchers with deep&nbsp;expertise&nbsp;in biomedical computing, data science, and AI/ML, with clear relevance to health and biomedical research. Recognizing the inherently interdisciplinary nature of these fields, NLM seeks programs that integrate methods&nbsp;and&nbsp;perspectives&nbsp;across disciplines to advance biomedical informatics, data science, and AI/ML.</p>",
+          "costSharing": false,
+          "numberOfAwards": "25",
+          "estimatedFunding": "12000000",
+          "awardCeiling": "775000",
+          "awardFloor": "500000",
+          "agencyContactName": "NLM Extramural Programs",
+          "agencyContactPhone": "Please contact via e-mail.",
+          "agencyContactEmail": "NLMProgram@nih.gov",
+          "agencyContactEmailDesc": "NLMProgram@nih.gov",
+          "agencyCode": "HHS-NIH11",
+          "applicantEligibilityDesc": "",
+          "estSynopsisPostingDate": "Jun 02, 2026 12:00:00 AM EDT",
+          "estApplicationResponseDate": "Sep 25, 2026 12:00:00 AM EDT",
+          "estAwardDate": "Jan 30, 2027 12:00:00 AM EST",
+          "estProjectStartDate": "Jul 01, 2027 12:00:00 AM EDT",
+          "fiscalYear": 2027,
+          "modComments": "Updated opportunity details to match NOFO.",
+          "createTimeStamp": "Oct 16, 2026 07:05:05 AM EDT",
+          "actionType": "U",
+          "actionDate": "Oct 16, 2026 07:05:05 AM EDT",
+          "createdDate": "Feb 18, 2026 01:17:10 PM EST",
+          "lastUpdatedDate": "Oct 16, 2026 07:05:05 AM EDT",
+          "agencyDetails": {
+            "code": "NIH",
+            "seed": "HHS-NIH11",
+            "agencyName": "National Institutes of Health",
+            "agencyCode": "HHS-NIH11",
+            "topAgencyCode": "HHS"
+          },
+          "estimatedFundingFormatted": "12,000,000",
+          "awardCeilingFormatted": "775,000",
+          "awardFloorFormatted": "500,000",
+          "applicantTypes": [
+            {
+              "id": "12",
+              "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+            },
+            {
+              "id": "06",
+              "description": "Public and State controlled institutions of higher education"
+            },
+            {
+              "id": "07",
+              "description": "Native American tribal governments (Federally recognized)"
+            },
+            {
+              "id": "20",
+              "description": "Private institutions of higher education"
+            },
+            {
+              "id": "11",
+              "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+            },
+            {
+              "id": "13",
+              "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "HL",
+              "description": "Health"
+            }
+          ],
+          "postingDateStr": "2026-02-18-00-00-00",
+          "estSynopsisPostingDateStr": "2026-06-02-00-00-00",
+          "estApplicationResponseDateStr": "2026-09-25-00-00-00",
+          "estAwardDateStr": "2027-01-30-00-00-00",
+          "estProjectStartDateStr": "2027-07-01-00-00-00",
+          "createTimeStampStr": "2026-10-16-07-05-05"
+        },
+        "cfdas": [
+          {
+            "id": 435848,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.121",
+            "programTitle": "Oral Diseases and Disorders Research"
+          },
+          {
+            "id": 435846,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.173",
+            "programTitle": "Research Related to Deafness and Communication Disorders"
+          },
+          {
+            "id": 435845,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.242",
+            "programTitle": "Mental Health Research Grants"
+          },
+          {
+            "id": 435849,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.279",
+            "programTitle": "Drug Use and Addiction Research Programs"
+          },
+          {
+            "id": 435850,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.310",
+            "programTitle": "Trans-NIH Research Support"
+          },
+          {
+            "id": 435844,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.398",
+            "programTitle": "Cancer Research Manpower"
+          },
+          {
+            "id": 435847,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.853",
+            "programTitle": "Extramural Research Programs in the Neurosciences and Neurological Disorders"
+          },
+          {
+            "id": 435851,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.855",
+            "programTitle": "Allergy and Infectious Diseases Research"
+          },
+          {
+            "id": 435843,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.867",
+            "programTitle": "Vision Research"
+          },
+          {
+            "id": 431989,
+            "opportunityId": 361318,
+            "revision": 3,
+            "cfdaNumber": "93.879",
+            "programTitle": "Medical Library Assistance"
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": [
+          "revision",
+          "version",
+          "cfdas",
+          "sendEmail",
+          "createTimeStamp"
+        ]
+      }
+    ],
+    "opportunityPkgs": [
+      {
+        "id": 294406,
+        "topportunityId": 361318,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "RFA-LM-28-001",
+        "opportunityTitle": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+        "cfdaNumber": "93.879",
+        "openingDate": "2027-01-11",
+        "closingDate": "2027-02-11",
+        "owningAgencyCode": "HHS-NIH11",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "topAgencyDetails": {
+          "code": "HHS",
+          "seed": "HHS",
+          "agencyName": "Department of Health and Human Services",
+          "agencyCode": "HHS",
+          "topAgencyCode": "HHS"
+        },
+        "programTitle": "Medical Library Assistance",
+        "contactInfo": "<p>eRA Service Desk</p><p><a href=\"https://www.era.nih.gov/need-help \">https://www.era.nih.gov/need-help&nbsp;</a></p>",
+        "gracePeriod": 35,
+        "competitionId": "FORMS-I",
+        "competitionTitle": "Use for due date on or after January 25, 2025.",
+        "electronicRequired": "Y",
+        "expectedApplicationCount": 100,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Oct 16, 2026 07:05:38 AM EDT",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00294406",
+        "openingDateStr": "2027-01-11-00-00-00",
+        "closingDateStr": "2027-02-11-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Feb 11, 2027 12:00:00 AM EST",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [
+      "revision",
+      "version",
+      "archiveDate",
+      "modComments"
+    ],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 4,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "POSTED"
+  }
+}

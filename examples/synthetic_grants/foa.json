@@ -1,0 +1,87 @@
+{
+  "foa_id": "SYNTHETIC-ISSR-2026-001",
+  "title": "Artificial Intelligence for Rural Mental Health",
+  "agency": "Department of Health and Human Services",
+  "open_date": "2026-01-15",
+  "close_date": "2026-03-31",
+  "eligibility": "Others (see eligibility text)\nUniversities may apply. Data sharing requirements apply. Cybersecurity compliance is required.",
+  "description": "Support natural language processing and geospatial analysis to improve mental health in rural communities.\nProjects should use mixed methods and community engagement to study adolescents and health equity.",
+  "award_floor": 100000.0,
+  "award_ceiling": 1500000.0,
+  "source_url": "https://www.grants.gov/search-results-detail/355678",
+  "tags": [
+    {
+      "tag_id": "domain.ai",
+      "category": "research_domains",
+      "label": "Artificial intelligence",
+      "confidence": 0.632121,
+      "matched_section": "title",
+      "evidence_span": "Artificial Intelligence"
+    },
+    {
+      "tag_id": "domain.mental_health",
+      "category": "research_domains",
+      "label": "Mental health",
+      "confidence": 0.632121,
+      "matched_section": "title",
+      "evidence_span": "Mental Health"
+    },
+    {
+      "tag_id": "method.geospatial",
+      "category": "methods",
+      "label": "Geospatial analysis",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "geospatial analysis"
+    },
+    {
+      "tag_id": "method.mixed_methods",
+      "category": "methods",
+      "label": "Mixed methods",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "mixed methods"
+    },
+    {
+      "tag_id": "method.nlp",
+      "category": "methods",
+      "label": "Natural language processing",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "natural language processing"
+    },
+    {
+      "tag_id": "population.children",
+      "category": "populations",
+      "label": "Children and adolescents",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "adolescents"
+    },
+    {
+      "tag_id": "population.rural",
+      "category": "populations",
+      "label": "Rural communities",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "rural communities"
+    },
+    {
+      "tag_id": "theme.community",
+      "category": "sponsor_themes",
+      "label": "Community engagement",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "community engagement"
+    },
+    {
+      "tag_id": "theme.equity",
+      "category": "sponsor_themes",
+      "label": "Health equity",
+      "confidence": 0.47409,
+      "matched_section": "synopsis",
+      "evidence_span": "health equity"
+    }
+  ],
+  "tagging_status": "TAGGED"
+}

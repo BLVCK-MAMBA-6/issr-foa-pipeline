@@ -1,0 +1,5 @@
+# Consistent source text; fingerprinted inputs retain their exact stored bytes.
+* text=auto eol=lf
+/ontology/taxonomy.json -text
+/eval/snapshots/** -text
+/eval/gold_foas.json -text

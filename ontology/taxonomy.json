@@ -1,0 +1,30 @@
+{
+  "research_domains": [
+    {"id": "domain.ai", "label": "Artificial intelligence", "primary_phrases": ["artificial intelligence", "machine learning"], "synonyms": ["AI", "deep learning"]},
+    {"id": "domain.public_health", "label": "Public health", "primary_phrases": ["public health", "population health"], "synonyms": ["epidemiology", "disease prevention"]},
+    {"id": "domain.mental_health", "label": "Mental health", "primary_phrases": ["mental health", "behavioral health"], "synonyms": ["psychiatric", "substance use disorder"]},
+    {"id": "domain.climate", "label": "Climate and environment", "primary_phrases": ["climate change", "environmental science"], "synonyms": ["climate resilience", "decarbonization"]},
+    {"id": "domain.cybersecurity", "label": "Cybersecurity", "primary_phrases": ["cybersecurity", "cyber security"], "synonyms": ["information security", "computer security"]}
+  ],
+  "methods": [
+    {"id": "method.nlp", "label": "Natural language processing", "primary_phrases": ["natural language processing", "text mining"], "synonyms": ["NLP", "language models"]},
+    {"id": "method.clinical_trial", "label": "Clinical trials", "primary_phrases": ["clinical trial", "clinical trials"], "synonyms": ["randomized controlled trial", "randomised controlled trial"]},
+    {"id": "method.geospatial", "label": "Geospatial analysis", "primary_phrases": ["geospatial analysis", "geographic information systems"], "synonyms": ["GIS", "spatial analysis"]},
+    {"id": "method.causal", "label": "Causal inference", "primary_phrases": ["causal inference", "causal analysis"], "synonyms": ["quasi-experimental", "difference in differences"]},
+    {"id": "method.mixed_methods", "label": "Mixed methods", "primary_phrases": ["mixed methods", "mixed-methods"], "synonyms": ["qualitative and quantitative", "multimethod"]}
+  ],
+  "populations": [
+    {"id": "population.children", "label": "Children and adolescents", "primary_phrases": ["children", "adolescents"], "synonyms": ["youth", "pediatric"]},
+    {"id": "population.older_adults", "label": "Older adults", "primary_phrases": ["older adults", "older people"], "synonyms": ["elderly", "geriatric"]},
+    {"id": "population.rural", "label": "Rural communities", "primary_phrases": ["rural communities", "rural populations"], "synonyms": ["rural residents", "rural health"]},
+    {"id": "population.underserved", "label": "Underserved populations", "primary_phrases": ["underserved populations", "underserved communities"], "synonyms": ["medically underserved", "underrepresented groups"]},
+    {"id": "population.veterans", "label": "Veterans", "primary_phrases": ["veterans", "military veterans"], "synonyms": ["former service members", "veteran health"]}
+  ],
+  "sponsor_themes": [
+    {"id": "theme.equity", "label": "Health equity", "primary_phrases": ["health equity", "health disparities"], "synonyms": ["equitable health outcomes", "reduce disparities"]},
+    {"id": "theme.workforce", "label": "STEM workforce development", "primary_phrases": ["workforce development", "STEM education"], "synonyms": ["research training", "STEM workforce"]},
+    {"id": "theme.open_science", "label": "Open science and data sharing", "primary_phrases": ["open science", "data sharing"], "synonyms": ["open access", "FAIR data"]},
+    {"id": "theme.translation", "label": "Translation and commercialization", "primary_phrases": ["technology transfer", "commercialization"], "synonyms": ["translational research", "lab to market"]},
+    {"id": "theme.community", "label": "Community engagement", "primary_phrases": ["community engagement", "community partnerships"], "synonyms": ["community-based participatory research", "stakeholder engagement"]}
+  ]
+}

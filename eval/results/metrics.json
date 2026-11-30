@@ -1,0 +1,1289 @@
+{
+  "format_version": 1,
+  "annotation_status": "ASSISTANT_LABELS_PENDING_HUMAN_REVIEW",
+  "pending_review_cases": 15,
+  "pipeline_version": "1.0.2",
+  "pipeline_code_sha256": "94000e83c45aa9d5009422b5b458c1f0f4d07eae6e2e0d9ee1c98c0c7f68d257",
+  "taxonomy_sha256": "6651b0fcf2f5df18e3399155f20f839f120859679439468f02324fe601e21c3a",
+  "gold_sha256": "489313ea81830558f39d9857a3ea686a588ac37117ea23825fa7e6a313d95592",
+  "metric_policy": "zero_division=0; primary macro over every taxonomy label; unsupported-label F1=0; failures retained; no bootstrap confidence intervals",
+  "overall": {
+    "case_count": 15,
+    "ingestion_failures": 0,
+    "micro": {
+      "tp": 15,
+      "fp": 2,
+      "fn": 11,
+      "support": 26,
+      "precision": 0.8823529411764706,
+      "recall": 0.5769230769230769,
+      "f1": 0.6976744186046512
+    },
+    "macro_f1_all_labels": 0.2761904761904762,
+    "macro_f1_supported_labels": 0.3945578231292517,
+    "supported_label_count": 14,
+    "taxonomy_label_count": 20,
+    "exact_match_accuracy": 0.3333333333333333,
+    "abstention_accuracy": 1.0,
+    "correct_abstentions": 3,
+    "gold_empty_cases": 3,
+    "false_abstentions": 3,
+    "boilerplate_false_positive_rate": null,
+    "boilerplate_false_positives": 0,
+    "boilerplate_negative_pairs": 0,
+    "per_label": {
+      "domain.ai": {
+        "category": "research_domains",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "support": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "domain.climate": {
+        "category": "research_domains",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "domain.cybersecurity": {
+        "category": "research_domains",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "domain.mental_health": {
+        "category": "research_domains",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "domain.public_health": {
+        "category": "research_domains",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "method.causal": {
+        "category": "methods",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "method.clinical_trial": {
+        "category": "methods",
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "support": 3,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "method.geospatial": {
+        "category": "methods",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "method.mixed_methods": {
+        "category": "methods",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "method.nlp": {
+        "category": "methods",
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "population.children": {
+        "category": "populations",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "population.older_adults": {
+        "category": "populations",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "population.rural": {
+        "category": "populations",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "population.underserved": {
+        "category": "populations",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "population.veterans": {
+        "category": "populations",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "theme.community": {
+        "category": "sponsor_themes",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "theme.equity": {
+        "category": "sponsor_themes",
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "theme.open_science": {
+        "category": "sponsor_themes",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "theme.translation": {
+        "category": "sponsor_themes",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "theme.workforce": {
+        "category": "sponsor_themes",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      }
+    },
+    "per_category": {
+      "methods": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 0,
+        "support": 3,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75
+      },
+      "populations": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "research_domains": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 3,
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      "sponsor_themes": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 6,
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      }
+    }
+  },
+  "by_split": {
+    "newly_selected": {
+      "case_count": 11,
+      "ingestion_failures": 0,
+      "micro": {
+        "tp": 12,
+        "fp": 2,
+        "fn": 10,
+        "support": 22,
+        "precision": 0.8571428571428571,
+        "recall": 0.5454545454545454,
+        "f1": 0.6666666666666666
+      },
+      "macro_f1_all_labels": 0.2761904761904762,
+      "macro_f1_supported_labels": 0.4249084249084249,
+      "supported_label_count": 13,
+      "taxonomy_label_count": 20,
+      "exact_match_accuracy": 0.18181818181818182,
+      "abstention_accuracy": 1.0,
+      "correct_abstentions": 2,
+      "gold_empty_cases": 2,
+      "false_abstentions": 3,
+      "boilerplate_false_positive_rate": null,
+      "boilerplate_false_positives": 0,
+      "boilerplate_negative_pairs": 0,
+      "per_label": {
+        "domain.ai": {
+          "category": "research_domains",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "domain.climate": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "domain.cybersecurity": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "domain.mental_health": {
+          "category": "research_domains",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "domain.public_health": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.causal": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.clinical_trial": {
+          "category": "methods",
+          "tp": 3,
+          "fp": 1,
+          "fn": 0,
+          "support": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "method.geospatial": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.mixed_methods": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.nlp": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.children": {
+          "category": "populations",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "population.older_adults": {
+          "category": "populations",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "population.rural": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.underserved": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.veterans": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.community": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.equity": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "support": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.open_science": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.translation": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.workforce": {
+          "category": "sponsor_themes",
+          "tp": 1,
+          "fp": 0,
+          "fn": 1,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      },
+      "per_category": {
+        "methods": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "support": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75
+        },
+        "populations": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "research_domains": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 3,
+          "support": 9,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        "sponsor_themes": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 5,
+          "support": 6,
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857142857142857
+        }
+      }
+    },
+    "previously_seen": {
+      "case_count": 4,
+      "ingestion_failures": 0,
+      "micro": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "support": 4,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      "macro_f1_all_labels": 0.1,
+      "macro_f1_supported_labels": 0.6666666666666666,
+      "supported_label_count": 3,
+      "taxonomy_label_count": 20,
+      "exact_match_accuracy": 0.75,
+      "abstention_accuracy": 1.0,
+      "correct_abstentions": 1,
+      "gold_empty_cases": 1,
+      "false_abstentions": 0,
+      "boilerplate_false_positive_rate": null,
+      "boilerplate_false_positives": 0,
+      "boilerplate_negative_pairs": 0,
+      "per_label": {
+        "domain.ai": {
+          "category": "research_domains",
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "domain.climate": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "domain.cybersecurity": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "domain.mental_health": {
+          "category": "research_domains",
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "domain.public_health": {
+          "category": "research_domains",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.causal": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.clinical_trial": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.geospatial": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.mixed_methods": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "method.nlp": {
+          "category": "methods",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.children": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.older_adults": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.rural": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.underserved": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "population.veterans": {
+          "category": "populations",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.community": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.equity": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.open_science": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.translation": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "theme.workforce": {
+          "category": "sponsor_themes",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "per_category": {
+        "methods": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "populations": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "support": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "research_domains": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "support": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "sponsor_themes": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "support": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    }
+  },
+  "synthetic_boilerplate_controls": {
+    "kind": "synthetic_administrative_phrase_stress_test",
+    "pairs": 20,
+    "section_weighted_false_positives": 0,
+    "section_weighted_fpr": 0.0,
+    "flattened_control_false_positives": 20,
+    "flattened_control_fpr": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "grants_355678",
+      "source_url": "https://www.grants.gov/search-results-detail/355678",
+      "foa_id": "80JSC024NA001-FLAGSHIP2",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "gold": [],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "2024 HERO Appendix E: NASA Human Research Program Flagship2 Opportunity",
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_363602",
+      "source_url": "https://www.grants.gov/search-results-detail/363602",
+      "foa_id": "O-BJA-2026-172676",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.mental_health"
+      ],
+      "predicted": [
+        "domain.mental_health"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "category": "research_domains",
+          "label": "Mental health",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "Mental Health"
+        }
+      ],
+      "warnings": [],
+      "title": "BJA FY 2026 Public Safety and Mental Health Initiative",
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_364068",
+      "source_url": "https://www.grants.gov/search-results-detail/364068",
+      "foa_id": "24-554",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.ai"
+      ],
+      "predicted": [
+        "domain.ai"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.ai",
+          "category": "research_domains",
+          "label": "Artificial intelligence",
+          "confidence": 0.748141,
+          "matched_section": "synopsis",
+          "evidence_span": "Artificial Intelligence"
+        }
+      ],
+      "warnings": [],
+      "title": "Artificial Intelligence, Formal Methods, and Mathematical Reasoning (AIMing)",
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_353936",
+      "source_url": "https://www.grants.gov/search-results-detail/353936",
+      "foa_id": "24-569",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.ai"
+      ],
+      "predicted": [
+        "domain.ai",
+        "method.nlp"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.ai",
+          "category": "research_domains",
+          "label": "Artificial intelligence",
+          "confidence": 0.75,
+          "matched_section": "synopsis",
+          "evidence_span": "Machine Learning"
+        },
+        {
+          "tag_id": "method.nlp",
+          "category": "methods",
+          "label": "Natural language processing",
+          "confidence": 0.47409,
+          "matched_section": "synopsis",
+          "evidence_span": "natural language processing"
+        }
+      ],
+      "warnings": [],
+      "title": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+      "false_positives": [
+        "method.nlp"
+      ],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_359201",
+      "source_url": "https://www.grants.gov/search-results-detail/359201",
+      "foa_id": "RFA-MH-27-180",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.mental_health",
+        "method.clinical_trial",
+        "population.older_adults",
+        "theme.equity"
+      ],
+      "predicted": [
+        "domain.mental_health",
+        "method.clinical_trial",
+        "population.older_adults"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "category": "research_domains",
+          "label": "Mental health",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "mental health"
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "category": "methods",
+          "label": "Clinical trials",
+          "confidence": 0.632121,
+          "matched_section": "title",
+          "evidence_span": "Clinical Trial"
+        },
+        {
+          "tag_id": "population.older_adults",
+          "category": "populations",
+          "label": "Older adults",
+          "confidence": 0.736263,
+          "matched_section": "synopsis",
+          "evidence_span": "older adults"
+        }
+      ],
+      "warnings": [],
+      "title": "Advancing Research on Empirically-Supported Interventions for Older Adults Living with Serious Mental Illness (SMI) (R01 Clinical Trial Optional)",
+      "false_positives": [],
+      "false_negatives": [
+        "theme.equity"
+      ]
+    },
+    {
+      "case_id": "grants_363659",
+      "source_url": "https://www.grants.gov/search-results-detail/363659",
+      "foa_id": "25-538",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.public_health"
+      ],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "Incorporating Human Behavior in Epidemiological Models (IHBEM)",
+      "false_positives": [],
+      "false_negatives": [
+        "domain.public_health"
+      ]
+    },
+    {
+      "case_id": "grants_363179",
+      "source_url": "https://www.grants.gov/search-results-detail/363179",
+      "foa_id": "NTIA-PWSCIF-26-01",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.ai",
+        "domain.cybersecurity",
+        "theme.translation"
+      ],
+      "predicted": [
+        "domain.ai"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.ai",
+          "category": "research_domains",
+          "label": "Artificial intelligence",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "AI"
+        }
+      ],
+      "warnings": [],
+      "title": "Public Wireless Supply Chain Innovation Fund Grant Program – Solutions for AI-Native RAN",
+      "false_positives": [],
+      "false_negatives": [
+        "domain.cybersecurity",
+        "theme.translation"
+      ]
+    },
+    {
+      "case_id": "grants_361318",
+      "source_url": "https://www.grants.gov/search-results-detail/361318",
+      "foa_id": "RFA-LM-28-001",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.ai",
+        "theme.workforce"
+      ],
+      "predicted": [
+        "domain.ai",
+        "method.clinical_trial",
+        "theme.workforce"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.ai",
+          "category": "research_domains",
+          "label": "Artificial intelligence",
+          "confidence": 0.744947,
+          "matched_section": "synopsis",
+          "evidence_span": "artificial intelligence"
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "category": "methods",
+          "label": "Clinical trials",
+          "confidence": 0.632121,
+          "matched_section": "title",
+          "evidence_span": "Clinical Trial"
+        },
+        {
+          "tag_id": "theme.workforce",
+          "category": "sponsor_themes",
+          "label": "STEM workforce development",
+          "confidence": 0.632121,
+          "matched_section": "title",
+          "evidence_span": "Research Training"
+        }
+      ],
+      "warnings": [],
+      "title": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+      "false_positives": [
+        "method.clinical_trial"
+      ],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_357524",
+      "source_url": "https://www.grants.gov/search-results-detail/357524",
+      "foa_id": "PAR-25-310",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.mental_health",
+        "method.clinical_trial",
+        "population.children",
+        "population.rural",
+        "population.underserved",
+        "theme.equity"
+      ],
+      "predicted": [
+        "domain.mental_health",
+        "method.clinical_trial",
+        "population.children"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "category": "research_domains",
+          "label": "Mental health",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "mental health"
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "category": "methods",
+          "label": "Clinical trials",
+          "confidence": 0.632121,
+          "matched_section": "title",
+          "evidence_span": "Clinical Trial"
+        },
+        {
+          "tag_id": "population.children",
+          "category": "populations",
+          "label": "Children and adolescents",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "youth"
+        }
+      ],
+      "warnings": [],
+      "title": "Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional)",
+      "false_positives": [],
+      "false_negatives": [
+        "population.rural",
+        "population.underserved",
+        "theme.equity"
+      ]
+    },
+    {
+      "case_id": "grants_357434",
+      "source_url": "https://www.grants.gov/search-results-detail/357434",
+      "foa_id": "PAR-25-285",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.mental_health",
+        "method.clinical_trial",
+        "theme.equity"
+      ],
+      "predicted": [
+        "domain.mental_health",
+        "method.clinical_trial"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.mental_health",
+          "category": "research_domains",
+          "label": "Mental health",
+          "confidence": 0.71266,
+          "matched_section": "synopsis",
+          "evidence_span": "mental health"
+        },
+        {
+          "tag_id": "method.clinical_trial",
+          "category": "methods",
+          "label": "Clinical trials",
+          "confidence": 0.648499,
+          "matched_section": "synopsis",
+          "evidence_span": "clinical trial"
+        }
+      ],
+      "warnings": [],
+      "title": "Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)",
+      "false_positives": [],
+      "false_negatives": [
+        "theme.equity"
+      ]
+    },
+    {
+      "case_id": "grants_364202",
+      "source_url": "https://www.grants.gov/search-results-detail/364202",
+      "foa_id": "EPA-OLEM-OBLR-26-06",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.climate"
+      ],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "FY27 Guidelines for Brownfield Cleanup Grants",
+      "false_positives": [],
+      "false_negatives": [
+        "domain.climate"
+      ]
+    },
+    {
+      "case_id": "grants_363268",
+      "source_url": "https://www.grants.gov/search-results-detail/363268",
+      "foa_id": "26-512",
+      "split": "previously_seen",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "domain.ai",
+        "theme.community"
+      ],
+      "predicted": [
+        "domain.ai"
+      ],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [
+        {
+          "tag_id": "domain.ai",
+          "category": "research_domains",
+          "label": "Artificial intelligence",
+          "confidence": 0.864665,
+          "matched_section": "title",
+          "evidence_span": "AI"
+        }
+      ],
+      "warnings": [],
+      "title": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+      "false_positives": [],
+      "false_negatives": [
+        "theme.community"
+      ]
+    },
+    {
+      "case_id": "grants_329325",
+      "source_url": "https://www.grants.gov/search-results-detail/329325",
+      "foa_id": "PD-20-1264",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "Algebra and Number Theory",
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_340544",
+      "source_url": "https://www.grants.gov/search-results-detail/340544",
+      "foa_id": "PD-22-1267",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "Topology",
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "case_id": "grants_348985",
+      "source_url": "https://www.grants.gov/search-results-detail/348985",
+      "foa_id": "23-601",
+      "split": "newly_selected",
+      "review_state": "assistant_provisional",
+      "gold": [
+        "theme.workforce"
+      ],
+      "predicted": [],
+      "boilerplate_negative_ids": [],
+      "error": null,
+      "tags": [],
+      "warnings": [],
+      "title": "Research Experiences for Undergraduates (REU)",
+      "false_positives": [],
+      "false_negatives": [
+        "theme.workforce"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 355678,
+    "revision": 0,
+    "opportunityNumber": "80JSC024NA001-FLAGSHIP2",
+    "opportunityTitle": "2024 HERO Appendix E: NASA Human Research Program Flagship2 Opportunity",
+    "owningAgencyCode": "NASA-JSC",
+    "listed": "L",
+    "publisherUid": "bgoodman6",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 355678,
+      "version": 1,
+      "agencyCode": "NASA-JSC",
+      "agencyName": "Benjamin J Goodman\nSenior Scientist",
+      "agencyPhone": "202-479-9030",
+      "agencyAddressDesc": "For difficulty accessing the opportunity, click here.",
+      "agencyDetails": {
+        "code": "JSC",
+        "seed": "NASA-JSC",
+        "agencyName": "NASA Johnson Space Center",
+        "agencyCode": "NASA-JSC",
+        "topAgencyCode": "NASA"
+      },
+      "topAgencyDetails": {
+        "code": "NASA",
+        "seed": "NASA",
+        "agencyName": "National Aeronautics and Space Administration",
+        "agencyCode": "NASA",
+        "topAgencyCode": "NASA"
+      },
+      "agencyContactPhone": "202-479-9030",
+      "agencyContactName": "Benjamin J Goodman\nSenior Scientist",
+      "agencyContactDesc": "Steven Platts, Ph.D.\r\nChief Scientist, Human Research Program \r\nNASA Johnson Space Center (Mail Code SA2) Houston, TX 77058 \r\nTelephone: 281-483-8177",
+      "agencyContactEmail": "JS-HRP-Chief-Science-Office@mail.NASA.gov",
+      "agencyContactEmailDesc": "For difficulty accessing the opportunity, click here.",
+      "synopsisDesc": "<p><strong>New NASA Research Announcement 80JSC024NA001-FLAGSHIP2 Research and Technology Development to Support Crew Health and Performance in Space Exploration Missions</strong></p> \n<p>&nbsp;&nbsp;</p> \n<p>NASA’s Human Research Program (HRP) has released solicited research response area NRA 80JSC024NA001-FLAGSHIP2 “NASA Research and Technology Development to Support Crew Health and Performance in Space Exploration Missions” that solicits applied research in support of HRP goals and objectives. This response area is Appendix E of the Human Exploration Research Opportunities (HERO) NRA (80JSC024NA001). </p> \n<p>&nbsp;Proposals are solicited by NASA in the area of: </p> \n<p>&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EVA Prebreathe and Exploration Atmosphere </p> \n<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Venous Thrombosis Concern during Spaceflight </p> \n<p>&nbsp;Appendix E of the HERO NRA and associated documentation can be found at: <a href=\"https://tinyurl.com/HERO24-FLAGSHIP2\" target=\"_blank\">https://tinyurl.com/HERO24-FLAGSHIP2</a> </p> \n<p>&nbsp;The HERO NRA including all open appendices is available through the NASA Research Opportunities homepage at: <a href=\"https://tinyurl.com/HERO24OVERVIEW\" target=\"_blank\">https://tinyurl.com/HERO24OVERVIEW</a>. </p> \n<p>&nbsp;A virtual Pre-Proposers Conference is scheduled for <strong>August 14, 2024, 2pm ET</strong>, and a Dual Anonymous Peer Review (DAPR) Workshop is scheduled for <strong>August 22, 2024, 10am ET.</strong> More details are posted alongside this solicitation on NSPIRES. Appendix E Step-1 proposals are due <strong>August 26, 2024, 5pm ET</strong>. Invited Appendix E Step-2 proposals are due <strong>November 22, 2024, 5pm ET</strong>. </p> \n<p>&nbsp;All categories of United States (U.S.) institutions are eligible to submit proposals in response to the NRA. Principal Investigators may collaborate with universities, Federal Government laboratories, the private sector, and state and local government laboratories. In all such arrangements, the applying entity is expected to be responsible for administering the project according to the management approach presented in the proposal. NASA’s policy is to conduct research with non-U.S. organizations on a cooperative, no exchange-of-funds basis. </p>",
+      "responseDate": "Aug 26, 2024 12:00:00 AM EDT",
+      "responseDateDesc": "",
+      "fundingDescLinkUrl": "https://nspires.nasaprs.com/external/solicitations/summary.do?solId={11D46B6B-48EE-94B7-8DF9-EFF00EE55396}&path=&method=init",
+      "fundingDescLinkDesc": "Please click here to view the solicitation.",
+      "postingDate": "Jul 27, 2024 12:00:00 AM EDT",
+      "archiveDate": "Sep 25, 2024 12:00:00 AM EDT",
+      "costSharing": false,
+      "numberOfAwards": "4",
+      "estimatedFunding": "7275000",
+      "estimatedFundingFormatted": "7,275,000",
+      "awardCeiling": "1925000",
+      "awardCeilingFormatted": "1,925,000",
+      "awardFloor": "0",
+      "awardFloorFormatted": "0",
+      "applicantEligibilityDesc": "All categories of U.S. institutions are eligible to submit proposals in response to this NRA (see solicitation for details). NASA's policy regarding non-U.S. organizations is to conduct research on a cooperative, no exchange of funds basis (see solicitation for details). Proposers must be affiliated with an institution at https://nspires.nasaprs.com.",
+      "sendEmail": "Y",
+      "createTimeStamp": "Jul 27, 2024 12:46:49 AM EDT",
+      "createdDate": "Jul 27, 2024 12:46:49 AM EDT",
+      "lastUpdatedDate": "Jul 27, 2024 12:46:49 AM EDT",
+      "applicantTypes": [
+        {
+          "id": "99",
+          "description": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "CA",
+          "description": "Cooperative Agreement"
+        },
+        {
+          "id": "G",
+          "description": "Grant"
+        },
+        {
+          "id": "PC",
+          "description": "Procurement Contract"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "responseDateStr": "2024-08-26-00-00-00",
+      "postingDateStr": "2024-07-27-00-00-00",
+      "archiveDateStr": "2024-09-25-00-00-00",
+      "createTimeStampStr": "2024-07-27-00-46-49"
+    },
+    "agencyDetails": {
+      "code": "JSC",
+      "seed": "NASA-JSC",
+      "agencyName": "NASA Johnson Space Center",
+      "agencyCode": "NASA-JSC",
+      "topAgencyCode": "NASA"
+    },
+    "topAgencyDetails": {
+      "code": "NASA",
+      "seed": "NASA",
+      "agencyName": "National Aeronautics and Space Administration",
+      "agencyCode": "NASA",
+      "topAgencyCode": "NASA"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 422700,
+        "opportunityId": 355678,
+        "cfdaNumber": "43.007",
+        "programTitle": "Space Operations"
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Aug 26, 2024 12:00:00 AM EDT",
+    "originalDueDateDesc": "",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "ARCHIVED"
+  }
+}

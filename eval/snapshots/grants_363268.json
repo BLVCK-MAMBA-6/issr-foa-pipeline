@@ -1,0 +1,1676 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 363268,
+    "revision": 11,
+    "opportunityNumber": "26-512",
+    "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+    "owningAgencyCode": "NSF",
+    "listed": "L",
+    "publisherUid": "5990951853740090865314141184033594214",
+    "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 363268,
+      "version": 12,
+      "agencyCode": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyPhone": "703-292-4203",
+      "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "agencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "topAgencyDetails": {
+        "code": "NSF",
+        "seed": "NSF",
+        "agencyName": "U.S. National Science Foundation",
+        "agencyCode": "NSF",
+        "topAgencyCode": "NSF"
+      },
+      "agencyContactPhone": "703-292-4203",
+      "agencyContactName": "U.S. National Science Foundation",
+      "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+      "agencyContactEmail": "grantsgovsupport@nsf.gov",
+      "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+      "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+      "responseDate": "Nov 03, 2027 12:00:00 AM EDT",
+      "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+      "fundingDescLinkDesc": "NSF Publication 26-512",
+      "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+      "archiveDate": "Dec 03, 2027 12:00:00 AM EST",
+      "costSharing": false,
+      "numberOfAwards": "50",
+      "estimatedFunding": "100000000",
+      "estimatedFundingFormatted": "100,000,000",
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+      "sendEmail": "Y",
+      "createTimeStamp": "Nov 05, 2026 05:00:50 AM EST",
+      "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+      "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+      "lastUpdatedDate": "Nov 05, 2026 05:00:50 AM EST",
+      "applicantTypes": [
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ST",
+          "description": "Science and Technology and other Research and Development"
+        }
+      ],
+      "responseDateStr": "2027-11-03-00-00-00",
+      "postingDateStr": "2026-07-21-00-00-00",
+      "archiveDateStr": "2027-12-03-00-00-00",
+      "createTimeStampStr": "2026-11-05-05-00-50"
+    },
+    "agencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "topAgencyDetails": {
+      "code": "NSF",
+      "seed": "NSF",
+      "agencyName": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "topAgencyCode": "NSF"
+    },
+    "synopsisAttachmentFolders": [],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 434656,
+        "opportunityId": 363268,
+        "cfdaNumber": "47.041",
+        "programTitle": "Engineering"
+      },
+      {
+        "id": 434658,
+        "opportunityId": 363268,
+        "cfdaNumber": "47.049",
+        "programTitle": "Mathematical and Physical Sciences"
+      },
+      {
+        "id": 434654,
+        "opportunityId": 363268,
+        "cfdaNumber": "47.050",
+        "programTitle": "Geosciences"
+      },
+      {
+        "id": 434653,
+        "opportunityId": 363268,
+        "cfdaNumber": "47.074",
+        "programTitle": "Biological Sciences"
+      },
+      {
+        "id": 434657,
+        "opportunityId": 363268,
+        "cfdaNumber": "47.084",
+        "programTitle": "NSF Technology, Innovation, and Partnerships"
+      },
+      {
+        "id": 434659,
+        "opportunityId": 363268
+      }
+    ],
+    "opportunityHistoryDetails": [
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 0
+        },
+        "opportunityId": 363268,
+        "revision": 0,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "NSFServices",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 0
+          },
+          "opportunityId": 363268,
+          "revision": 0,
+          "version": 1,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI). This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.\n\n\nThe program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. 2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.\n\n\n<span>Proposals should address dataset security and integrity. </span><span>Governance and the process for scientific communities to contribute to the datasets should also be addressed. P</span><span>roposals are encouraged to leverage existing resources. These may include</span><span><a href=\"https://www.nsf.gov/digital/data\"><span>NSF data platforms</span></a>, the <a href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\"><span>NSF Integrated Data Systems and Services program</span></a>, the <a href=\"https://www.nsf.gov/focus-areas/ai/nairr\"><span>NSF-led National AI Research Resource</span></a>,</span> the <a href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.\n\n\nNSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunitiesthat will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.\n\n\n<span>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</span>\n\n\nNSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hc\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a><span class=\"apple-converted-space\"></span>and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a><span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a><span class=\"apple-converted-space\"></span>in proposals, as appropriate for the field of science and research modality.",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 05, 2031 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Jul 21, 2026 11:00:21 PM EDT",
+          "actionType": "U",
+          "actionDate": "Aug 01, 2026 05:17:05 AM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2031-12-05-00-00-00",
+          "createTimeStampStr": "2026-07-21-23-00-21"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434655,
+            "opportunityId": 363268,
+            "revision": 4,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 1
+        },
+        "opportunityId": 363268,
+        "revision": 1,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 1
+          },
+          "opportunityId": 363268,
+          "revision": 1,
+          "version": 2,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI). This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. 2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.<span>Proposals should address dataset security and integrity. </span><span>Governance and the process for scientific communities to contribute to the datasets should also be addressed. P</span><span>roposals are encouraged to leverage existing resources. These may include</span><span><a href=\"https://www.nsf.gov/digital/data\"><span>NSF data platforms</span></a>, the <a href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\"><span>NSF Integrated Data Systems and Services program</span></a>, the <a href=\"https://www.nsf.gov/focus-areas/ai/nairr\"><span>NSF-led National AI Research Resource</span></a>,</span> the <a href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunitiesthat will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.<span>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</span>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hc\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a><span class=\"apple-converted-space\"></span>and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of<span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a><span class=\"apple-converted-space\"></span><a title=\"https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a><span class=\"apple-converted-space\"></span>in proposals, as appropriate for the field of science and research modality.",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 05, 2031 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.  -State and Local Governments  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Aug 01, 2026 05:17:05 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Aug 01, 2026 05:17:05 AM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Aug 01, 2026 05:17:05 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2031-12-05-00-00-00",
+          "createTimeStampStr": "2026-08-01-05-17-05"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434655,
+            "opportunityId": 363268,
+            "revision": 4,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "opportunityTitle",
+          "synopsisDesc",
+          "applicantEligibilityDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 2
+        },
+        "opportunityId": 363268,
+        "revision": 2,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 2
+          },
+          "opportunityId": 363268,
+          "revision": 2,
+          "version": 3,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality  .</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Aug 01, 2026 05:17:05 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Aug 01, 2026 05:21:00 AM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Aug 01, 2026 05:17:05 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-08-01-05-17-05"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434655,
+            "opportunityId": 363268,
+            "revision": 4,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc",
+          "archiveDate",
+          "applicantEligibilityDesc"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 3
+        },
+        "opportunityId": 363268,
+        "revision": 3,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 3
+          },
+          "opportunityId": 363268,
+          "revision": 3,
+          "version": 4,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Aug 01, 2026 05:21:00 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 02, 2026 11:47:51 AM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Aug 01, 2026 05:21:00 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-08-01-05-21-00"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434655,
+            "opportunityId": 363268,
+            "revision": 4,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "synopsisDesc"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 4
+        },
+        "opportunityId": 363268,
+        "revision": 4,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 4
+          },
+          "opportunityId": 363268,
+          "revision": 4,
+          "version": 5,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 02, 2026 11:47:51 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 05, 2026 12:29:35 PM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 02, 2026 11:47:51 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-02-11-47-51"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434655,
+            "opportunityId": 363268,
+            "revision": 4,
+            "cfdaNumber": "47.070",
+            "programTitle": "Computer and Information Science and Engineering"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 5
+        },
+        "opportunityId": 363268,
+        "revision": 5,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 5
+          },
+          "opportunityId": 363268,
+          "revision": 5,
+          "version": 6,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.  -State and Local Governments  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 05, 2026 12:29:35 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 05, 2026 12:29:36 PM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 05, 2026 12:29:35 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-05-12-29-35"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "cfdas",
+          "applicantEligibilityDesc",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 6
+        },
+        "opportunityId": 363268,
+        "revision": 6,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 6
+          },
+          "opportunityId": 363268,
+          "revision": 6,
+          "version": 7,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 05, 2026 12:29:36 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 22, 2026 08:48:11 AM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 05, 2026 12:29:36 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-05-12-29-36"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "applicantEligibilityDesc"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 7
+        },
+        "opportunityId": 363268,
+        "revision": 7,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 7
+          },
+          "opportunityId": 363268,
+          "revision": 7,
+          "version": 8,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 22, 2026 08:48:11 AM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 22, 2026 03:21:09 PM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 22, 2026 08:48:11 AM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-22-08-48-11"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 8
+        },
+        "opportunityId": 363268,
+        "revision": 8,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 8
+          },
+          "opportunityId": 363268,
+          "revision": 8,
+          "version": 9,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 22, 2026 03:21:10 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Oct 22, 2026 03:21:21 PM EDT",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 22, 2026 03:21:10 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-22-15-21-10"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 9
+        },
+        "opportunityId": 363268,
+        "revision": 9,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 9
+          },
+          "opportunityId": 363268,
+          "revision": 9,
+          "version": 10,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 04, 2026 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Oct 22, 2026 03:21:21 PM EDT",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Nov 03, 2026 02:04:34 PM EST",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Oct 22, 2026 03:21:21 PM EDT",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2026-12-04-00-00-00",
+          "createTimeStampStr": "2026-10-22-15-21-21"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version"
+        ],
+        "forecastModifiedFields": []
+      },
+      {
+        "oppHistId": {
+          "opportunityId": 363268,
+          "revision": 10
+        },
+        "opportunityId": 363268,
+        "revision": 10,
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "owningAgencyCode": "NSF",
+        "publisherUid": "5990951853740090865314141184033594214",
+        "listed": "L",
+        "opportunityCategory": {
+          "category": "D",
+          "description": "Discretionary"
+        },
+        "modifiedComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+        "synopsis": {
+          "id": {
+            "opportunityId": 363268,
+            "revision": 10
+          },
+          "opportunityId": 363268,
+          "revision": 10,
+          "version": 11,
+          "agencyCode": "NSF",
+          "agencyAddressDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "agencyDetails": {
+            "code": "NSF",
+            "seed": "NSF",
+            "agencyName": "U.S. National Science Foundation",
+            "agencyCode": "NSF",
+            "topAgencyCode": "NSF"
+          },
+          "agencyContactPhone": "703-292-4203",
+          "agencyContactName": "U.S. National Science Foundation",
+          "agencyContactDesc": "NSF grants.gov support\ngrantsgovsupport@nsf.gov",
+          "agencyContactEmail": "grantsgovsupport@nsf.gov",
+          "agencyContactEmailDesc": "If you have any problems linking to this funding announcement, please contact the email address above.",
+          "synopsisDesc": "<p>This program will advance scientific community datasets to enable scientific discovery and innovation using artificial intelligence (AI) and other methods. Its goal is to increase the value that can be derived from existing scientific datasets by leveraging novel methods and artificial intelligence (AI).&nbsp; This will unlock new AI-driven insights. It can enable interdisciplinary research. It also enables investigations outside of the original motivation for data collection and analysis.</p><p>The program seeks to 1) apply AI-based capabilities to feature extraction and metadata generation, and the integration of multiple datasets. &nbsp;2) Develop robust data pipelines necessary for automated analysis of existing datasets and similar use-cases by AI tools and systems. 3) Augment and/or harmonize existing datasets to better enable use by AI data pipelines and automated analysis.&nbsp;</p><p>Proposals should address dataset security and integrity. &nbsp;Governance and the process for scientific communities to contribute to the datasets should also be addressed. Proposals are encouraged to leverage existing resources. These may include&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/digital/data\">NSF data platforms</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services\">NSF Integrated Data Systems and Services program</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/focus-areas/ai/nairr\">NSF-led National AI Research Resource</a>, the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission\">Genesis Mission platform</a>, or other national infrastructure.</p><p>NSF is open to exploring partnerships with philanthropy, private industry, or the non-profit sector to support additional proposals or collaborative opportunities&nbsp;that will advance AI-driven scientific discovery through unlocking the value of high-impact scientific datasets.</p><p><strong>Expanding Participation in STEM, NSF Priorities, and Gold Standard Science:</strong></p><p>NSF prioritizes cutting-edge discovery science and engineering research, advancing technology and innovation, and creating opportunities for all Americans. NSF has established priorities set forth by Congress, the administration and the NSF director to promote&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fabout&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498479654%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=%2FCCCSIR%2BbxoiV5%2B1TB7cvpsSDEm3xbBHiUwSHLExJao%3D&amp;reserved=0\">NSF's mission</a>. Proposers should review the list of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fupdates-on-priorities&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498507194%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=Q3GoODxs9MLDgKGJnSQEuvlBfoGApbPEekdS%2FoUtMoc%3D&amp;reserved=0\">NSF priorities</a>&nbsp;and are encouraged to align their proposals with them, where appropriate. NSF also expects the highest standards of scientific rigor, integrity and adherence tenets of&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498529191%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=FKjMYWT2h2O3dQGRYwuPLJiVjDlXeHhb4tlBf2W3DkE%3D&amp;reserved=0\">Gold</a>&nbsp;<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.nsf.gov/cgi-bin/good-bye?https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.nsf.gov%2Fpolicies%2Fgold-standard-science&amp;data=05%7C02%7Cemisawa%40nsf.gov%7C38dc961290314e9e186d08dee74bb115%7C4939bd9435634244904d6e68ffc9b8cf%7C0%7C0%7C639202509498548690%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=RbRtZB5wPjwz0gNaK8ypiBhqGbpAVBY2Agh5z7BpQTQ%3D&amp;reserved=0\">Standard Science</a>&nbsp;in proposals, as appropriate for the field of science and research modality.</p>",
+          "responseDate": "Nov 04, 2026 12:00:00 AM EST",
+          "fundingDescLinkUrl": "http://www.nsf.gov/publications/pub_summ.jsp?ods_key=nsf26512",
+          "fundingDescLinkDesc": "NSF Publication 26-512",
+          "postingDate": "Jul 21, 2026 12:00:00 AM EDT",
+          "archiveDate": "Dec 03, 2027 12:00:00 AM EST",
+          "costSharing": false,
+          "numberOfAwards": "50",
+          "estimatedFunding": "100000000",
+          "estimatedFundingFormatted": "100,000,000",
+          "awardCeiling": "none",
+          "awardFloor": "none",
+          "applicantEligibilityDesc": "*Who May Submit Proposals: Proposals may only be submitted by the following:\n  -For-profit organizations: U.S.-based commercial organizations, including small businesses, with strong capabilities in scientific or engineering research or education and a passion for innovation.\n  -Non-profit, non-academic organizations: Independent museums, observatories, research laboratories, professional societies and similar organizations located in the U.S. that are directly associated with educational or research activities.\n  -Other Federal Agencies and Federally Funded Research and Development Centers (FFRDCs): Prospective proposers from other Federal Agencies and FFRDCs, including NSF sponsored FFRDCs, must follow the guidance in PAPPG Chapter I.E.2 regarding limitations on eligibility.\n  -State and Local Governments\n  -Institutions of Higher Education (IHEs): Two- and four-year IHEs (including community colleges) accredited in, and having a campus located in the US, acting on behalf of their faculty members. Special Instructions for International Branch Campuses of US IHEs: If the proposal includes funding to be provided to an international branch campus of a US institution of higher education (including through use of sub-awards and consultant arrangements), the proposer must explain the benefit(s) to the project of performance at the international branch campus, and justify why the project activities cannot be performed at the US campus.\n  -Tribal Nations: An American Indian or Alaska Native tribe, band, nation, pueblo, village, or community that the Secretary of the Interior acknowledges as a federally recognized tribe pursuant to the Federally Recognized Indian Tribe List Act of 1994, 25 U.S.C. &sect;&sect; 5130-5131.",
+          "createTimeStamp": "Nov 03, 2026 02:04:34 PM EST",
+          "sendEmail": "Y",
+          "modComments": "Updated Synopsis via NSF Grants Opportunity Sync",
+          "actionType": "U",
+          "actionDate": "Nov 05, 2026 05:00:50 AM EST",
+          "createdDate": "Jul 21, 2026 11:00:21 PM EDT",
+          "lastUpdatedDate": "Nov 03, 2026 02:04:34 PM EST",
+          "applicantTypes": [
+            {
+              "id": "25",
+              "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+            }
+          ],
+          "fundingInstruments": [
+            {
+              "id": "G",
+              "description": "Grant"
+            }
+          ],
+          "fundingActivityCategories": [
+            {
+              "id": "ST",
+              "description": "Science and Technology and other Research and Development"
+            }
+          ],
+          "responseDateStr": "2026-11-04-00-00-00",
+          "postingDateStr": "2026-07-21-00-00-00",
+          "archiveDateStr": "2027-12-03-00-00-00",
+          "createTimeStampStr": "2026-11-03-14-04-34"
+        },
+        "cfdas": [
+          {
+            "id": 434656,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.041",
+            "programTitle": "Engineering"
+          },
+          {
+            "id": 434658,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.049",
+            "programTitle": "Mathematical and Physical Sciences"
+          },
+          {
+            "id": 434654,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.050",
+            "programTitle": "Geosciences"
+          },
+          {
+            "id": 434653,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.074",
+            "programTitle": "Biological Sciences"
+          },
+          {
+            "id": 434657,
+            "opportunityId": 363268,
+            "revision": 10,
+            "cfdaNumber": "47.084",
+            "programTitle": "NSF Technology, Innovation, and Partnerships"
+          },
+          {
+            "id": 434659,
+            "opportunityId": 363268,
+            "revision": 10
+          }
+        ],
+        "synopsisModifiedFields": [
+          "revision",
+          "version",
+          "archiveDate",
+          "createTimeStamp"
+        ],
+        "forecastModifiedFields": []
+      }
+    ],
+    "opportunityPkgs": [
+      {
+        "id": 293720,
+        "topportunityId": 363268,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "26-512",
+        "opportunityTitle": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+        "openingDate": "2026-07-21",
+        "closingDate": "2027-11-03",
+        "owningAgencyCode": "NSF",
+        "agencyDetails": {
+          "code": "NSF",
+          "seed": "NSF",
+          "agencyName": "U.S. National Science Foundation",
+          "agencyCode": "NSF",
+          "topAgencyCode": "NSF"
+        },
+        "topAgencyDetails": {
+          "code": "NSF",
+          "seed": "NSF",
+          "agencyName": "U.S. National Science Foundation",
+          "agencyCode": "NSF",
+          "topAgencyCode": "NSF"
+        },
+        "contactInfo": "AI Datasets Program Officers\nE-mail: aidatasets@nsf.gov",
+        "gracePeriod": 7,
+        "electronicRequired": "N",
+        "expectedApplicationCount": 400,
+        "expectedApplicationSize": 50,
+        "openToApplicantType": 3,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Nov 05, 2026 05:00:51 AM EST",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00293720",
+        "openingDateStr": "2026-07-21-00-00-00",
+        "closingDateStr": "2027-11-03-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Nov 04, 2026 12:00:00 AM EST",
+    "synopsisModifiedFields": [
+      "revision",
+      "version",
+      "responseDate",
+      "createTimeStamp"
+    ],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 11,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "POSTED"
+  }
+}

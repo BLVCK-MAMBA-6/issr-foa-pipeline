@@ -1,0 +1,187 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 364202,
+    "revision": 1,
+    "opportunityNumber": "EPA-OLEM-OBLR-26-06",
+    "opportunityTitle": "FY27 Guidelines for Brownfield Cleanup Grants",
+    "owningAgencyCode": "EPA",
+    "listed": "L",
+    "publisherUid": "dbrown79",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 364202,
+      "version": 1,
+      "agencyCode": "EPA",
+      "agencyName": "Dannell Brown\nGrants Specialist",
+      "agencyPhone": "202-250-8872",
+      "agencyAddressDesc": "brownfields@epa.gov",
+      "agencyDetails": {
+        "code": "EPA",
+        "seed": "EPA",
+        "agencyName": "Environmental Protection Agency",
+        "agencyCode": "EPA",
+        "topAgencyCode": "EPA"
+      },
+      "topAgencyDetails": {
+        "code": "EPA",
+        "seed": "EPA",
+        "agencyName": "Environmental Protection Agency",
+        "agencyCode": "EPA",
+        "topAgencyCode": "EPA"
+      },
+      "agencyContactPhone": "202-250-8872",
+      "agencyContactName": "Dannell Brown\nGrants Specialist",
+      "agencyContactDesc": "brownfields@epa.gov",
+      "agencyContactEmail": "brownfields@epa.gov",
+      "agencyContactEmailDesc": "brownfields@epa.gov",
+      "synopsisDesc": "<p>This notice announces the availability of funds and solicits applications from eligible entities to carry out cleanup activities at brownfield sites owned by the applicant. Eligible entities include government organizations, Federally recognized Tribes, and nonprofit organizations.</p><p>Please see Section 2.A. for the complete list of eligible entities. Applications must meet all threshold eligibility criteria in Section 2.B. and the 20% cost share requirement in Section 2.C. to be considered eligible to receive a Cleanup Grant. Refer to the FY27 Brownfields Frequently Asked Questions (FAQs) for additional information.</p><p>An applicant may only submit ONE Cleanup Grant application in the FY27 competition cycle. Applicants may request up to $500,000 to clean up one brownfield site or to allocate up to $500,000 among multiple sites.</p><p>An applicant may request funding to address hazardous substances and/or petroleum contamination at one or more brownfield sites. The applicant must be the sole owner of the site(s) that is the subject of its Cleanup Grant application and must own the site(s) by January 21, 2027, to be eligible to receive a Cleanup Grant. An applicant cannot propose an alternate site if a site identified in the application is determined by EPA to be ineligible for funding. EPA strongly recommends contacting the Regional Brownfields Contact listed in Section 1.E. to ensure the proposed site(s) is eligible for funding prior to submitting your application.</p><p>The Comprehensive Environmental Response, Compensation and Liability Act (CERCLA) requires applicants to provide a 20% cost share of the federal funds for Cleanup Grants. For example, a $500,000 Cleanup Grant awarded by EPA will require the recipient to provide a $100,000 cost share. The cost share, which may be in the form of a contribution of money, labor, material, or services, must be for eligible and allowable costs under the grant, as described in the grant regulations at 2 CFR § 200.306. See Section 2.C. for details.</p><p><br></p>",
+      "responseDate": "Jan 21, 2027 12:00:00 AM EST",
+      "responseDateDesc": "",
+      "postingDate": "Nov 02, 2026 12:00:00 AM EST",
+      "archiveDate": "Feb 20, 2027 12:00:00 AM EST",
+      "costSharing": true,
+      "numberOfAwards": "28",
+      "estimatedFunding": "14000000",
+      "estimatedFundingFormatted": "14,000,000",
+      "awardCeiling": "500000",
+      "awardCeilingFormatted": "500,000",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "See Section 2 of the full announcement for eligibility details.",
+      "createTimeStamp": "Nov 02, 2026 03:17:21 PM EST",
+      "createdDate": "Nov 02, 2026 03:17:21 PM EST",
+      "lastUpdatedDate": "Nov 02, 2026 03:17:21 PM EST",
+      "applicantTypes": [
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "CA",
+          "description": "Cooperative Agreement"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "ENV",
+          "description": "Environment"
+        }
+      ],
+      "responseDateStr": "2027-01-21-00-00-00",
+      "postingDateStr": "2026-11-02-00-00-00",
+      "archiveDateStr": "2027-02-20-00-00-00",
+      "createTimeStampStr": "2026-11-02-15-17-21"
+    },
+    "agencyDetails": {
+      "code": "EPA",
+      "seed": "EPA",
+      "agencyName": "Environmental Protection Agency",
+      "agencyCode": "EPA",
+      "topAgencyCode": "EPA"
+    },
+    "topAgencyDetails": {
+      "code": "EPA",
+      "seed": "EPA",
+      "agencyName": "Environmental Protection Agency",
+      "agencyCode": "EPA",
+      "topAgencyCode": "EPA"
+    },
+    "synopsisAttachmentFolders": [
+      {
+        "id": 81545,
+        "opportunityId": 364202,
+        "folderType": "Full Announcement",
+        "folderName": "Full Announcement",
+        "zipLobSize": 1040734,
+        "createdDate": "Nov 02, 2026 03:13:54 PM EST",
+        "lastUpdatedDate": "Nov 02, 2026 03:14:12 PM EST",
+        "synopsisAttachments": [
+          {
+            "id": 355519,
+            "opportunityId": 364202,
+            "mimeType": "application/pdf",
+            "fileName": "FY27 BF Cleanup NOFO_Final_v1.pdf",
+            "fileDescription": "Full Announcement",
+            "fileLobSize": 1061760,
+            "createdDate": "Nov 02, 2026 03:14:12 PM EST",
+            "synopsisAttFolderId": 81545
+          }
+        ]
+      }
+    ],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 436038,
+        "opportunityId": 364202,
+        "cfdaNumber": "66.818",
+        "programTitle": "Brownfields Multipurpose, Assessment, Revolving Loan Fund, and Cleanup Cooperative Agreements"
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [
+      {
+        "id": 294504,
+        "topportunityId": 364202,
+        "familyId": 15,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "EPA-OLEM-OBLR-26-06",
+        "opportunityTitle": "FY27 Guidelines for Brownfield Cleanup Grants",
+        "cfdaNumber": "66.818",
+        "openingDate": "2026-11-02",
+        "closingDate": "2027-01-21",
+        "owningAgencyCode": "EPA",
+        "agencyDetails": {
+          "code": "EPA",
+          "seed": "EPA",
+          "agencyName": "Environmental Protection Agency",
+          "agencyCode": "EPA",
+          "topAgencyCode": "EPA"
+        },
+        "topAgencyDetails": {
+          "code": "EPA",
+          "seed": "EPA",
+          "agencyName": "Environmental Protection Agency",
+          "agencyCode": "EPA",
+          "topAgencyCode": "EPA"
+        },
+        "programTitle": "Brownfields Multipurpose, Assessment, Revolving Loan Fund, and Cleanup Cooperative Agreements",
+        "contactInfo": "brownfields@epa.gov",
+        "electronicRequired": "Y",
+        "expectedApplicationCount": 90,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Nov 02, 2026 03:13:36 PM EST",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00294504",
+        "openingDateStr": "2026-11-02-00-00-00",
+        "closingDateStr": "2027-01-21-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Jan 21, 2027 12:00:00 AM EST",
+    "originalDueDateDesc": "",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "POSTED"
+  }
+}

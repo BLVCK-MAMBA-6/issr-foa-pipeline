@@ -1,0 +1,247 @@
+{
+  "errorcode": 0,
+  "data": {
+    "id": 357434,
+    "revision": 0,
+    "opportunityNumber": "PAR-25-285",
+    "opportunityTitle": "Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)",
+    "owningAgencyCode": "HHS-NIH11",
+    "listed": "L",
+    "publisherUid": "85078724978857742224107944047325102090",
+    "flag2006": "N",
+    "opportunityCategory": {
+      "category": "D",
+      "description": "Discretionary"
+    },
+    "synopsis": {
+      "opportunityId": 357434,
+      "version": 1,
+      "agencyCode": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyPhone": "301-402-2541",
+      "agencyAddressDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+      "agencyDetails": {
+        "code": "NIH",
+        "seed": "HHS-NIH11",
+        "agencyName": "National Institutes of Health",
+        "agencyCode": "HHS-NIH11",
+        "topAgencyCode": "HHS"
+      },
+      "topAgencyDetails": {
+        "code": "HHS",
+        "seed": "HHS",
+        "agencyName": "Department of Health and Human Services",
+        "agencyCode": "HHS",
+        "topAgencyCode": "HHS"
+      },
+      "agencyContactPhone": "301-402-2541",
+      "agencyContactName": "National Institutes of Health",
+      "agencyContactDesc": "NIH Grants Information\ngrantsinfo@nih.gov",
+      "agencyContactEmail": "grantsinfo@nih.gov",
+      "agencyContactEmailDesc": "See Section VII. Agency Contacts within the full opportunity announcement for all other inquires.",
+      "synopsisDesc": "This R61/R33 concept complements NIMHs suite of clinical trial NOFOs by supporting feasibility and infrastructure development (R61) followed by well-powered clinical trials (R33) to test the effectiveness of system interventions and strategies for improving the organization, delivery, coordination, and clinical and functional outcomes of mental health services. System interventions - which may span, for example, structural, policy, organizational, and interpersonal domains - attend to issues about the access, equity, engagement/utilization, value (cost/financing), management, or quality and safety of mental health services, with the goal of improved care processes and clinical and functional outcomes. Accordingly, the focus of system interventions may include a variety of care settings, such as health systems and organizations, mental health and community clinics, schools, and child welfare or juvenile justice systems",
+      "responseDate": "Oct 15, 2027 12:00:00 AM EDT",
+      "responseDateDesc": "",
+      "fundingDescLinkUrl": "http://grants.nih.gov/grants/guide/pa-files/PAR-25-285.html",
+      "fundingDescLinkDesc": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-285.html",
+      "postingDate": "Nov 26, 2024 12:00:00 AM EST",
+      "archiveDate": "Nov 20, 2027 12:00:00 AM EST",
+      "costSharing": false,
+      "awardCeiling": "none",
+      "awardFloor": "none",
+      "applicantEligibilityDesc": "Other Eligible Applicants include the following:\n Alaska Native and Native Hawaiian Serving Institutions; Asian American Native American Pacific Islander Serving Institutions (AANAPISISs); Eligible Agencies of the Federal Government; Faith-based or Community-based Organizations; Hispanic-serving Institutions; Historically Black Colleges and Universities (HBCUs); Indian/Native American Tribal Governments (Other than Federally Recognized); Non-domestic (non-U.S.) Entities (Foreign Organizations); Regional Organizations; Tribally Controlled Colleges and Universities (TCCUs) ; U.S. Territory or Possession.",
+      "createTimeStamp": "Nov 27, 2024 11:50:59 AM EST",
+      "createdDate": "Nov 27, 2024 11:34:39 AM EST",
+      "lastUpdatedDate": "Nov 27, 2024 11:34:39 AM EST",
+      "applicantTypes": [
+        {
+          "id": "11",
+          "description": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "22",
+          "description": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "00",
+          "description": "State governments"
+        },
+        {
+          "id": "05",
+          "description": "Independent school districts"
+        },
+        {
+          "id": "02",
+          "description": "City or township governments"
+        },
+        {
+          "id": "06",
+          "description": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "12",
+          "description": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "04",
+          "description": "Special district governments"
+        },
+        {
+          "id": "25",
+          "description": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "01",
+          "description": "County governments"
+        },
+        {
+          "id": "13",
+          "description": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "23",
+          "description": "Small businesses"
+        },
+        {
+          "id": "08",
+          "description": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "20",
+          "description": "Private institutions of higher education"
+        },
+        {
+          "id": "07",
+          "description": "Native American tribal governments (Federally recognized)"
+        }
+      ],
+      "fundingInstruments": [
+        {
+          "id": "G",
+          "description": "Grant"
+        }
+      ],
+      "fundingActivityCategories": [
+        {
+          "id": "HL",
+          "description": "Health"
+        }
+      ],
+      "responseDateStr": "2027-10-15-00-00-00",
+      "postingDateStr": "2024-11-26-00-00-00",
+      "archiveDateStr": "2027-11-20-00-00-00",
+      "createTimeStampStr": "2024-11-27-11-50-59"
+    },
+    "agencyDetails": {
+      "code": "NIH",
+      "seed": "HHS-NIH11",
+      "agencyName": "National Institutes of Health",
+      "agencyCode": "HHS-NIH11",
+      "topAgencyCode": "HHS"
+    },
+    "topAgencyDetails": {
+      "code": "HHS",
+      "seed": "HHS",
+      "agencyName": "Department of Health and Human Services",
+      "agencyCode": "HHS",
+      "topAgencyCode": "HHS"
+    },
+    "synopsisAttachmentFolders": [
+      {
+        "id": 75792,
+        "opportunityId": 357434,
+        "folderType": "Full Announcement",
+        "folderName": "PAR-25-285",
+        "zipLobSize": 448,
+        "createdDate": "Nov 27, 2024 11:34:46 AM EST",
+        "lastUpdatedDate": "Nov 27, 2024 11:50:59 AM EST",
+        "synopsisAttachments": [
+          {
+            "id": 344692,
+            "opportunityId": 357434,
+            "mimeType": "text/html",
+            "fileName": "PAR-25-285-Full-Announcement.html",
+            "fileDescription": "PAR-25-285 Full Announcement Text",
+            "fileLobSize": 422,
+            "createdDate": "Nov 27, 2024 11:50:59 AM EST",
+            "synopsisAttFolderId": 75792
+          }
+        ]
+      }
+    ],
+    "synopsisDocumentURLs": [],
+    "synAttChangeComments": [],
+    "cfdas": [
+      {
+        "id": 425731,
+        "opportunityId": 357434,
+        "cfdaNumber": "93.242",
+        "programTitle": "Mental Health Research Grants"
+      },
+      {
+        "id": 425733,
+        "opportunityId": 357434
+      }
+    ],
+    "opportunityHistoryDetails": [],
+    "opportunityPkgs": [
+      {
+        "id": 289205,
+        "topportunityId": 357434,
+        "familyId": 14,
+        "dialect": "XFDL2.2",
+        "opportunityNumber": "PAR-25-285",
+        "opportunityTitle": "Effectiveness Trials to Test Mental Health System Interventions (R61/R33 Clinical Trial Required)",
+        "openingDate": "2025-01-14",
+        "closingDate": "2027-10-15",
+        "owningAgencyCode": "HHS-NIH11",
+        "agencyDetails": {
+          "code": "NIH",
+          "seed": "HHS-NIH11",
+          "agencyName": "National Institutes of Health",
+          "agencyCode": "HHS-NIH11",
+          "topAgencyCode": "HHS"
+        },
+        "topAgencyDetails": {
+          "code": "HHS",
+          "seed": "HHS",
+          "agencyName": "Department of Health and Human Services",
+          "agencyCode": "HHS",
+          "topAgencyCode": "HHS"
+        },
+        "contactInfo": "eRA Service Desk Monday to Friday 7 am to 8 pm ET http://grants.nih.gov/support/",
+        "gracePeriod": 35,
+        "competitionId": "FORMS-I",
+        "competitionTitle": "Use for due dates on or after January 25, 2025",
+        "electronicRequired": "Y",
+        "expectedApplicationCount": 100,
+        "expectedApplicationSize": 0,
+        "openToApplicantType": 1,
+        "listed": "L",
+        "isMultiProject": "N",
+        "extension": "pdf",
+        "mimetype": "application/pdf",
+        "lastUpdate": "Nov 27, 2024 11:43:35 AM EST",
+        "workspaceCompatibleFlag": "Y",
+        "packageId": "PKG00289205",
+        "openingDateStr": "2025-01-14-00-00-00",
+        "closingDateStr": "2027-10-15-00-00-00"
+      }
+    ],
+    "closedOpportunityPkgs": [],
+    "originalDueDate": "Oct 15, 2027 12:00:00 AM EDT",
+    "originalDueDateDesc": "",
+    "synopsisModifiedFields": [],
+    "forecastModifiedFields": [],
+    "errorMessages": [],
+    "synPostDateInPast": true,
+    "docType": "synopsis",
+    "forecastHistCount": 0,
+    "synopsisHistCount": 0,
+    "assistCompatible": false,
+    "assistURL": "",
+    "relatedOpps": [],
+    "draftMode": "N",
+    "ost": "POSTED"
+  }
+}
